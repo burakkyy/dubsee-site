@@ -31,11 +31,11 @@ def render_legal(root, name, code, landing, locales, base):
     head += '<link rel="alternate" hreflang="x-default" href="'+base+'/'+name+'.html">'
     descriptions={
         'en':{
-            'privacy':'How DUBSEE handles account data, on-device storage, analytics, advertising and subscriptions.',
+            'privacy':'How DUBSEE handles account data, on-device storage, analytics and subscriptions.',
             'terms':'Terms for using DUBSEE, including content access, subscriptions, cancellation and responsibilities.',
             'support':'Contact DUBSEE support and find help with dubbing, local data and subscriptions.'},
         'tr':{
-            'privacy':'DUBSEE hesap bilgileri, cihaz içi veriler, analiz, reklam ve aboneliklerine ilişkin gizlilik politikası.',
+            'privacy':'DUBSEE hesap bilgileri, cihaz içi veriler, analiz ve aboneliklerine ilişkin gizlilik politikası.',
             'terms':'DUBSEE kullanımı, içerik erişimi, abonelikler, iptal ve kullanıcı sorumluluklarına ilişkin şartlar.',
             'support':'DUBSEE desteğine ulaşın; dublaj, cihaz verileri ve abonelikler hakkında yardım alın.'}}
     description=descriptions[lang][name]

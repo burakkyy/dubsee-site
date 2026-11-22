@@ -50,9 +50,9 @@
         <h2>Common questions</h2>
         <ul>
           <li>
-            <strong>No dubbing?</strong> Try another video and check your dubbing
-            language in Settings. Language packs are included in the app, and you
-            can start without creating an account.
+            <strong>No dubbing?</strong> Try another video, check your dubbing
+            language in Settings, and make sure the advanced voice pack finished
+            downloading on first launch.
           </li>
           <li>
             <strong>Share sheet not showing DubSee?</strong> Install the App Store
@@ -63,12 +63,11 @@
             on-device library, cache, and settings.
           </li>
           <li>
-            <strong>Free vs Pro?</strong> Free includes 1 video a day, plus up to
-            2 more after rewarded ads, with an about 18-minute limit per free
-            video. DubSee Pro unlocks unlimited videos, removes the duration
-            limit and ads, adds 10 voices, and enables background and lock-screen
-            playback. A free trial appears only when the App Store confirms you
-            are eligible.
+            <strong>Free vs Pro?</strong> New users can dub three different videos
+            for free and replay those videos anytime. After that, DubSee Pro
+            unlocks unlimited videos, adds 10 voices, and enables background and
+            lock-screen playback. A free trial appears only when the App Store
+            confirms you are eligible.
           </li>
         </ul>
 
@@ -95,9 +94,9 @@
         <h2>Sık sorulanlar</h2>
         <ul>
           <li>
-            <strong>Dublaj yok?</strong> Başka bir video deneyin ve Ayarlar’dan
-            seslendirme dilini kontrol edin. Dil paketleri uygulamanın içindedir;
-            hesap açmadan kullanmaya başlayabilirsiniz.
+            <strong>Dublaj yok?</strong> Başka bir video deneyin, Ayarlar’dan
+            seslendirme dilini kontrol edin ve ilk açılışta gelişmiş ses
+            paketinin indiğinden emin olun.
           </li>
           <li>
             <strong>Paylaş menüsünde yok?</strong> App Store’dan kurulu sürümü
@@ -108,12 +107,11 @@
             kütüphane ve önbelleği siler.
           </li>
           <li>
-            <strong>Ücretsiz ve Pro?</strong> Ücretsiz planda günde 1 video vardır;
-            ödüllü reklamlarla en fazla 2 video daha açılır. Ücretsiz videolar
-            yaklaşık 18 dakika ile sınırlıdır. DubSee Pro sınırsız video, süre
-            sınırı yok, reklamsız kullanım, 10 ses ile arka plan ve kilit ekranı
-            dinleme sunar. Ücretsiz deneme yalnızca App Store uygun bulursa
-            görünür.
+            <strong>Ücretsiz ve Pro?</strong> Yeni kullanıcılar üç farklı videoyu
+            ücretsiz dublajlayabilir ve bu videoları istediği zaman tekrar
+            açabilir. Sonrasında DubSee Pro sınırsız video, 10 ses ile arka plan
+            ve kilit ekranı dinleme sunar. Ücretsiz deneme yalnızca App Store
+            uygun bulursa görünür.
           </li>
         </ul>
       </article>

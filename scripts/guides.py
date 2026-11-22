@@ -91,7 +91,7 @@ BODIES = {
 <h2>Who it is for</h2>
 <p>The useful cases are lectures, course videos, software tutorials, craft and repair explainers, podcasts posted on YouTube, and other videos where the information is in the speech. Students can stay with the diagram instead of pausing to read. Someone following a tutorial can keep their hands on the work. It is a poor fit if you want clips, live chat, or a general movie library.</p>
 <h2>Free use and DubSee Pro</h2>
-<p>The app is free to download. Free use includes 1 video a day, plus up to 2 more after rewarded ads, with about an 18-minute limit per free video. DubSee Pro unlocks unlimited videos, removes that duration limit and the ads, adds 10 voices, and enables background and lock-screen playback. A free trial appears only when the App Store says you are eligible. The price is shown in the app before purchase and can vary by region. DUBSEE is independent and is not affiliated with, endorsed by, or sponsored by YouTube or Google.</p>
+<p>The app is free to download. New users can dub three different videos for free and replay those videos anytime. After that, DubSee Pro unlocks unlimited videos, adds 10 voices, and enables background and lock-screen playback. A free trial appears only when the App Store says you are eligible. The price is shown in the app before purchase and can vary by region. DUBSEE is independent and is not affiliated with, endorsed by, or sponsored by YouTube or Google.</p>
 <p>Related: <a href="@@HOWTO@@">how to translate a YouTube video on iPhone</a> and <a href="@@DUB@@">how the AI dubbing works</a>. Help is on the <a href="@@SUPPORT@@">support page</a>.</p>
 ''',
   'tr': '''
@@ -104,7 +104,7 @@ BODIES = {
 <h2>Kimler kullanır</h2>
 <p>Ders kayıtları, kurs videoları, yazılım anlatımları, tamir ve el işi videoları, YouTube’da yayımlanan podcast’ler ve bilginin konuşmada olduğu diğer videolar buraya uyar. Öğrenci şekle bakmayı sürdürebilir. Anlatım videosu izleyen kişi ellerini işte tutabilir. Kısa klip, canlı sohbet veya film arşivi arıyorsanız bu uygulama o iş için değildir.</p>
 <h2>Ücretsiz kullanım ve DubSee Pro</h2>
-<p>İndirme ücretsizdir. Ücretsiz planda günde 1 video vardır; ödüllü reklamlarla en fazla 2 video daha açılır. Ücretsiz videolar yaklaşık 18 dakika ile sınırlıdır. DubSee Pro sınırsız video açar, süre sınırını ve reklamları kaldırır, 10 ses ile arka plan ve kilit ekranı dinlemeyi ekler. Ücretsiz deneme yalnızca App Store uygun bulursa görünür. Fiyat satın almadan önce uygulamada gösterilir ve bölgeye göre değişebilir. DUBSEE bağımsızdır; YouTube veya Google ile bağlantılı değildir, onlar tarafından desteklenmez ya da sponsor edilmez.</p>
+<p>İndirme ücretsizdir. Yeni kullanıcılar üç farklı videoyu ücretsiz dublajlayabilir ve bu videoları istediği zaman tekrar açabilir. Sonrasında DubSee Pro sınırsız video açar, 10 ses ile arka plan ve kilit ekranı dinlemeyi ekler. Ücretsiz deneme yalnızca App Store uygun bulursa görünür. Fiyat satın almadan önce uygulamada gösterilir ve bölgeye göre değişebilir. DUBSEE bağımsızdır; YouTube veya Google ile bağlantılı değildir, onlar tarafından desteklenmez ya da sponsor edilmez.</p>
 <p>İlgili sayfalar: <a href="@@HOWTO@@">iPhone’da YouTube videosu çevirme</a> ve <a href="@@DUB@@">yapay zekâ dublajının nasıl çalıştığı</a>. Yardım için <a href="@@SUPPORT@@">destek sayfası</a>.</p>
 ''',
  },
@@ -122,7 +122,7 @@ BODIES = {
 <h2>If you hear no dubbing</h2>
 <p>The support notes for this case are specific. Try another video. Check the dubbing language in Settings. Language packs are included in the app, so the first launch does not wait on a voice download, and you can start without creating an account. Deleting the app removes the on-device library, cache, and settings; that is the local reset, not a cloud trash folder.</p>
 <h2>What the free plan allows while you practice</h2>
-<p>Free includes 1 video a day, plus up to 2 more after rewarded ads, with about an 18-minute limit per free video. A long lecture may stop at that limit until DubSee Pro removes it. Rewarded ads are part of the free allowance; the privacy policy says an ad plays when you choose to watch one. DubSee Pro also adds 10 voices and background playback with the screen locked. Prices and any trial are shown by the App Store, not guessed on this website.</p>
+<p>New users can dub three different videos for free and replay those videos anytime. After that free allowance, continued dubbing of new videos requires DubSee Pro, which also adds 10 voices and background playback with the screen locked. Prices and any trial are shown by the App Store, not guessed on this website.</p>
 <p>If you are still deciding whether a video qualifies, read <a href="@@TRANSLATOR@@">which YouTube videos DUBSEE translates</a>. For what the voice is doing, read <a href="@@DUB@@">AI video dubbing</a>. Contact is on the <a href="@@SUPPORT@@">support page</a>.</p>
 ''',
   'tr': '''
@@ -138,7 +138,7 @@ BODIES = {
 <h2>Dublaj gelmezse</h2>
 <p>Destek notları bu durum için kısadır. Başka bir video deneyin. Ayarlar’dan seslendirme dilini kontrol edin. Dil paketleri uygulamanın içindedir; ilk açılışta ses indirmesi beklenmez ve hesap açmadan kullanmaya başlanabilir. Uygulamayı silmek cihazdaki kütüphane, önbellek ve ayarları kaldırır; bu, bulutta bir çöp kutusu değil, cihaz içi sıfırlamadır.</p>
 <h2>Denerken ücretsiz planın sınırı</h2>
-<p>Ücretsiz planda günde 1 video vardır; ödüllü reklamlarla en fazla 2 video daha açılır. Ücretsiz videolar yaklaşık 18 dakika ile sınırlıdır. Uzun bir ders, DubSee Pro süre sınırını kaldırana kadar bu sınırda kesilebilir. Ödüllü reklam, ücretsiz kullanımın parçasıdır; gizlilik metni, reklamın siz izlemeyi seçtiğinizde oynadığını söyler. DubSee Pro ayrıca 10 ses ile kilit ekranında arka planda dinlemeyi açar. Fiyat ve varsa deneme, bu sitede tahmin edilmez; App Store gösterir.</p>
+<p>Yeni kullanıcılar üç farklı videoyu ücretsiz dublajlayabilir ve bu videoları istediği zaman tekrar açabilir. Bu ücretsiz hak bittikten sonra yeni videoları dublajlamak için DubSee Pro gerekir; Pro ayrıca 10 ses ile kilit ekranında arka planda dinlemeyi açar. Fiyat ve varsa deneme, bu sitede tahmin edilmez; App Store gösterir.</p>
 <p>Videonun uygun olup olmadığını ayırt etmek için <a href="@@TRANSLATOR@@">DUBSEE’nin hangi YouTube videolarını çevirdiğine</a> bakın. Sesin ne yaptığını okumak için <a href="@@DUB@@">yapay zekâ dublajı</a> sayfasına geçin. Yazışma adresi <a href="@@SUPPORT@@">destek sayfasında</a>.</p>
 ''',
  },
@@ -147,7 +147,7 @@ BODIES = {
 <p>AI video dubbing, in this app, means one job: take the spoken content of a supported YouTube video, translate it, and play that translation with a synthetic voice while you watch. It is not a studio recording, a human casting session, or a subtitle file you export. The thing you hear is speech, generated for the language you picked.</p>
 <h2>What you hear</h2>
 <p>You choose the target language. DUBSEE plays the dubbed voice with the video. The App Store listing also says you can switch back to the original audio, which matters when a term is clearer in the source language than in the translation. Language packs are included in the app, so dubbing does not wait on a first-launch download.</p>
-<p>Ten advanced voices are part of DubSee Pro, not a claim that every free session offers a voice menu of ten. Background and lock-screen listening are also Pro features. Free playback stays inside the daily video count and the roughly 18-minute limit.</p>
+<p>Ten advanced voices are part of DubSee Pro, not a claim that every free session offers a voice menu of ten. Background and lock-screen listening are also Pro features. Free use covers three different videos for new users; after that, Pro is required for new videos.</p>
 <h2>Where dubbing helps</h2>
 <p>A lecture, a conference talk, a cooking or woodworking tutorial, and a podcast episode uploaded to YouTube are the cases where a spoken translation is more useful than pausing to read. The picture stays in front of you. The voice carries the explanation. DUBSEE does not become a newsroom, a film catalog, or a remote control because the video happens to be about those subjects.</p>
 <h2>Limits that stay true</h2>
@@ -158,7 +158,7 @@ BODIES = {
 <p>Bu uygulamada yapay zekâ video dublajı tek bir iştir: desteklenen bir YouTube videosunun konuşmasını çevirmek ve siz izlerken o çeviriyi sentetik bir sesle okumak. Stüdyo kaydı, oyuncu seçimi veya dışa aktardığınız bir altyazı dosyası değildir. Duyduğunuz şey, seçtiğiniz dil için üretilmiş konuşmadır.</p>
 <h2>Ne duyarsınız</h2>
 <p>Hedef dili siz seçersiniz. DUBSEE dublajı videoyla birlikte çalar. App Store açıklaması, özgün sese geri dönebildiğinizi de söyler. Bir terim kaynak dilde çeviriden daha açıksa bu geçiş işe yarar. Dil paketleri uygulamanın içindedir. Dublaj, ilk açılışta bir ses indirmesinin bitmesini beklemez.</p>
-<p>On gelişmiş ses, her ücretsiz oturumda on seslik bir menü olduğu iddiası değil, DubSee Pro’nun parçasıdır. Arka planda ve kilit ekranında dinlemek de Pro özelliğidir. Ücretsiz oynatma, günlük video sayısı ve yaklaşık 18 dakikalık sınırın içinde kalır.</p>
+<p>On gelişmiş ses, her ücretsiz oturumda on seslik bir menü olduğu iddiası değil, DubSee Pro’nun parçasıdır. Arka planda ve kilit ekranında dinlemek de Pro özelliğidir. Ücretsiz kullanım yeni kullanıcılar için üç farklı videoyu kapsar; sonrasında yeni videolar için Pro gerekir.</p>
 <h2>Dublajın işe yaradığı yer</h2>
 <p>Ders, konferans konuşması, yemek veya marangozluk anlatımı ve YouTube’a yüklenmiş bir podcast bölümü, konuşmanın çevirisinin altyazıda durup okumaktan daha kullanışlı olduğu yerlerdir. Görüntü önünüzde kalır. Açıklamayı ses taşır. Videonun konusu haber, film veya kumanda olsa da DUBSEE bir haber odası, film arşivi veya kumanda uygulaması olmaz.</p>
 <h2>Değişmeyen sınırlar</h2>
@@ -196,7 +196,7 @@ FAQS = {
   ],
   'tr': [
     {'q': 'Dublaj sesi bir kişinin kaydı mı?', 'a': 'Hayır. DUBSEE çeviriyi yapay zekâ sesiyle okur. Bu bir oyuncu kadrosu değildir ve size bir altyazı dosyası vermez.'},
-    {'q': 'Ekran kilitliyken dinleyebilir miyim?', 'a': 'Arka planda ve kilit ekranında dinlemek DubSee Pro’nun parçasıdır. Ücretsiz oynatma bunu içermez; ücretsiz videolar yaklaşık 18 dakikadır.'},
+    {'q': 'Ekran kilitliyken dinleyebilir miyim?', 'a': 'Arka planda ve kilit ekranında dinlemek DubSee Pro’nun parçasıdır. Ücretsiz kullanımda üç deneme videosu vardır; sonrasında yeni videolar için Pro gerekir.'},
   ],
  },
 }
