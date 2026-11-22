@@ -1,0 +1,18 @@
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://burakkyy.github.io/dubsee-site/sitemap.xml
+Sitemap: https://burakkyy.github.io/dubsee-site/sitemap.txt
+Sitemap: https://burakkyy.github.io/dubsee-site/sitemap-generated.xml
