@@ -151,7 +151,7 @@ BODIES = {
 <h2>Where dubbing helps</h2>
 <p>A lecture, a conference talk, a cooking or woodworking tutorial, and a podcast episode uploaded to YouTube are the cases where a spoken translation is more useful than pausing to read. The picture stays in front of you. The voice carries the explanation. DUBSEE does not become a newsroom, a film catalog, or a remote control because the video happens to be about those subjects.</p>
 <h2>Limits that stay true</h2>
-<p>No Shorts. No live streams. No promise for videos without captions. No offline library of arbitrary YouTube downloads. No unlimited free use. DubSee Pro is the plan that removes the duration cap and the ads, unlocks unlimited videos, adds the 10 voices, and turns on background playback. If the App Store does not show a trial, there is no trial to describe here.</p>
+<p>No Shorts. No live streams. No promise for videos without captions. No offline library of arbitrary YouTube downloads. No unlimited free use. New users can dub three different videos for free. After that, DubSee Pro unlocks unlimited videos, adds the 10 voices, and turns on background playback. If the App Store does not show a trial, there is no trial to describe here.</p>
 <p>DUBSEE is an independent app. YouTube is a trademark of Google LLC. For the scope of which links work, see the <a href="@@TRANSLATOR@@">YouTube video translator</a> page. For the paste-and-play sequence, see <a href="@@HOWTO@@">how to translate YouTube videos on iPhone</a>.</p>
 ''',
   'tr': '''
@@ -162,7 +162,7 @@ BODIES = {
 <h2>Dublajın işe yaradığı yer</h2>
 <p>Ders, konferans konuşması, yemek veya marangozluk anlatımı ve YouTube’a yüklenmiş bir podcast bölümü, konuşmanın çevirisinin altyazıda durup okumaktan daha kullanışlı olduğu yerlerdir. Görüntü önünüzde kalır. Açıklamayı ses taşır. Videonun konusu haber, film veya kumanda olsa da DUBSEE bir haber odası, film arşivi veya kumanda uygulaması olmaz.</p>
 <h2>Değişmeyen sınırlar</h2>
-<p>Shorts yok. Canlı yayın yok. Altyazısız her video için söz yok. İstediğiniz YouTube videosunu indirip çevrimdışı tutan bir arşiv yok. Sınırsız ücretsiz kullanım yok. Süre sınırını ve reklamları kaldıran, sınırsız video açan, 10 sesi ekleyen ve arka planda dinlemeyi açan plan DubSee Pro’dur. App Store deneme göstermiyorsa burada anlatılacak bir deneme yoktur.</p>
+<p>Shorts yok. Canlı yayın yok. Altyazısız her video için söz yok. İstediğiniz YouTube videosunu indirip çevrimdışı tutan bir arşiv yok. Sınırsız ücretsiz kullanım yok. Yeni kullanıcılar üç farklı videoyu ücretsiz dublajlayabilir. Bu hak bitince DubSee Pro sınırsız video açar, 10 sesi ekler ve arka planda dinlemeyi açar. App Store deneme göstermiyorsa burada anlatılacak bir deneme yoktur.</p>
 <p>DUBSEE bağımsız bir uygulamadır. YouTube, Google LLC’nin ticari markasıdır. Hangi bağlantıların çalıştığı için <a href="@@TRANSLATOR@@">YouTube video çevirisi</a> sayfasına, yapıştırıp oynatma sırası için <a href="@@HOWTO@@">iPhone’da YouTube çevirisi</a> sayfasına bakın.</p>
 ''',
  },
@@ -192,7 +192,7 @@ FAQS = {
  'dubbing': {
   'en': [
     {'q': 'Is the dubbed voice a recording of a person?', 'a': 'No. DUBSEE plays an AI voice for the translation. It is not a cast dubbing session and it does not hand you a subtitle file.'},
-    {'q': 'Can I listen with the screen locked?', 'a': 'Background and lock-screen playback are part of DubSee Pro. Free playback does not include that, and free videos are about 18 minutes.'},
+    {'q': 'Can I listen with the screen locked?', 'a': 'Background and lock-screen playback are part of DubSee Pro. New users can dub three different videos for free and replay them anytime. After that, new videos require Pro.'},
   ],
   'tr': [
     {'q': 'Dublaj sesi bir kişinin kaydı mı?', 'a': 'Hayır. DUBSEE çeviriyi yapay zekâ sesiyle okur. Bu bir oyuncu kadrosu değildir ve size bir altyazı dosyası vermez.'},
