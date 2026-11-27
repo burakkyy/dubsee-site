@@ -31,7 +31,7 @@
 
       <article>
         <h1>Privacy Policy</h1>
-        <p class="meta">Last updated: November 22, 2026</p>
+        <p class="meta">Last updated: November 27, 2026</p>
 
         <p class="lang">English</p>
 
@@ -81,9 +81,7 @@
         <p>
           New users can dub three different videos for free. After that free
           allowance, continued dubbing of new videos requires DubSee Pro.
-          DubSee Pro is an auto-renewable subscription sold through the App
-          Store, as a monthly or yearly plan, with a free trial when the store
-          offers one. Apple processes the payment. We do not receive your full
+          DubSee Pro is an auto-renewable subscription sold through the App Store or Google Play, as a monthly or yearly plan, with a free trial when the store offers one. Apple or Google processes the payment. We do not receive your full
           payment card number. Subscription status is read through RevenueCat so
           the app can unlock Pro on your account.
         </p>
@@ -98,13 +96,28 @@
           card.
         </p>
 
-        <h2>6. Contact</h2>
+        <h2>6. Deleting your account and data</h2>
+        <p>
+          You can delete your account at any time in the app: open Account and
+          choose Delete account. This permanently deletes your sign-in account
+          (name, email address and account identifier) and the account
+          identifier linked to your usage events. You can also request deletion
+          by email at
+          <a href="mailto:dubsee.app@gmail.com?subject=DubSee%20account%20deletion">dubsee.app@gmail.com</a>
+          or on the
+          <a href="delete-account.html">account deletion page</a>. Data stored
+          only on your device (library, cache, settings) is removed when you
+          uninstall the app. Deleting your account does not cancel a store
+          subscription; cancel it in the App Store or Google Play.
+        </p>
+
+        <h2>7. Contact</h2>
         <p>
           Questions about privacy:
           <a href="mailto:dubsee.app@gmail.com">dubsee.app@gmail.com</a>
         </p>
 
-        <h2>7. Changes</h2>
+        <h2>8. Changes</h2>
         <p>
           We may update this policy. The “Last updated” date at the top will
           change when we do.
@@ -172,7 +185,22 @@
           bilgisi gönderilmez.
         </p>
 
-        <h2>6. İletişim</h2>
+        <h2>6. Hesabınızı ve verilerinizi silme</h2>
+        <p>
+          Hesabınızı istediğiniz zaman uygulamadan silebilirsiniz: Hesap
+          bölümünü açıp Hesabı sil’i seçin. Bu işlem giriş hesabınızı (ad,
+          e-posta adresi ve hesap kimliği) ve kullanım olaylarınıza bağlı hesap
+          kimliğini kalıcı olarak siler. Silme talebini
+          <a href="mailto:dubsee.app@gmail.com?subject=DubSee%20hesap%20silme">dubsee.app@gmail.com</a>
+          adresine e-postayla veya
+          <a href="../delete-account.html">hesap silme sayfasından</a> da
+          iletebilirsiniz. Yalnızca cihazınızda tutulan veriler (kütüphane,
+          önbellek, ayarlar) uygulamayı kaldırdığınızda silinir. Hesabı silmek
+          mağaza aboneliğini iptal etmez; aboneliği App Store veya Google Play’den
+          iptal edin.
+        </p>
+
+        <h2>7. İletişim</h2>
         <p>
           Gizlilik soruları:
           <a href="mailto:dubsee.app@gmail.com">dubsee.app@gmail.com</a>
