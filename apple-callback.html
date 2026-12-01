@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>DubSee</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main style="max-width:420px;margin:20vh auto;padding:0 24px;text-align:center">
+    <h1>DubSee</h1>
+    <p id="message">Returning to the app…</p>
+    <p><a id="open" href="dublaj://apple-auth" style="display:none">Open DubSee</a></p>
+  </main>
+  <script>
+    // Apple answers in the URL fragment. Pass it to the app as a query string; it is never sent to a server.
+    (function () {
+      var answer = location.hash.replace(/^#/, "") || location.search.replace(/^\?/, "");
+      var target = "dublaj://apple-auth" + (answer ? "?" + answer : "");
+      document.getElementById("open").href = target;
+      document.getElementById("open").style.display = "inline";
+      location.replace(target);
+      setTimeout(function () {
+        document.getElementById("message").textContent = "If DubSee did not open, tap the button below.";
+      }, 1500);
+    })();
+  </script>
+</body>
+</html>
