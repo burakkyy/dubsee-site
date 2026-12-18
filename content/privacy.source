@@ -31,7 +31,7 @@
 
       <article>
         <h1>Privacy Policy</h1>
-        <p class="meta">Last updated: November 27, 2026</p>
+        <p class="meta">Last updated: December 18, 2026</p>
 
         <p class="lang">English</p>
 
@@ -77,11 +77,24 @@
         </ul>
         <p>We do not sell your personal information.</p>
 
+        <h2>Rewarded advertising</h2>
+        <p>
+          DubSee uses Google AdMob for optional rewarded ads. Ad requests are
+          non-personalized. Google may process device or advertising identifiers,
+          IP-derived approximate location, ad interactions, performance data,
+          and diagnostic information under its
+          <a href="https://policies.google.com/privacy">privacy policy</a>.
+          Where required, Android uses Google’s consent management platform to
+          display privacy choices before ads are requested. You can manage or
+          withdraw your consent using Ad privacy options in Account when the
+          option is required by the consent platform.
+        </p>
+
         <h2>4. Purchases</h2>
         <p>
           New users can dub three different videos for free. After that free
-          allowance, continued dubbing of new videos requires DubSee Pro.
-          DubSee Pro is an auto-renewable subscription sold through the App Store or Google Play, as a monthly or yearly plan, with a free trial when the store offers one. Apple or Google processes the payment. We do not receive your full
+          allowance, eligible users may open one new video per day with rewarded ads.
+          DubSee Pro is sold through the App Store or Google Play as monthly and yearly subscriptions or a one-time Lifetime purchase where offered. Apple or Google processes the payment. We do not receive your full
           payment card number. Subscription status is read through RevenueCat so
           the app can unlock Pro on your account.
         </p>
@@ -90,7 +103,7 @@
         <p>
           The app sends usage events to Google Analytics: that the app was
           opened, sign-in, a video identifier for videos you open (not the page
-          address), languages, and playback. Events can include a random
+          address), languages, playback, app platform (Android or iOS), and rewarded ad events. Events can include a random
           identifier stored on the device and, when you are signed in, your
           account identifier. They do not include your email, name, or payment
           card.
@@ -165,6 +178,20 @@
         </ul>
         <p>Kişisel verilerinizi satmayız.</p>
 
+        <h2>Ödüllü reklamlar</h2>
+        <p>
+          DubSee isteğe bağlı ödüllü reklamlar için Google AdMob kullanır.
+          Kişiselleştirilmemiş reklam istenir. Google, kendi
+          <a href="https://policies.google.com/privacy">gizlilik politikası</a>
+          kapsamında cihaz veya reklam kimliği, IP adresinden çıkarılan yaklaşık
+          konum, reklam etkileşimleri, performans verileri ve tanılama bilgilerini
+          işleyebilir. Android’de gerekli olduğunda reklam istenmeden önce
+          Google’ın izin yönetimi platformu gizlilik tercihlerini gösterir.
+          İzin platformunun gerekli kıldığı durumlarda Hesap bölümündeki Reklam
+          gizlilik seçeneklerinden tercihlerinizi yönetebilir veya izninizi geri
+          çekebilirsiniz.
+        </p>
+
         <h2>4. Satın almalar</h2>
         <p>
           Yeni kullanıcılar üç farklı videoyu ücretsiz dublajlayabilir. Bu
@@ -180,7 +207,7 @@
         <p>
           Uygulama, Google Analytics’e kullanım olayları gönderir: uygulamanın
           açılması, giriş, açtığınız videonun kimliği (sayfa adresi değil),
-          diller ve oynatma. Olaylarda cihazda tutulan rastgele bir kimlik ve
+          diller, oynatma, uygulama platformu (Android veya iOS) ve ödüllü reklam olayları. Olaylarda cihazda tutulan rastgele bir kimlik ve
           giriş yaptıysanız hesap kimliğiniz bulunabilir. E-posta, ad ve kart
           bilgisi gönderilmez.
         </p>
