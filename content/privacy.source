@@ -195,12 +195,12 @@
         <h2>4. Satın almalar</h2>
         <p>
           Yeni kullanıcılar üç farklı videoyu ücretsiz dublajlayabilir. Bu
-          ücretsiz hak bittikten sonra yeni videoları dublajlamak için DubSee
-          Pro gerekir. DubSee Pro, App Store üzerinden satılan, aylık veya yıllık
-          otomatik yenilenen bir aboneliktir. Mağaza deneme süresi sunuyorsa o
-          süre de geçerlidir. Ödemeyi Apple işler. Kart numaranızın tamamını biz
-          almayız. Aboneliğin açık olup olmadığı RevenueCat üzerinden okunur;
-          böylece Pro, hesabınızda açılır.
+          haklar bittikten sonra uygun kullanıcılar ödüllü reklamlarla günde
+          bir yeni video açabilir. DubSee Pro, App Store veya Google Play
+          üzerinden aylık ve yıllık abonelikler ve sunulduğu yerlerde tek
+          seferlik Ömür Boyu satın alma olarak sunulur. Ödemeyi Apple veya
+          Google işler. Kart numaranızın tamamını biz almayız. Satın alma
+          durumunu RevenueCat üzerinden okuyarak Pro erişimini hesabınızda açarız.
         </p>
 
         <h2>5. Kullanım ölçümü</h2>
