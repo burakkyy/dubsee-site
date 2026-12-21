@@ -293,6 +293,16 @@ def main():
         check_document(failures, address, path.read_text(encoding='utf-8'), kind=kind)
 
     if live:
+        host = 'https://burakkyy.github.io/'
+        status, _, data = fetch(host + 'sitemap.xml')
+        if status != 200 or {e.find('{*}loc').text for e in ET.fromstring(data)} != {BASE + '/sitemap.xml', host + 'sitemap-home.xml'}:
+            fail(failures, 'host sitemap must point to project and home sitemaps')
+        status, _, data = fetch(host + 'sitemap-home.xml')
+        if status != 200 or [e.find('{*}loc').text for e in ET.fromstring(data)] != [host]:
+            fail(failures, 'host homepage sitemap')
+        status, _, data = fetch(host)
+        if status != 200 or not all(f'href="{store}"'.encode() in data for store in STORES):
+            fail(failures, 'host homepage missing store links')
         status, headers, body = fetch(BASE + '/sitemap.xml', GOOGLEBOT)
         content_type = headers.get('content-type', '')
         if status != 200:

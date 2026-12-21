@@ -1,16 +1,8 @@
-# DUBSEE v7 — Google teknik kontrolü
+# Yayın kontrolleri
 
-- 31 dilde 130 HTML dosyası: ana sayfalar, hukuki/destek arayüzleri ve İngilizce/Türkçe rehberler.
-- 43 canonical URL içeren XML site haritası. Site haritasındaki her URL yereldeki canonical etiketiyle karşılaştırıldı.
-- Tüm ana sayfalarda karşılıklı 31 dil + x-default hreflang doğrulandı. Dil menüsü canonical klasör URL’lerini kullanır.
-- Hukuki sayfalarda yalnızca gerçek en/tr içerik sürümlerinin hreflang adresleri bulunur. İngilizce metni gösteren diğer arayüzlerin canonical ve og:url değerleri İngilizce aslına eşittir.
-- Hukuki/destek meta açıklamaları kendi içeriğine özgüdür. Kaynak hukuki metinler değiştirilmedi.
-- Zorunlu dil yönlendirmesi yoktur. Kayıtlı tercih veya tarayıcı dili yalnızca bir öneri bağlantısı gösterir. 31 dil adresi ve alt sayfalar doğrudan açılır. Kontrol: python scripts/check_language_routing.py.
-- JSON-LD ayrıştırıldı; SSS verisi görünür metinle eşleşir. Fiyat, yorum ve puan uydurulmadı.
-- İçerik normal durumda görünürdür; kaydırma gözlemcisi hiç tetiklenmese de metin görünmez kalmaz. Güçlü animasyonların son görsel düzeni korunur.
-- Önizlemenin dil/alt sayfa yönlendiricisi ve kaydırma sayaç regresyon testleri geçti.
-- Opsiyonel gerçek Search Console doğrulama kodu için config alanı mevcut.
+- `python scripts/check.py` tüm HTML sayfalarında yerel bağlantıları, Android ve iPhone mağaza adreslerini, yapılandırılmış veriyi, SSS metinlerini ve XML ile metin haritalarının eşleşmesini denetler. Gizlilik ve kullanım şartı metinlerini verilen kaynaklarla karşılaştırır.
+- `python scripts/check_seo.py` başlıkları, açıklamaları, canonical ve hreflang bağlantılarını doğrular. `--live` seçeneği ile alan adı kökünü, haritaları, listelenen sayfaları, robots.txt ve app-ads.txt erişimini de denetler.
+- `python scripts/check_language_routing.py` ve `node scripts/check_language_routing.cjs` sayfaların zorunlu dil yönlendirmesi yapmadığını denetler.
+- Mobil görünümde Türkçe, İngilizce, uzun metinli bir dil ve sağdan sola yazılan Arapça ile başlığı, iki mağaza seçeneğini ve dil menüsünü kontrol edin. Türkçe ve İngilizce Android ve iPhone rehberlerinde diğer dile geçiş aynı rehberi açmalıdır.
 
-## Yapılmayanlar
-
-GitHub yayını, Search Console hesabı/mülk doğrulaması, Google indeks talebi, canlı Rich Results testi, PageSpeed/Lighthouse ölçümü ve gerçek mobil tarayıcı render testi yapılmadı. Bu paket teknik SEO hazırlığıdır; Google onayı veya sıralama garantisi değildir.
+Bu testler Google dizin kapsamı, ChatGPT görünürlüğü veya sıralama ölçümü yapmaz.

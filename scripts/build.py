@@ -12,7 +12,7 @@ from taglines import TAGLINES
 from search_copy import ABOUT, SEARCH, EXTRA_FAQ
 from positioning import FACTS
 from legal_pages import render_legal
-from guides import home_guide_section, write_guides, guide_urls
+from guides import PAIRS, home_guide_section, write_guides
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((ROOT / 'config.json').read_text(encoding='utf-8'))
@@ -268,7 +268,9 @@ def build():
 def llms_text():
     pages = '\n'.join(f'- [{LOCALES[code]["native"]}]({url(code)}): {SEARCH[code]["heading"]}' for code in LOCALES)
     facts = '\n\n'.join(f'### {LOCALES[code]["native"]}\n\n{ABOUT[code]["q"]}\n\n{ABOUT[code]["a"]}' for code in LOCALES)
-    guides = '\n'.join(f'- {en}\n- {tr}' for en, tr in guide_urls(BASE))
+    guides = '\n'.join(f'- [{entry[code]["h1"]}]({url(code)}{entry[code]["slug"]}/)'
+                       for entry in PAIRS for code in ('en', 'tr'))
+    answers = '\n\n'.join(f'### {item["q"]}\n\n{item["a"]}' for item in EXTRA_FAQ['en'])
     return f'''# DUBSEE
 
 > {ABOUT['en']['a']}
@@ -282,11 +284,13 @@ def llms_text():
 
 {FACTS['en']['freebody']}
 
-{EXTRA_FAQ['en'][1]['a']} {EXTRA_FAQ['en'][2]['a']}
-
 {LOCALES['en']['disclaimer']}
 
-## Language pages## Language pages
+## Playback and devices
+
+{answers}
+
+## Language pages
 
 {pages}
 

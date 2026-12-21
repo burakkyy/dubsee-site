@@ -3,13 +3,12 @@
 import json
 import re
 import xml.etree.ElementTree as ET
-from html import escape as html_escape
+from html import escape as html_escape, unescape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from build import ROOT, BASE, CONFIG, LOCALES, HREFLANG, STORES, url
-from search_copy import ABOUT, SEARCH, EXTRA_FAQ
-from positioning import FACTS
+from search_copy import ABOUT, SEARCH
 from guides import guide_urls
 
 class Page(HTMLParser):
@@ -57,7 +56,6 @@ def check():
         require(alts==({HREFLANG[c]:url(c) for c in LOCALES}|{'x-default':BASE+'/'}),f'{code}: hreflang')
         schema=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',text).group(1))
         require(len(schema['@graph'])==5,f'{code}: structured data')
-        from html import unescape
         entries=re.findall(r'<details class="faq-item"[^>]*><summary>(.*?)</summary><p>(.*?)</p></details>',text)
         visible=[(unescape(q),unescape(a)) for q,a in entries]
         require([(q['name'],q['acceptedAnswer']['text']) for q in schema['@graph'][-1]['mainEntity']]==visible,f'{code}: visible FAQ agreement')
@@ -168,6 +166,7 @@ def check():
     require(ABOUT['en']['a'] in facts and CONFIG['support_email'] in facts,'llms facts')
     require(all(url(code) in facts and ABOUT[code]['a'] in facts for code in LOCALES),'llms language pages')
     require(all(address in facts for address in STORES) and '95%' not in facts,'llms stays factual')
+    require(facts.count('## Language pages')==1 and all(link in facts for link in guide_locations),'llms language and guide links')
     outdated = (
         'voice pack', 'advanced voice pack', 'ses paketi', 'gelişmiş ses paket',
         'Sprachpaket', 'pack vocal', 'paquete de voz', 'pacchetto vocale', 'pacote de voz',
@@ -185,6 +184,6 @@ def check():
         require(phrase not in corpus, f'outdated app-flow claim remains: {phrase}')
     if failures:raise SystemExit('\n'.join(failures))
     print(f'PASS: {len(files)} HTML files; {len(LOCALES)} localized landing pages; {checked_links} local resource/anchor references; canonical/hreflang; JSON-LD; sitemap; RTL; legal content preservation.')
-    print('Browser rendering, screen-reader testing and Lighthouse measurements were not performed.')
+    print('This script checks static files only.')
 
 if __name__=='__main__':check()

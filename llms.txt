@@ -11,11 +11,27 @@ DubSee works with regular YouTube videos that have accessible captions and allow
 
 New users can dub three different videos for free. After that, eligible users can open one new video a day with rewarded ads. You can replay videos while they remain in your history. DubSee Pro includes unlimited ad-free dubbing, 10 voices and background listening. Check the app for current offers and local prices.
 
-No. DubSee uses video captions for dubbing. You can listen without sharing your screen, recording your microphone or downloading the video. You need an internet connection. Podcast mode automatically adjusts video speed to match the narration during a lecture or interview. The video can slow down when a translation takes longer to say and speed up when it takes less time.
-
 DUBSEE is an independent app, not affiliated with, endorsed by, or sponsored by YouTube or Google. YouTube is a trademark of Google LLC.
 
-## Language pages## Language pages
+## Playback and devices
+
+### Which phones can run DubSee?
+
+Get DubSee on Google Play for phones running Android 7.0 or later, or on the App Store for iPhone with iOS 16.4 or later.
+
+### Do I need to share my screen or use the microphone?
+
+No. DubSee uses video captions for dubbing. You can listen without sharing your screen, recording your microphone or downloading the video. You need an internet connection.
+
+### How does Podcast mode work on Android?
+
+Podcast mode automatically adjusts video speed to match the narration during a lecture or interview. The video can slow down when a translation takes longer to say and speed up when it takes less time.
+
+### Can I see the original and translated subtitles together?
+
+Yes. Enable both caption tracks in the player settings. You can compare the two texts and adjust the original and dubbed audio volumes separately.
+
+## Language pages
 
 - [English](https://burakkyy.github.io/dubsee-site/): What if YouTube has no audio track in my language?
 - [Türkçe](https://burakkyy.github.io/dubsee-site/tr/): YouTube’da Türkçe ses seçeneği yoksa ne yapabilirim?
@@ -51,14 +67,14 @@ DUBSEE is an independent app, not affiliated with, endorsed by, or sponsored by 
 
 ## Guides
 
-- https://burakkyy.github.io/dubsee-site/how-to-translate-youtube-videos-on-android/
-- https://burakkyy.github.io/dubsee-site/tr/android-youtube-video-cevirisi/
-- https://burakkyy.github.io/dubsee-site/how-to-translate-youtube-videos-on-iphone/
-- https://burakkyy.github.io/dubsee-site/tr/iphone-youtube-video-cevirisi/
-- https://burakkyy.github.io/dubsee-site/youtube-video-translator/
-- https://burakkyy.github.io/dubsee-site/tr/youtube-videolarini-turkce-dinleme/
-- https://burakkyy.github.io/dubsee-site/ai-video-dubbing/
-- https://burakkyy.github.io/dubsee-site/tr/yapay-zeka-video-dublaji/
+- [How to dub a YouTube video on Android](https://burakkyy.github.io/dubsee-site/how-to-translate-youtube-videos-on-android/)
+- [Android’de YouTube videosu Türkçe dublajla nasıl izlenir?](https://burakkyy.github.io/dubsee-site/tr/android-youtube-video-cevirisi/)
+- [How to translate YouTube videos on iPhone](https://burakkyy.github.io/dubsee-site/how-to-translate-youtube-videos-on-iphone/)
+- [iPhone’da YouTube videosu nasıl Türkçeye çevrilir?](https://burakkyy.github.io/dubsee-site/tr/iphone-youtube-video-cevirisi/)
+- [Can I translate a YouTube video without an English audio track?](https://burakkyy.github.io/dubsee-site/youtube-video-translator/)
+- [Türkçe ses seçeneği olmayan YouTube videosunu nasıl dinlerim?](https://burakkyy.github.io/dubsee-site/tr/youtube-videolarini-turkce-dinleme/)
+- [How AI dubbing follows the video](https://burakkyy.github.io/dubsee-site/ai-video-dubbing/)
+- [Yapay zekâ dublajı görüntüyü nasıl takip eder?](https://burakkyy.github.io/dubsee-site/tr/yapay-zeka-video-dublaji/)
 
 ## What DUBSEE is, in each language
 
