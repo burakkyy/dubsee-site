@@ -11,6 +11,8 @@ def source_content(root, name, code):
     parts = re.split(r'<p class="lang">(?:English|Türkçe)</p>',article)
     # The source publishes English and Turkish; do not invent different legal terms.
     content = parts[2] if code == 'tr' else parts[1]
+    if code != 'en':
+        content = content.replace('href="delete-account.html"', 'href="../delete-account.html"')
     return content.strip().replace('DubSee','DUBSEE')
 
 def render_legal(root, name, code, landing, locales, base):
@@ -47,8 +49,8 @@ def render_legal(root, name, code, landing, locales, base):
     header = re.search(r'<div class="header-shell">.*?</header></div>',landing,re.S).group(0)
     footer = re.search(r'<footer class="site-footer">.*?</footer>',landing,re.S).group(0)
     for section in ['main','how','features','faq','download']:
-        header=header.replace(f'href="#{section}"',f'href="index.html#{section}"')
-        footer=footer.replace(f'href="#{section}"',f'href="index.html#{section}"')
+        header=header.replace(f'href="#{section}"',f'href="./#{section}"')
+        footer=footer.replace(f'href="#{section}"',f'href="./#{section}"')
     # Match locale changes to the same legal page, not back to a landing page.
     header=re.sub(r'(class="language-option"[^>]*data-code="([^"]+)"[^>]*href=")[^"]+("[^>]*>)',lambda m:m[1]+prefix+('' if m[2]=='en' else m[2]+'/')+name+'.html'+m[3],header)
     article=source_content(root,name,code)

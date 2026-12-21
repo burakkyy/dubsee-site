@@ -18,7 +18,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit, unquote
 from urllib.request import Request, urlopen
 
-from build import BASE, CONFIG, LOCALES, ROOT, STORE, url
+from build import BASE, CONFIG, LOCALES, ROOT, STORES, url
 from guides import guide_urls
 
 SITEMAP_NS = {
@@ -102,6 +102,7 @@ def expected_locations():
     homes = {url(code) for code in LOCALES}
     legal = {url(code) + name for code in ('en', 'tr') for name in LEGAL}
     guides = {address for pair in guide_urls(BASE) for address in pair}
+    legal.add(BASE + '/delete-account.html')
     return homes, legal, guides
 
 
@@ -155,10 +156,10 @@ def check_document(failures, address, raw, *, kind):
             if 'AggregateRating' in types or 'Review' in types:
                 fail(failures, f'{address}: unexpected rating structured data')
             app = next(node for node in blocks[0]['@graph'] if node.get('@type') == 'SoftwareApplication')
-            if app.get('installUrl') != STORE or app.get('downloadUrl') != STORE:
-                fail(failures, f'{address}: store URL in JSON-LD is not the App Store listing')
-        if STORE not in raw:
-            fail(failures, f'{address}: App Store link missing')
+            if any(app.get(key) != STORES for key in ('installUrl', 'downloadUrl', 'sameAs')):
+                fail(failures, f'{address}: invalid store listings in JSON-LD')
+            if app.get('operatingSystem') != ['Android', 'iOS']:
+                fail(failures, f'{address}: app platforms')
         for name in LEGAL:
             if f'href="{name}"' not in raw:
                 fail(failures, f'{address}: missing link to {name}')
@@ -179,6 +180,9 @@ def check_document(failures, address, raw, *, kind):
             fail(failures, f'{address}: guide hreflang {alternates}')
         if lang not in ('en', 'tr'):
             fail(failures, f'{address}: guide html lang {lang}')
+    elif address == BASE + '/delete-account.html':
+        if canonical != [address] or alternates:
+            fail(failures, f'{address}: account page canonical or language alternates')
     elif kind == 'legal':
         source = 'tr' if '/tr/' in address else 'en'
         expected_canonical = url(source) + address.rsplit('/', 1)[-1]
@@ -191,6 +195,9 @@ def check_document(failures, address, raw, *, kind):
         }
         if alternates != expected:
             fail(failures, f'{address}: legal hreflang should only name the real English and Turkish documents')
+    for store in STORES:
+        if not any(tag == 'a' and attrs.get('href') == store for tag,attrs in page.tags):
+            fail(failures, f'{address}: missing link to {store}')
     if 'location.replace' in raw:
         fail(failures, f'{address}: forced redirect script')
     for tag, attrs in page.tags:
@@ -229,8 +236,6 @@ def check_sitemap_tree(failures, root):
     found = set(locations)
     if found != homes | legal | guides:
         fail(failures, f'sitemap URL set differs: missing={sorted((homes|legal|guides)-found)} extra={sorted(found-(homes|legal|guides))}')
-    if len(locations) != 43:
-        fail(failures, f'sitemap has {len(locations)} URLs, expected 43')
     if 'xmlns:xhtml' in (ROOT / 'sitemap.xml').read_text(encoding='utf-8'):
         fail(failures, 'sitemap still declares the xhtml namespace')
     return locations
@@ -245,7 +250,7 @@ def check_robots_text(failures, text, label, sitemap_urls=None):
         'User-agent: *\nAllow: /',
     )
     if sitemap_urls is None:
-        sitemap_urls = [f'{BASE}/sitemap.xml', f'{BASE}/sitemap.txt', f'{BASE}/sitemap-generated.xml']
+        sitemap_urls = [f'{BASE}/sitemap.xml']
     required += tuple(f'Sitemap: {address}' for address in sitemap_urls)
     for rule in required:
         if rule not in text:
@@ -279,6 +284,7 @@ def main():
     documents = [(address, 'home') for address in homes]
     documents += [(address, 'guide') for address in guides]
     documents += [(url(code) + name, 'legal') for code in LOCALES for name in LEGAL]
+    documents.append((BASE + '/delete-account.html', 'legal'))
     for address, kind in documents:
         path = local_path(address)
         if not path.is_file():

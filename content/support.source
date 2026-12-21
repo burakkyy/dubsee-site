@@ -35,85 +35,27 @@
 
         <p class="lang">English</p>
 
-        <h2>Contact</h2>
-        <p>
-          Email:
-          <a href="mailto:dubsee.app@gmail.com?subject=DubSee%20support"
-            >dubsee.app@gmail.com</a
-          >
-        </p>
-        <p>
-          Please include your device model, iOS version, and a short description
-          of the issue.
-        </p>
-
-        <h2>Common questions</h2>
-        <ul>
-          <li>
-            <strong>No dubbing?</strong> Try another video, check your dubbing
-            language in Settings, and make sure the advanced voice pack finished
-            downloading on first launch.
-          </li>
-          <li>
-            <strong>Share sheet not showing DubSee?</strong> Install the App Store
-            build and look for DubSee in the iOS share sheet.
-          </li>
-          <li>
-            <strong>Delete local data?</strong> Uninstalling the app removes
-            on-device library, cache, and settings.
-          </li>
-          <li>
-            <strong>Free vs Pro?</strong> New users can dub three different videos
-            for free and replay those videos anytime. After that, DubSee Pro
-            unlocks unlimited videos, adds 10 voices, and enables background and
-            lock-screen playback. A free trial appears only when the App Store
-            confirms you are eligible.
-          </li>
-        </ul>
-
-        <h2>Legal</h2>
-        <p>
-          <a href="privacy.html">Privacy Policy</a> ·
-          <a href="terms.html">Terms of Use</a>
-        </p>
+        <h2>Contact DubSee support</h2>
+        <p>Write to <a href="mailto:dubsee.app@gmail.com">dubsee.app@gmail.com</a> with your phone model, Android or iOS version and a short description of what happened.</p>
+        <h2>Video and audio</h2>
+        <p><strong>Cannot find DubSee in the share menu?</strong> Copy the link in YouTube and paste it into DubSee. Install the latest version from Google Play on Android or the App Store on iPhone.</p>
+        <p><strong>No dubbing?</strong> Check the caption track in YouTube, your internet connection, the language and the dubbed audio volume. Try another captioned video to check for playback restrictions.</p>
+        <h2>Free access and Pro</h2>
+        <p>New users can dub three different videos for free. Eligible users can then open one new video per day with rewarded ads. Replay is available while the video remains in your history.</p>
+        <p>DubSee Pro includes unlimited ad-free dubbing, 10 voices and background listening. Manage a subscription in the store used for purchase. On Android, open Google Play, then your profile, Payments &amp; subscriptions and Subscriptions. On iPhone, open Settings, your name and Subscriptions.</p>
+        <p><a href="delete-account.html">Delete an account</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
 
         <p class="lang">Türkçe</p>
 
-        <h2>İletişim</h2>
-        <p>
-          E-posta:
-          <a href="mailto:dubsee.app@gmail.com?subject=DubSee%20destek"
-            >dubsee.app@gmail.com</a
-          >
-        </p>
-        <p>
-          Cihaz modeli, sistem sürümü ve sorunun kısa açıklamasını yazmanız
-          yeterli.
-        </p>
-
-        <h2>Sık sorulanlar</h2>
-        <ul>
-          <li>
-            <strong>Dublaj yok?</strong> Başka bir video deneyin, Ayarlar’dan
-            seslendirme dilini kontrol edin ve ilk açılışta gelişmiş ses
-            paketinin indiğinden emin olun.
-          </li>
-          <li>
-            <strong>Paylaş menüsünde yok?</strong> App Store’dan kurulu sürümü
-            kullanın ve iOS paylaş menüsünde DubSee’yi arayın.
-          </li>
-          <li>
-            <strong>Verileri silmek?</strong> Uygulamayı kaldırmak cihazdaki
-            kütüphane ve önbelleği siler.
-          </li>
-          <li>
-            <strong>Ücretsiz ve Pro?</strong> Yeni kullanıcılar üç farklı videoyu
-            ücretsiz dublajlayabilir ve bu videoları istediği zaman tekrar
-            açabilir. Sonrasında DubSee Pro sınırsız video, 10 ses ile arka plan
-            ve kilit ekranı dinleme sunar. Ücretsiz deneme yalnızca App Store
-            uygun bulursa görünür.
-          </li>
-        </ul>
+        <h2>DubSee desteğine ulaş</h2>
+        <p>Telefonunun modelini, Android veya iOS sürümünü ve sorunun kısa bir açıklamasını <a href="mailto:dubsee.app@gmail.com">dubsee.app@gmail.com</a> adresine gönder.</p>
+        <h2>Video ve ses</h2>
+        <p><strong>Paylaş menüsünde DubSee görünmüyor mu?</strong> YouTube bağlantısını kopyalayıp DubSee’ye yapıştır. Güncel sürümü Android’de Google Play’den, iPhone’da App Store’dan indir.</p>
+        <p><strong>Dublaj duyulmuyor mu?</strong> YouTube’da altyazı olup olmadığını, internet bağlantını, dublaj dilini ve ses seviyesini kontrol et. Oynatma kısıtlaması ihtimaline karşı altyazılı başka bir video dene.</p>
+        <h2>Ücretsiz kullanım ve Pro</h2>
+        <p>İlk üç farklı videoyu ücretsiz dublajlayabilirsin. Ardından uygun kullanıcılar ödüllü reklam izleyerek günde bir yeni video açabilir. Geçmişinde kalan videoları yeniden izleyebilirsin.</p>
+        <p>DubSee Pro sınırsız ve reklamsız dublaj, 10 ses ve arka planda dinleme sunar. Aboneliğini satın aldığın mağazadan yönetebilirsin. Android’de Google Play → Profil → Ödemeler ve abonelikler → Abonelikler yolunu, iPhone’da Ayarlar → Adın → Abonelikler yolunu izle.</p>
+        <p><a href="../delete-account.html">Hesap silme</a> · <a href="privacy.html">Gizlilik</a> · <a href="terms.html">Kullanım şartları</a></p>
       </article>
 
       <footer class="foot">
