@@ -7,6 +7,8 @@ from html import escape as esc
 from pathlib import Path
 from xml.sax.saxutils import escape as xml
 from locales import translations
+from markets import localize, store_nav
+from listening import LABELS
 from extras import EXTRAS
 from taglines import TAGLINES
 from search_copy import ABOUT, SEARCH, EXTRA_FAQ
@@ -23,9 +25,12 @@ if not STORE.startswith('https://apps.apple.com/') or not PLAY.startswith('https
     raise ValueError('Both store listings are required')
 STORES = [STORE, PLAY]
 LOCALES = translations()
-HREFLANG = {c:c for c in LOCALES}
 assert set(LOCALES) == set(EXTRAS) == set(SEARCH) == set(ABOUT)
 assert set(LOCALES) == set(json.loads((ROOT / "scripts/supported-languages.json").read_text(encoding='utf-8'))["languages"])
+
+APP_LANGUAGES = list(LOCALES)
+localize(LOCALES, EXTRAS, FACTS, SEARCH, ABOUT, EXTRA_FAQ)
+HREFLANG = {c: ('pt-BR' if c=='pt-br' else c) for c in LOCALES}
 
 PATHS = {
  'arrow': '<path d="m5 12 14 0m-5-5 5 5-5 5"/>',
@@ -77,7 +82,7 @@ def app_schema():
     return {
         '@type': 'SoftwareApplication', '@id': BASE+'/#app', 'name': 'DubSee', 'alternateName': 'DUBSEE',
         'applicationCategory': 'MultimediaApplication', 'operatingSystem': ['Android', 'iOS'],
-        'isAccessibleForFree': True, 'inLanguage': list(LOCALES), 'url': BASE+'/',
+        'isAccessibleForFree': True, 'inLanguage': APP_LANGUAGES, 'url': BASE+'/',
         'publisher': {'@id': BASE+'/#organization'}, 'image': BASE+'/assets/app-icon.png',
         'sameAs': STORES, 'downloadUrl': STORES, 'installUrl': STORES,
         'screenshot': [BASE+'/assets/android-en.jpg', BASE+'/assets/player-1000.webp'],
@@ -113,10 +118,10 @@ def render(code):
       '@context': 'https://schema.org', '@graph': [
         {'@type':'Organization','@id':BASE+'/#organization','name':'DUBSEE','alternateName':'DubSee','url':BASE+'/','logo':BASE+'/assets/app-icon.png','email':CONFIG['support_email'],'description':about['a']},
         {'@type':'WebSite','@id':'https://burakkyy.github.io/#website','url':'https://burakkyy.github.io/','name':'DUBSEE','alternateName':'DubSee','inLanguage':list(LOCALES),'publisher':{'@id':BASE+'/#organization'}},
-        {'@type':'WebPage','@id':url(code)+'#webpage','url':url(code),'name':title,'description':summary,'inLanguage':code,'isPartOf':{'@id':'https://burakkyy.github.io/#website'},'about':{'@id':BASE+'/#app'},'mainEntity':{'@id':BASE+'/#app'}},
+        {'@type':'WebPage','@id':url(code)+'#webpage','url':url(code),'name':title,'description':summary,'inLanguage':HREFLANG[code],'isPartOf':{'@id':'https://burakkyy.github.io/#website'},'about':{'@id':BASE+'/#app'},'mainEntity':{'@id':BASE+'/#app'}},
         {**app_schema(), 'mainEntityOfPage':{'@id':url(code)+'#webpage'}, 'description':about['a'],
          'featureList':[t['realtime'], '31 '+t['languages'], t['unlimited'], t['backgroundbody'], t['boostbody'], t['librarybody']]},
-        {'@type':'FAQPage','@id':url(code)+'#faq','inLanguage':code,'mainEntity':[
+        {'@type':'FAQPage','@id':url(code)+'#faq','inLanguage':HREFLANG[code],'mainEntity':[
             {'@type':'Question','name':item['q'],'acceptedAnswer':{'@type':'Answer','text':item['a']}} for item in questions
         ]}
       ]
@@ -135,12 +140,22 @@ def render(code):
         'tr': ('How does it work?', 'Nasıl çalışır?'),
         'en': ('¿Cómo funciona?', 'How does it work?'),
     }.get(code, ('How it works', t['how']))
-    intro = search['answer'] if code in ('en', 'tr') else about['a']
-    guides_html = home_guide_section(code)
+    intro = search['answer'] if code in LABELS or code in ('en', 'tr') else about['a']
+    guides_html = '' if code in LABELS else home_guide_section(code)
     legal = ''.join(f'<a href="{file}.html">{s(k)} </a>' for k,file in [('privacy','privacy'),('terms','terms'),('support','support')])
+    device_links = ""
+    if code == "tr":
+        t["lead"] = 'DubSee, Android ve iPhone’da YouTube videolarını Türkçe dinlemeni sağlar. Erişilebilir altyazıları Türkçeye çevirir ve videoyla eş zamanlı seslendirir.'
+        device_links = '<p class="section-sub"><a class="text-link" href="android-youtube-video-cevirisi/">Android rehberi</a> · <a class="text-link" href="iphone-youtube-video-cevirisi/">iPhone rehberi</a></p>'
+        legal += '<a rel="external" href="https://apps.apple.com/tr/app/id6814276744?l=tr">App Store Türkiye</a><a rel="external" href="https://play.google.com/store/apps/details?id=app.dublaj.mobile&amp;hl=tr">Google Play Türkçe</a>'
+    if code in LABELS:
+        legal += store_nav(code, STORE, PLAY)
+        article = next(p[code] for p in PAIRS if code in p)
+        device_links = f'<p class="section-sub"><a class="text-link" href="{article["slug"]}/">{esc(article["h1"])}</a></p>'
     schema_json = json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')
+    og = f'<meta property="og:locale" content="{LABELS[code][5]}">' if code in LABELS else ''
     return f'''<!doctype html>
-<html lang="{code}" dir="{'rtl' if code=='ar' else 'ltr'}">
+<html lang="{HREFLANG[code]}" dir="{'rtl' if code=='ar' else 'ltr'}">
 <head>
 <meta charset="utf-8"><meta name="apple-itunes-app" content="app-id=6814276744">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -150,7 +165,7 @@ def render(code):
 <link rel="canonical" href="{url(code)}"><link rel="describedby" href="{BASE}/llms.txt" type="text/plain">
 {alternates}<link rel="alternate" hreflang="x-default" href="{BASE}/">
 <link rel="icon" href="{prefix}assets/app-icon.png" type="image/png"><link rel="apple-touch-icon" href="{prefix}assets/app-icon.png">
-<meta property="og:type" content="website"><meta property="og:site_name" content="DUBSEE"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(summary)}"><meta property="og:url" content="{url(code)}"><meta property="og:image" content="{BASE}/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta property="og:image:alt" content="{esc(summary)}">
+{og}<meta property="og:type" content="website"><meta property="og:site_name" content="DUBSEE"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(summary)}"><meta property="og:url" content="{url(code)}"><meta property="og:image" content="{BASE}/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta property="og:image:alt" content="{esc(summary)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(summary)}"><meta name="twitter:image" content="{BASE}/assets/og.jpg">
 <link rel="stylesheet" href="{prefix}assets/site.css"><link rel="stylesheet" href="{prefix}assets/mobile-refinement.css"><script src="{prefix}assets/site.js" defer></script>
 <script type="application/ld+json">{schema_json}</script>
@@ -160,7 +175,7 @@ def render(code):
 <div class="header-shell"><header class="site-header wrap">{brand()}
 <nav class="main-nav" id="main-nav" aria-label="DUBSEE"><a href="#how">{s('how')}</a><a href="#features">{s('features')}</a><a href="#faq">{s('faq')}</a></nav>
 <div class="header-actions">{store_links(compact=True)}
-<details class="language-picker"><summary aria-label="{s('languages')}">{icon('globe')}<span>{code.upper()}</span></summary><div class="language-panel"><input type="search" data-language-search placeholder="{s('languages')}" aria-label="{s('languages')}" autocomplete="off"><nav class="language-list" aria-label="{s('languages')}">{language_links}</nav></div></details>
+<details class="language-picker"><summary aria-label="{s('languages')}">{icon('globe')}<span>{'BR' if code=='pt-br' else code.upper()}</span></summary><div class="language-panel"><input type="search" data-language-search placeholder="{s('languages')}" aria-label="{s('languages')}" autocomplete="off"><nav class="language-list" aria-label="{s('languages')}">{language_links}</nav></div></details>
 <details class="mobile-menu"><summary aria-label="{s('how')} / {s('features')}">{icon('menu')}</summary><nav aria-label="DUBSEE"><a href="#how">{s('how')}</a><a href="#features">{s('features')}</a><a href="#faq">{s('faq')}</a><a href="privacy.html">{s('privacy')}</a><a href="terms.html">{s('terms')}</a><a href="support.html">{s('support')}</a></nav></details></div></header></div>
 <main id="main">
 <section class="hero"><div class="wrap">
@@ -176,7 +191,7 @@ def render(code):
 <div class="spoken-example" aria-hidden="true"><span class="sound-symbol">{icon("wave")}</span><div><small dir="ltr">{esc(example[0])}</small><strong>{esc(example[1])}</strong></div>{wave()}</div>
 </div></div>
 <div class="metrics"><div class="metric"><strong>31</strong><span>{s('languages')}</span></div><div class="metric"><strong>10</strong><span>{s('voices')} · Pro</span></div><div class="metric">{icon('wave')}<span>{s('realtime')}</span></div></div></div></section>
-<section class="section listen wrap" id="listen" lang="{code}"><h2 class="section-heading">{esc(search['heading'])}</h2><p class="section-sub" id="what">{esc(intro)}</p></section>
+<section class="section listen wrap" id="listen" lang="{code}"><h2 class="section-heading">{esc(search['heading'])}</h2><p class="section-sub" id="what">{esc(intro)}</p>{device_links}</section>
 <section class="section wrap" id="how"><div class="how-heading"><div><p class="eyebrow">DUBSEE / 01</p><h2 class="section-heading">{s('how')}</h2></div><span class="brand-stamp"><img src="{prefix}assets/app-icon.png" alt="" width="32" height="32"></span></div><ol class="steps">{steps}</ol></section>
 <section class="section life"><div class="wrap"><div class="life-heading"><div><p class="eyebrow">DUBSEE / 02</p><h2 class="section-heading">{s('life')}</h2></div></div><div class="stories" id="story-track" data-carousel tabindex="0" role="region" aria-label="{s('life')}"><article class="story study">{picture(prefix,'study',t['studybody'])}<div class="story-copy"><p class="eyebrow">01 / {s('study')}</p><h3>{s('study')}</h3><p>{s('studybody')}</p></div></article><article class="story craft">{picture(prefix,'craft',t['craftbody'])}<div class="story-copy"><p class="eyebrow">02 / {s('craft')}</p><h3>{s('craft')}</h3><p>{s('craftbody')}</p></div></article></div>{controls("story-track",2,t["life"])}</div></section>
 <section class="section features wrap" id="features"><p class="eyebrow">DUBSEE / 03</p><h2 class="section-heading">{s('features')}<span class="blue">.</span></h2><div class="feature-tags"><span>{icon('wave')}{s('unlimited')}</span><span>{icon('shield')}{s('adfree')}</span><span>{icon('globe')}31 {s('languages')}</span><span>{icon('headphones')}Android &amp; iPhone</span></div><div class="feature-grid" id="feature-track" data-carousel tabindex="0" role="region" aria-label="{s('features')}"><article class="feature-card blue-card">{icon('headphones')}<h3>{s('background')}</h3><p>{s('backgroundbody')}</p><div class="mini-player" aria-hidden="true"><img src="{prefix}assets/app-icon.png" alt="" width="35" height="35">{wave()}{icon('play')}</div></article><article class="feature-card">{icon('volume')}<h3>{s('boost')}</h3><p>{s('boostbody')}</p><div class="boost-ui" aria-hidden="true"><div class="boost-label">{icon('volume')}<span>{icon("wave")}</span></div><div class="slider-art"></div></div></article><article class="feature-card">{icon('book')}<h3>{s('library')}</h3><p>{s('librarybody')}</p><div class="library-art" aria-hidden="true"><span>{icon('play')}</span><span>{icon('book')}</span><span>{icon('link')}</span></div></article></div>{controls("feature-track",3,t["features"])}<p class="feature-note">{s('freebody')}</p></section>
@@ -215,9 +230,8 @@ def build():
         for name in ['privacy', 'terms', 'support']:
             locs.append(url(code) + name + '.html')
     locs.append(BASE + '/delete-account.html')
-    for en_url, tr_url in guide_pairs:
-        locs.append(en_url)
-        locs.append(tr_url)
+    for group in guide_pairs:
+        locs.extend(group.values())
     def url_block(loc):
         relative = loc.removeprefix(BASE + '/')
         filename = relative + 'index.html' if not relative or relative.endswith('/') else relative
@@ -260,16 +274,16 @@ def build():
         'User-agent: Bingbot\nAllow: /\n\n'
         'User-agent: *\nAllow: /\n\n'
         f'Sitemap: {BASE}/sitemap.xml\n',
-        encoding='utf-8'
+        encoding='utf-8', newline='\n'
     )
     (ROOT/'llms.txt').write_text(llms_text(), encoding='utf-8')
-    print(f'Built {len(LOCALES)} languages, {len(guide_pairs) * 2} guide pages, sitemap.xml, sitemap.txt, robots.txt and llms.txt.')
+    print(f'Built {len(LOCALES)} languages, {sum(map(len,guide_pairs))} guide pages, sitemap.xml, sitemap.txt, robots.txt and llms.txt.')
 
 def llms_text():
     pages = '\n'.join(f'- [{LOCALES[code]["native"]}]({url(code)}): {SEARCH[code]["heading"]}' for code in LOCALES)
     facts = '\n\n'.join(f'### {LOCALES[code]["native"]}\n\n{ABOUT[code]["q"]}\n\n{ABOUT[code]["a"]}' for code in LOCALES)
     guides = '\n'.join(f'- [{entry[code]["h1"]}]({url(code)}{entry[code]["slug"]}/)'
-                       for entry in PAIRS for code in ('en', 'tr'))
+                       for entry in PAIRS for code in entry)
     answers = '\n\n'.join(f'### {item["q"]}\n\n{item["a"]}' for item in EXTRA_FAQ['en'])
     return f'''# DUBSEE
 

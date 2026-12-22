@@ -35,13 +35,13 @@ Yes. Enable both caption tracks in the player settings. You can compare the two 
 
 - [English](https://burakkyy.github.io/dubsee-site/): What if YouTube has no audio track in my language?
 - [Türkçe](https://burakkyy.github.io/dubsee-site/tr/): YouTube’da Türkçe ses seçeneği yoksa ne yapabilirim?
-- [Deutsch](https://burakkyy.github.io/dubsee-site/de/): YouTube-Videos auf Deutsch übersetzen und anhören
-- [Français](https://burakkyy.github.io/dubsee-site/fr/): Traduire une vidéo YouTube et l’écouter en français
-- [Español](https://burakkyy.github.io/dubsee-site/es/): Traducir vídeos de YouTube y escucharlos en español
-- [Italiano](https://burakkyy.github.io/dubsee-site/it/): Tradurre i video di YouTube e ascoltarli in italiano
-- [Português](https://burakkyy.github.io/dubsee-site/pt/): Traduzir vídeos do YouTube e ouvi-los em português
-- [Nederlands](https://burakkyy.github.io/dubsee-site/nl/): YouTube-video’s naar het Nederlands vertalen en beluisteren
-- [Polski](https://burakkyy.github.io/dubsee-site/pl/): Tłumacz filmów YouTube i odsłuch po polsku
+- [Deutsch](https://burakkyy.github.io/dubsee-site/de/): Wie kann ich ein YouTube-Video ohne deutsche Tonspur auf Deutsch hören?
+- [Français](https://burakkyy.github.io/dubsee-site/fr/): Comment écouter une vidéo YouTube sans piste audio en français ?
+- [Español](https://burakkyy.github.io/dubsee-site/es/): ¿Cómo puedo escuchar un vídeo de YouTube si no tiene audio en español?
+- [Italiano](https://burakkyy.github.io/dubsee-site/it/): Come ascoltare un video di YouTube se manca la traccia audio in italiano?
+- [Português (Portugal)](https://burakkyy.github.io/dubsee-site/pt/): Como ouvir um vídeo do YouTube sem faixa de áudio em português?
+- [Nederlands](https://burakkyy.github.io/dubsee-site/nl/): Hoe beluister ik een YouTube-video zonder Nederlands audiospoor?
+- [Polski](https://burakkyy.github.io/dubsee-site/pl/): Jak obejrzeć film z YouTube po polsku, gdy brakuje polskiej ścieżki dźwiękowej?
 - [Svenska](https://burakkyy.github.io/dubsee-site/sv/): Översätt YouTube-videor och lyssna på svenska
 - [Dansk](https://burakkyy.github.io/dubsee-site/da/): Oversæt YouTube-videoer og lyt på dansk
 - [Suomi](https://burakkyy.github.io/dubsee-site/fi/): Käännä YouTube-videoita ja kuuntele suomeksi
@@ -64,6 +64,7 @@ Yes. Enable both caption tracks in the player settings. You can compare the two 
 - [हिन्दी](https://burakkyy.github.io/dubsee-site/hi/): YouTube वीडियो का अनुवाद करके हिंदी में सुनें
 - [Bahasa Indonesia](https://burakkyy.github.io/dubsee-site/id/): Terjemahkan video YouTube dan dengarkan dalam bahasa Indonesia
 - [Tiếng Việt](https://burakkyy.github.io/dubsee-site/vi/): Dịch video YouTube và nghe bằng tiếng Việt
+- [Português (Brasil)](https://burakkyy.github.io/dubsee-site/pt-br/): Como assistir a um vídeo do YouTube em português se ele só tem áudio em inglês?
 
 ## Guides
 
@@ -73,6 +74,14 @@ Yes. Enable both caption tracks in the player settings. You can compare the two 
 - [iPhone’da YouTube videosu nasıl Türkçeye çevrilir?](https://burakkyy.github.io/dubsee-site/tr/iphone-youtube-video-cevirisi/)
 - [Can I translate a YouTube video without an English audio track?](https://burakkyy.github.io/dubsee-site/youtube-video-translator/)
 - [Türkçe ses seçeneği olmayan YouTube videosunu nasıl dinlerim?](https://burakkyy.github.io/dubsee-site/tr/youtube-videolarini-turkce-dinleme/)
+- [Wie kann ich englische YouTube-Videos auf Deutsch hören?](https://burakkyy.github.io/dubsee-site/de/youtube-videos-auf-deutsch-anhoeren/)
+- [¿Cómo ver un vídeo de YouTube en inglés doblado al español?](https://burakkyy.github.io/dubsee-site/es/escuchar-youtube-en-espanol/)
+- [Come vedere un video di YouTube in inglese doppiato in italiano?](https://burakkyy.github.io/dubsee-site/it/ascoltare-youtube-in-italiano/)
+- [Como assistir a um vídeo em inglês dublado em português no celular?](https://burakkyy.github.io/dubsee-site/pt-br/assistir-youtube-dublado-no-celular/)
+- [Como ouvir em português um vídeo do YouTube em inglês?](https://burakkyy.github.io/dubsee-site/pt/ouvir-youtube-em-portugues/)
+- [Comment regarder une vidéo YouTube en anglais avec un doublage français ?](https://burakkyy.github.io/dubsee-site/fr/ecouter-youtube-en-francais/)
+- [Hoe luister ik in het Nederlands naar een Engelse YouTube-video?](https://burakkyy.github.io/dubsee-site/nl/youtube-in-het-nederlands-luisteren/)
+- [Jak oglądać angielskie filmy na YouTube z polskim lektorem?](https://burakkyy.github.io/dubsee-site/pl/youtube-z-polskim-lektorem/)
 - [How AI dubbing follows the video](https://burakkyy.github.io/dubsee-site/ai-video-dubbing/)
 - [Yapay zekâ dublajı görüntüyü nasıl takip eder?](https://burakkyy.github.io/dubsee-site/tr/yapay-zeka-video-dublaji/)
 
@@ -114,11 +123,11 @@ Che cos’è DUBSEE?
 
 Ascolta i video di YouTube nella tua lingua con DubSee. DubSee traduce i sottotitoli video disponibili e legge la traduzione ad alta voce durante la riproduzione del video. Goditi tutorial, conferenze, interviste e altro ancora in 31 lingue.
 
-### Português
+### Português (Portugal)
 
-O que é o DUBSEE?
+O que é a aplicação DubSee?
 
-Ouça vídeos do YouTube no seu idioma com DubSee. DubSee traduz as legendas de vídeo disponíveis e lê a tradução em voz alta enquanto o vídeo é reproduzido. Desfrute de tutoriais, palestras, entrevistas e muito mais em 31 idiomas.
+O DubSee é uma aplicação de tradução e dobragem para Android e iPhone. Traduz as legendas disponíveis nos vídeos do YouTube e lê a tradução em 31 línguas, respeitando os tempos das legendas.
 
 ### Nederlands
 
@@ -263,3 +272,9 @@ Dengarkan video YouTube dalam bahasa Anda dengan DubSee. DubSee menerjemahkan su
 DUBSEE là gì?
 
 Nghe video YouTube bằng ngôn ngữ của bạn với DubSee. DubSee dịch phụ đề video có sẵn và đọc to bản dịch trong khi video phát. Thưởng thức các hướng dẫn, bài giảng, phỏng vấn và hơn thế nữa bằng 31 ngôn ngữ.
+
+### Português (Brasil)
+
+Para que serve o app DubSee?
+
+O DubSee é um aplicativo de tradução e dublagem de vídeos do YouTube para Android e iPhone. Ele usa os tempos das legendas para ler a tradução em um dos 31 idiomas disponíveis.

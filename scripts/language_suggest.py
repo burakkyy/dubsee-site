@@ -5,12 +5,13 @@ def suggest(page, languages, saved, dismissed, search, supported):
         return ''
     browser = 'en'
     for tag in languages or ['en']:
-        code = str(tag or '').lower().replace('_', '-').split('-')[0]
+        region = str(tag or '').lower().replace('_', '-')
+        code = region if region in supported else region.split('-')[0]
         if code in supported:
             browser = code
             break
     preferred = saved if saved in supported else browser
-    if not preferred or preferred == page or dismissed == preferred:
+    if not preferred or preferred == page.lower() or dismissed == preferred:
         return ''
     return preferred
 

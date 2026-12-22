@@ -1,8 +1,9 @@
-"""Bilingual how-to guides. Keep published slugs stable across updates."""
+"""Localized how-to guides. Keep published slugs stable across updates."""
 import json
 from html import escape
 from pathlib import Path
 from taglines import TAGLINES
+from listening import LABELS, entries
 
 PAIRS = [
     {
@@ -178,13 +179,19 @@ PAIRS = [
 ]
 
 
+listening = next(group for group in PAIRS if group['en']['slug']=='youtube-video-translator')
+listening.update(entries())
+
+
 def home_guide_section(code):
-    if code not in ('en','tr'):
+    if not any(code in group for group in PAIRS):
         return ''
     heading = 'YouTube dubbing guides' if code == 'en' else 'YouTube dublaj rehberleri'
+    if code in LABELS:
+        heading = LABELS[code][0]
     items = ''.join(
         f'<a href="{entry["slug"]}/"><strong>{escape(entry["h1"])}</strong><span>{escape(entry["teaser"])}</span></a>'
-        for entry in (pair[code] for pair in PAIRS)
+        for entry in (pair[code] for pair in PAIRS if code in pair)
     )
     return (
         f'<section class="section wrap" id="guides"><h2 class="section-heading">{heading}</h2>'
@@ -195,10 +202,17 @@ def home_guide_section(code):
 def guide_urls(base):
     found = []
     for pair in PAIRS:
-        en = f"{base}/{pair['en']['slug']}/"
-        tr = f"{base}/tr/{pair['tr']['slug']}/"
-        found.append((en, tr))
+        found.append({code: address(base, code, row) for code, row in pair.items()})
     return found
+
+
+def address(base, code, row):
+    folder = '' if code == 'en' else code + '/'
+    return f"{base}/{folder}{row['slug']}/"
+
+
+def alternates(group):
+    return {('pt-BR' if code == 'pt-br' else code): href for code, href in group.items()} | {'x-default': group['en']}
 
 
 def _href(lang, target, pair):
@@ -207,8 +221,8 @@ def _href(lang, target, pair):
         return './'
     if target == 'en':
         return root + pair['en']['slug'] + '/'
-    if target == 'tr':
-        return root + 'tr/' + pair['tr']['slug'] + '/'
+    if target in pair:
+        return root + target + '/' + pair[target]['slug'] + '/'
     return root + target + '/'
 
 
@@ -217,16 +231,17 @@ def _page(lang, pair, locales, base, application, email, icons, year, lang_list)
     other = 'tr' if lang == 'en' else 'en'
     prefix = '../' if lang == 'en' else '../../'
     home = '../'
-    canonical = f"{base}/{meta['slug']}/" if lang == 'en' else f"{base}/tr/{meta['slug']}/"
-    en_url = f"{base}/{pair['en']['slug']}/"
-    tr_url = f"{base}/tr/{pair['tr']['slug']}/"
+    group = {code: address(base, code, row) for code, row in pair.items()}
+    canonical = group[lang]
+    tag = 'pt-BR' if lang == 'pt-br' else lang
+    links = '\n'.join(f'<link rel="alternate" hreflang="{c}" href="{v}">' for c,v in alternates(group).items())
     other_url = _href(lang, other, pair)
     title = meta['title']
     description = meta['description']
     faqs = [{'q': q, 'a': a} for q, a in meta['faq']]
     related = ''.join(
         f'<a href="../{entry[lang]["slug"]}/">{escape(entry[lang]["h1"])}</a>'
-        for entry in PAIRS if entry != pair
+        for entry in PAIRS if entry != pair and lang in entry
     )
     faq_html = ''.join(
         f'<details class="faq-item"><summary>{escape(item["q"])}</summary><p>{escape(item["a"])}</p></details>'
@@ -239,15 +254,17 @@ def _page(lang, pair, locales, base, application, email, icons, year, lang_list)
         for code, row in locales.items()
     )
     crumbs_home = 'Home' if lang == 'en' else 'Ana sayfa'
+    if lang in LABELS:
+        crumbs_home = LABELS[lang][1]
     schema = {
         '@context': 'https://schema.org',
         '@graph': [
             {'@type': 'BreadcrumbList', 'itemListElement': [
-                {'@type': 'ListItem', 'position': 1, 'name': crumbs_home, 'item': base + ('/' if lang == 'en' else '/tr/')},
+                {'@type': 'ListItem', 'position': 1, 'name': crumbs_home, 'item': base + ('/' if lang == 'en' else f'/{lang}/')},
                 {'@type': 'ListItem', 'position': 2, 'name': meta['h1'], 'item': canonical},
             ]},
-            {'@type': 'WebPage', '@id': canonical + '#webpage', 'url': canonical, 'name': title, 'description': description, 'inLanguage': lang, 'isPartOf': {'@id': 'https://burakkyy.github.io/#website'}, 'about': {'@id': application['@id']}},
-            {'@type': 'FAQPage', 'inLanguage': lang, 'mainEntity': [
+            {'@type': 'WebPage', '@id': canonical + '#webpage', 'url': canonical, 'name': title, 'description': description, 'inLanguage': tag, 'isPartOf': {'@id': 'https://burakkyy.github.io/#website'}, 'about': {'@id': application['@id']}},
+            {'@type': 'FAQPage', 'inLanguage': tag, 'mainEntity': [
                 {'@type': 'Question', 'name': item['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': item['a']}} for item in faqs
             ]},
             application,
@@ -260,20 +277,26 @@ def _page(lang, pair, locales, base, application, email, icons, year, lang_list)
     privacy = escape('Privacy' if lang == 'en' else 'Gizlilik')
     terms = escape('Terms' if lang == 'en' else 'Kullanım şartları')
     support = escape('Support' if lang == 'en' else 'Destek')
+    questions = 'Questions' if lang == 'en' else 'Sorular'
+    more = 'Related guides' if lang == 'en' else 'İlgili rehberler'
+    locale = 'tr_TR' if lang == 'tr' else 'en_US'
+    if lang in LABELS:
+        _, _, questions, more, _, locale = LABELS[lang]
+        row = locales[lang]
+        nav_how, nav_features, nav_faq, privacy, terms, support = (escape(row[k]) for k in ('how','features','faq','privacy','terms','support'))
+        related = f'<a href="../#how">{nav_how}</a><a href="../#features">{nav_features}</a><a href="../#faq">{nav_faq}</a>'
     disclaimer = escape(locales[lang]['disclaimer'])
     schema_json = json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c')
     return f'''<!doctype html>
-<html lang="{lang}" dir="ltr">
+<html lang="{tag}" dir="ltr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{escape(title)}</title><meta name="description" content="{escape(description, quote=True)}">
 <meta name="theme-color" content="#ffffff"><meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{canonical}">
-<link rel="alternate" hreflang="en" href="{en_url}">
-<link rel="alternate" hreflang="tr" href="{tr_url}">
-<link rel="alternate" hreflang="x-default" href="{en_url}">
+{links}
 <link rel="icon" href="{prefix}assets/app-icon.png" type="image/png"><link rel="apple-touch-icon" href="{prefix}assets/app-icon.png">
-<meta property="og:type" content="article"><meta property="og:site_name" content="DUBSEE"><meta property="og:locale" content="{'tr_TR' if lang == 'tr' else 'en_US'}"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{base}/assets/og.jpg">
+<meta property="og:type" content="article"><meta property="og:site_name" content="DUBSEE"><meta property="og:locale" content="{locale}"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{base}/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(title, quote=True)}"><meta name="twitter:description" content="{escape(description, quote=True)}"><meta name="twitter:image" content="{base}/assets/og.jpg">
 <link rel="stylesheet" href="{prefix}assets/site.css"><link rel="stylesheet" href="{prefix}assets/mobile-refinement.css"><script src="{prefix}assets/site.js" defer></script>
 <script type="application/ld+json">{schema_json}</script>
@@ -283,7 +306,7 @@ def _page(lang, pair, locales, base, application, email, icons, year, lang_list)
 <div class="header-shell"><header class="site-header wrap"><a class="brand" href="{home}" aria-label="DUBSEE"><img src="{prefix}assets/app-icon.png" width="37" height="37" alt=""><span class="brand-copy"><strong>DUBSEE</strong><small>{escape(TAGLINES[lang])}</small></span></a>
 <nav class="main-nav" id="main-nav" aria-label="DUBSEE"><a href="{home}#how">{nav_how}</a><a href="{home}#features">{nav_features}</a><a href="{home}#faq">{nav_faq}</a></nav>
 <div class="header-actions">{icons['shortcuts']}
-<details class="language-picker"><summary aria-label="{escape(locales[lang]['languages'])}">{icons['globe']}<span>{lang.upper()}</span></summary><div class="language-panel"><input type="search" data-language-search placeholder="{escape(locales[lang]['languages'], quote=True)}" aria-label="{escape(locales[lang]['languages'], quote=True)}" autocomplete="off"><nav class="language-list" aria-label="{escape(locales[lang]['languages'], quote=True)}">{options}</nav></div></details>
+<details class="language-picker"><summary aria-label="{escape(locales[lang]['languages'])}">{icons['globe']}<span>{'BR' if lang=='pt-br' else lang.upper()}</span></summary><div class="language-panel"><input type="search" data-language-search placeholder="{escape(locales[lang]['languages'], quote=True)}" aria-label="{escape(locales[lang]['languages'], quote=True)}" autocomplete="off"><nav class="language-list" aria-label="{escape(locales[lang]['languages'], quote=True)}">{options}</nav></div></details>
 <details class="mobile-menu"><summary aria-label="{nav_how}">{icons['menu']}</summary><nav aria-label="DUBSEE"><a href="{home}#how">{nav_how}</a><a href="{home}#features">{nav_features}</a><a href="{home}#faq">{nav_faq}</a><a href="../privacy.html">{privacy}</a><a href="../terms.html">{terms}</a><a href="../support.html">{support}</a></nav></details></div></header></div>
 <main id="main" class="legal-page guide-page wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="{home}">{crumbs_home}</a><span aria-hidden="true">/</span><span>{escape(meta['h1'])}</span></nav>
@@ -291,9 +314,9 @@ def _page(lang, pair, locales, base, application, email, icons, year, lang_list)
 <h1 class="section-heading">{escape(meta['h1'])}</h1>
 <p class="section-sub">{escape(description)}</p>
 <p class="section-sub"><a class="text-link" lang="{other}" href="{other_url}">{'Türkçe' if lang == 'en' else 'English'}</a></p>
-<article class="legal-copy">{body}<h2>{'Questions' if lang == 'en' else 'Sorular'}</h2><div class="faq-list">{faq_html}</div>
+<article class="legal-copy">{body}<h2>{questions}</h2><div class="faq-list">{faq_html}</div>
 {icons['stores']}
-<h2>{'Related guides' if lang == 'en' else 'İlgili rehberler'}</h2><nav class="related">{related}</nav>
+<h2>{more}</h2><nav class="related">{related}</nav>
 <p><a href="mailto:{escape(email)}">{escape(email)}</a></p>
 </article>
 </main>
@@ -303,10 +326,10 @@ def _page(lang, pair, locales, base, application, email, icons, year, lang_list)
 
 def write_guides(root, locales, base, application, email, icons, year):
     root = Path(root)
-    lang_list = ', '.join(locales[code]['native'] for code in locales)
+    lang_list = ', '.join('Português' if c == 'pt' else locales[c]['native'] for c in application['inLanguage'])
     for pair in PAIRS:
-        for lang in ('en', 'tr'):
-            folder = root / pair[lang]['slug'] if lang == 'en' else root / 'tr' / pair[lang]['slug']
+        for lang in pair:
+            folder = root / pair[lang]['slug'] if lang == 'en' else root / lang / pair[lang]['slug']
             folder.mkdir(parents=True, exist_ok=True)
             html = _page(lang, pair, locales, base, application, email, icons, year, lang_list)
             (folder / 'index.html').write_text(html, encoding='utf-8')

@@ -6,6 +6,10 @@ from language_suggest import suggest
 ROOT = Path(__file__).resolve().parents[1]
 config = json.loads((ROOT / 'config.json').read_text(encoding='utf-8'))
 supported = json.loads((ROOT / 'scripts' / 'supported-languages.json').read_text(encoding='utf-8'))['languages']
+supported = [*supported, 'pt-br']
+assert suggest('en',['pt-BR'],'','','',supported)=='pt-br'
+assert suggest('pt-BR',['pt-BR'],'','','',supported)==''
+assert suggest('en',['pt-PT'],'','','',supported)=='pt'
 base = config['base_url'].rstrip('/') + '/'
 
 def page(code, name='index.html'):

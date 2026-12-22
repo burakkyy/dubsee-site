@@ -2,9 +2,9 @@
 
 ## Site haritası
 
-[Kök site haritası dizini](https://burakkyy.github.io/sitemap.xml) iki haritaya işaret eder.
+[Kök site haritası](https://burakkyy.github.io/sitemap.xml) proje sayfalarını ve kök ana sayfayı doğrudan listeler. Proje derlendikten sonra `python scripts/host_sitemap.py ../burakkyy.github.io` komutuyla kök depo kopyasını güncelleyin. Son parametre kök deponun yerel yoludur. İki depodaki değişiklikleri birlikte yayımlayın.
 
-- [Proje site haritası](https://burakkyy.github.io/dubsee-site/sitemap.xml) 31 dil ana sayfası, 8 rehber, 6 destek ve hukuk sayfası ile 1 hesap silme sayfasını kapsar.
+- [Proje site haritası](https://burakkyy.github.io/dubsee-site/sitemap.xml) 31 dilde 32 ana sayfa (Portekiz ve Brezilya ayrı), 16 rehber, 6 destek ve hukuk sayfası ile 1 hesap silme sayfasını kapsar.
 - [Kök ana sayfa haritası](https://burakkyy.github.io/sitemap-home.xml) yalnızca alan adı kökünü listeler.
 
 Proje üreticisi eski sitemap-pages.xml, sitemap-generated.xml, sitemap-index.xml ve sitemap.txt adreslerini aynı URL listesiyle uyumlu tutar. Yeni gönderimlerde ana haritayı kullanın. Son değişiklik tarihi, HTML aynı kaldığında korunur. Apple oturum açma dönüş adresi noindex olarak kalır.

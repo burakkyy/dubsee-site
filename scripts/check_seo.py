@@ -19,7 +19,8 @@ from urllib.parse import urlsplit, unquote
 from urllib.request import Request, urlopen
 
 from build import BASE, CONFIG, LOCALES, ROOT, STORES, url
-from guides import guide_urls
+from guides import guide_urls, alternates as guide_alts
+from build import HREFLANG
 
 SITEMAP_NS = {
     'sm': 'http://www.sitemaps.org/schemas/sitemap/0.9',
@@ -101,7 +102,7 @@ def local_path(address):
 def expected_locations():
     homes = {url(code) for code in LOCALES}
     legal = {url(code) + name for code in ('en', 'tr') for name in LEGAL}
-    guides = {address for pair in guide_urls(BASE) for address in pair}
+    guides = {address for pair in guide_urls(BASE) for address in pair.values()}
     legal.add(BASE + '/delete-account.html')
     return homes, legal, guides
 
@@ -132,13 +133,13 @@ def check_document(failures, address, raw, *, kind):
         fail(failures, f'{address}: missing meta description')
     if kind == 'home':
         code = 'en' if address == url('en') else address.rstrip('/').rsplit('/', 1)[-1]
-        if lang != code:
+        if lang != HREFLANG[code]:
             fail(failures, f'{address}: html lang is {lang}, expected {code}')
         if code == 'ar' and direction != 'rtl':
             fail(failures, f'{address}: Arabic page is not dir=rtl')
         if canonical != [address]:
             fail(failures, f'{address}: canonical {canonical} is not the page itself')
-        expected = {code: url(code) for code in LOCALES}
+        expected = {HREFLANG[code]: url(code) for code in LOCALES}
         expected['x-default'] = BASE + '/'
         if alternates != expected:
             missing = set(expected) - set(alternates)
@@ -174,11 +175,11 @@ def check_document(failures, address, raw, *, kind):
     elif kind == 'guide':
         if canonical != [address]:
             fail(failures, f'{address}: guide canonical {canonical}')
-        pair = next(pair for pair in guide_urls(BASE) if address in pair)
-        expected = {'en': pair[0], 'tr': pair[1], 'x-default': pair[0]}
+        pair = next(pair for pair in guide_urls(BASE) if address in pair.values())
+        expected = guide_alts(pair)
         if alternates != expected:
             fail(failures, f'{address}: guide hreflang {alternates}')
-        if lang not in ('en', 'tr'):
+        if expected.get(lang) != address:
             fail(failures, f'{address}: guide html lang {lang}')
     elif address == BASE + '/delete-account.html':
         if canonical != [address] or alternates:
@@ -295,8 +296,8 @@ def main():
     if live:
         host = 'https://burakkyy.github.io/'
         status, _, data = fetch(host + 'sitemap.xml')
-        if status != 200 or {e.find('{*}loc').text for e in ET.fromstring(data)} != {BASE + '/sitemap.xml', host + 'sitemap-home.xml'}:
-            fail(failures, 'host sitemap must point to project and home sitemaps')
+        if status != 200 or {e.find('{*}loc').text for e in ET.fromstring(data)} != set(locations) | {host}:
+            fail(failures, 'host sitemap must list all project pages plus the domain root')
         status, _, data = fetch(host + 'sitemap-home.xml')
         if status != 200 or [e.find('{*}loc').text for e in ET.fromstring(data)] != [host]:
             fail(failures, 'host homepage sitemap')
@@ -333,7 +334,7 @@ def main():
             fail(failures, f'host robots.txt status {status}')
         else:
             text = body.decode('utf-8')
-            check_robots_text(failures, text, 'host robots.txt', ['https://burakkyy.github.io/sitemap.xml'])
+            check_robots_text(failures, text, 'host robots.txt', ['https://burakkyy.github.io/sitemap.xml', BASE + '/sitemap.xml'])
             wildcard = 'User-agent: *'.encode('utf-8')
             if wildcard not in body:
                 fail(failures, 'host robots.txt wildcard line is not the raw asterisk byte')

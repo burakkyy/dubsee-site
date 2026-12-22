@@ -3,11 +3,12 @@ window.dubseeSuggest = function (page, languages, saved, dismissed, search, supp
   const norm = tag => String(tag || '').toLowerCase().split(/[-_]/)[0];
   let browser = 'en';
   for (const tag of (languages && languages.length ? languages : ['en'])) {
-    const code = norm(tag);
+    const region = String(tag || '').toLowerCase().replace('_', '-');
+    const code = supported.includes(region) ? region : norm(tag);
     if (supported.indexOf(code) !== -1) { browser = code; break; }
   }
   const preferred = supported.indexOf(saved) !== -1 ? saved : browser;
-  if (!preferred || preferred === page || dismissed === preferred) return '';
+  if (!preferred || preferred === page.toLowerCase() || dismissed === preferred) return '';
   return preferred;
 };
 
@@ -34,6 +35,7 @@ window.dubseeSuggest = function (page, languages, saved, dismissed, search, supp
     fr: {q: 'Continuer en français ?', yes: 'Continuer', no: 'Pas maintenant'},
     es: {q: '¿Seguir en español?', yes: 'Seguir', no: 'Ahora no'},
     it: {q: 'Continuare in italiano?', yes: 'Continua', no: 'Non ora'},
+    'pt-br': {q: 'Continuar em português do Brasil?', yes: 'Continuar', no: 'Agora não'},
     pt: {q: 'Continuar em português?', yes: 'Continuar', no: 'Agora não'},
     nl: {q: 'Verder in het Nederlands?', yes: 'Verder', no: 'Niet nu'},
     pl: {q: 'Kontynuować po polsku?', yes: 'Kontynuuj', no: 'Nie teraz'},

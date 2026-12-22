@@ -9,7 +9,8 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from build import ROOT, BASE, CONFIG, LOCALES, HREFLANG, STORES, url
 from search_copy import ABOUT, SEARCH
-from guides import guide_urls
+from guides import guide_urls, alternates
+from build import APP_LANGUAGES
 
 class Page(HTMLParser):
     def __init__(self,text):
@@ -48,7 +49,7 @@ def check():
     for code in LOCALES:
         file=ROOT/('index.html' if code=='en' else code+'/index.html')
         text=file.read_text(encoding='utf-8');p=Page(text)
-        require(any(tag=='html' and a.get('lang')==code for tag,a in p.tags),f'{code}: document language')
+        require(any(tag=='html' and a.get('lang')==HREFLANG[code] for tag,a in p.tags),f'{code}: document language')
         if code=='ar':require('dir="rtl"' in text,'ar: RTL missing')
         canon=[a['href'] for tag,a in p.tags if tag=='link' and a.get('rel')=='canonical']
         require(canon==[url(code)],f'{code}: canonical')
@@ -61,7 +62,7 @@ def check():
         require([(q['name'],q['acceptedAnswer']['text']) for q in schema['@graph'][-1]['mainEntity']]==visible,f'{code}: visible FAQ agreement')
         app=next(node for node in schema['@graph'] if node['@type']=='SoftwareApplication')
         require(app['description']==ABOUT[code]['a'] and app['isAccessibleForFree'] is True, f'{code}: application facts')
-        require(set(app.get('inLanguage',[]))==set(LOCALES), f'{code}: app languages')
+        require(set(app.get('inLanguage',[]))==set(APP_LANGUAGES), f'{code}: app languages')
         require(app.get('operatingSystem')==['Android','iOS'], f'{code}: app platforms')
         for field in ('sameAs','installUrl','downloadUrl'):
             require(app.get(field)==STORES, f'{code}: {field} must name both stores')
@@ -76,7 +77,7 @@ def check():
     ns={'sm':'http://www.sitemaps.org/schemas/sitemap/0.9','x':'http://www.w3.org/1999/xhtml'}
     sitemap=ET.parse(ROOT/'sitemap.xml').getroot()
     locations={x.find('sm:loc',ns).text for x in sitemap}
-    guide_locations={address for pair in guide_urls(BASE) for address in pair}
+    guide_locations={address for pair in guide_urls(BASE) for address in pair.values()}
     expected={url(c) for c in LOCALES}|{url(c)+x+'.html' for c in ['en','tr'] for x in ['privacy','terms','support']}|guide_locations|{BASE+'/delete-account.html'}
     require(locations==expected,'sitemap locations')
     require(len(list(sitemap))==len(locations),'sitemap has no duplicate URLs')
@@ -113,8 +114,8 @@ def check():
             require('name="robots" content="noindex"' in file.read_text(encoding='utf-8'),'auth callback must stay noindex')
             continue
         require('location.replace' not in file.read_text(encoding='utf-8') and 'data-auto-language' not in file.read_text(encoding='utf-8'), f'{file.name}: forced language redirect')
-    for en_url, tr_url in guide_urls(BASE):
-        for address in (en_url, tr_url):
+    for group in guide_urls(BASE):
+        for address in group.values():
             guide_file=ROOT/address.removeprefix(BASE+'/')
             if guide_file.is_dir(): guide_file=guide_file/'index.html'
             guide_text=guide_file.read_text(encoding='utf-8')
@@ -122,7 +123,7 @@ def check():
             guide_canon=[a['href'] for tag,a in guide_page.tags if tag=='link' and a.get('rel')=='canonical']
             require(guide_canon==[address], f'guide canonical {address}')
             guide_alts={a.get('hreflang'):a.get('href') for tag,a in guide_page.tags if tag=='link' and a.get('rel')=='alternate'}
-            require(guide_alts=={'en':en_url,'tr':tr_url,'x-default':en_url}, f'guide hreflang {address}')
+            require(guide_alts==alternates(group), f'guide hreflang {address}')
             require('support.html' in guide_text and all(link in guide_text for link in STORES), f'guide keeps support and store links {address}')
             guide_schema=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', guide_text).group(1))
             guide_faq=next(node for node in guide_schema['@graph'] if node['@type']=='FAQPage')
