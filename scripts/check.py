@@ -24,7 +24,7 @@ def check():
     failures=[]; checked_links=0
     def require(ok,msg):
         if not ok: failures.append(msg)
-    files=sorted({*ROOT.glob('*.html'), *ROOT.glob('*/*.html'), *ROOT.glob('*/*/index.html')})
+    files=sorted({*ROOT.glob('*.html'), *ROOT.glob('*/*.html'), *ROOT.glob('*/*/index.html')}-set(ROOT.glob('google*.html')))
     for file in files:
         text=file.read_text(encoding='utf-8');p=Page(text)
         ids={a['id'] for _,a in p.tags if 'id' in a}
