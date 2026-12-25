@@ -1,6 +1,6 @@
 # DubSee mobil web sitesi
 
-[DubSee](https://burakkyy.github.io/dubsee-site/) Android ve iPhone için YouTube video çevirisi ve dublajını 31 dilde tanıtır. Türkçe ve İngilizce rehberler altyazı gereksinimlerini, cihazlarda bağlantı paylaşmayı ve ses ayarlarını anlatır.
+[DubSee](https://dubsee.app/) Android ve iPhone için YouTube video çevirisi ve dublajını 31 dilde tanıtır. Türkçe ve İngilizce rehberler altyazı gereksinimlerini, cihazlarda bağlantı paylaşmayı ve ses ayarlarını anlatır.
 
 ## Üretim
 
@@ -24,4 +24,4 @@ node scripts/check_language_routing.cjs
 - `content/*.source` gizlilik, kullanım şartları ve destek içeriklerinin İngilizce ve Türkçe kaynaklarıdır. Diğer dillerde İngilizce içeriğin asıl adresi kullanılır. Tekil hesap silme sayfası `delete-account.html` dosyasıdır.
 - `assets/site.css` ve `assets/mobile-refinement.css` yerleşimi, `assets/site.js` dil önerisini ve etkileşimleri yönetir. Ana metin, bağlantılar ve SSS JavaScript kapalıyken de okunur.
 
-[Alan adı kökü](https://github.com/burakkyy/burakkyy.github.io) ayrı bir depodadır. Mağaza bağlantıları veya yayın yolu değişirse kök sayfayı da güncelleyin. [Google ayarları](GOOGLE-SETUP-TR.md) ve [kontroller](QA-TR.md) ek ayrıntıları içerir.
+Site https://dubsee.app adresinde yayınlanır. burakkyy.github.io deposu yalnızca eski kök adres içindir. [Google ayarları](GOOGLE-SETUP-TR.md) ve [kontroller](QA-TR.md) ek ayrıntıları içerir.

@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://burakkyy.github.io/dubsee-site/sitemap.xml
+Sitemap: https://dubsee.app/sitemap.xml

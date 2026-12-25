@@ -263,7 +263,7 @@ def _page(lang, pair, locales, base, application, email, icons, year, lang_list)
                 {'@type': 'ListItem', 'position': 1, 'name': crumbs_home, 'item': base + ('/' if lang == 'en' else f'/{lang}/')},
                 {'@type': 'ListItem', 'position': 2, 'name': meta['h1'], 'item': canonical},
             ]},
-            {'@type': 'WebPage', '@id': canonical + '#webpage', 'url': canonical, 'name': title, 'description': description, 'inLanguage': tag, 'isPartOf': {'@id': 'https://burakkyy.github.io/#website'}, 'about': {'@id': application['@id']}},
+            {'@type': 'WebPage', '@id': canonical + '#webpage', 'url': canonical, 'name': title, 'description': description, 'inLanguage': tag, 'isPartOf': {'@id': 'https://dubsee.app/#website'}, 'about': {'@id': application['@id']}},
             {'@type': 'FAQPage', 'inLanguage': tag, 'mainEntity': [
                 {'@type': 'Question', 'name': item['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': item['a']}} for item in faqs
             ]},

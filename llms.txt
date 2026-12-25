@@ -4,8 +4,8 @@
 
 - [Google Play for Android](https://play.google.com/store/apps/details?id=app.dublaj.mobile)
 - [App Store for iPhone](https://apps.apple.com/app/id6814276744)
-- [Official website](https://burakkyy.github.io/dubsee-site/)
-- [Support](https://burakkyy.github.io/dubsee-site/support.html) · dubsee.app@gmail.com
+- [Official website](https://dubsee.app/)
+- [Support](https://dubsee.app/support.html) · dubsee.app@gmail.com
 
 DubSee works with regular YouTube videos that have accessible captions and allow embedded playback. Shorts and live streams are unsupported. Some videos have playback or regional restrictions.
 
@@ -33,57 +33,57 @@ Yes. Enable both caption tracks in the player settings. You can compare the two 
 
 ## Language pages
 
-- [English](https://burakkyy.github.io/dubsee-site/): What if YouTube has no audio track in my language?
-- [Türkçe](https://burakkyy.github.io/dubsee-site/tr/): YouTube’da Türkçe ses seçeneği yoksa ne yapabilirim?
-- [Deutsch](https://burakkyy.github.io/dubsee-site/de/): Wie kann ich ein YouTube-Video ohne deutsche Tonspur auf Deutsch hören?
-- [Français](https://burakkyy.github.io/dubsee-site/fr/): Comment écouter une vidéo YouTube sans piste audio en français ?
-- [Español](https://burakkyy.github.io/dubsee-site/es/): ¿Cómo puedo escuchar un vídeo de YouTube si no tiene audio en español?
-- [Italiano](https://burakkyy.github.io/dubsee-site/it/): Come ascoltare un video di YouTube se manca la traccia audio in italiano?
-- [Português (Portugal)](https://burakkyy.github.io/dubsee-site/pt/): Como ouvir um vídeo do YouTube sem faixa de áudio em português?
-- [Nederlands](https://burakkyy.github.io/dubsee-site/nl/): Hoe beluister ik een YouTube-video zonder Nederlands audiospoor?
-- [Polski](https://burakkyy.github.io/dubsee-site/pl/): Jak obejrzeć film z YouTube po polsku, gdy brakuje polskiej ścieżki dźwiękowej?
-- [Svenska](https://burakkyy.github.io/dubsee-site/sv/): Översätt YouTube-videor och lyssna på svenska
-- [Dansk](https://burakkyy.github.io/dubsee-site/da/): Oversæt YouTube-videoer og lyt på dansk
-- [Suomi](https://burakkyy.github.io/dubsee-site/fi/): Käännä YouTube-videoita ja kuuntele suomeksi
-- [Ελληνικά](https://burakkyy.github.io/dubsee-site/el/): Μετάφρασε βίντεο YouTube και άκου τα ελληνικά
-- [Čeština](https://burakkyy.github.io/dubsee-site/cs/): Překládej videa z YouTube a poslouchej česky
-- [Slovenčina](https://burakkyy.github.io/dubsee-site/sk/): Prekladaj videá z YouTube a počúvaj po slovensky
-- [Slovenščina](https://burakkyy.github.io/dubsee-site/sl/): Prevajaj videe YouTube in poslušaj slovensko
-- [Hrvatski](https://burakkyy.github.io/dubsee-site/hr/): Prevedi YouTube videozapise i slušaj ih na hrvatskom
-- [Magyar](https://burakkyy.github.io/dubsee-site/hu/): Fordítsd a YouTube-videókat és hallgasd magyarul
-- [Română](https://burakkyy.github.io/dubsee-site/ro/): Traduce videoclipuri YouTube și ascultă-le în română
-- [Български](https://burakkyy.github.io/dubsee-site/bg/): Превеждай YouTube видеа и ги слушай на български
-- [Eesti](https://burakkyy.github.io/dubsee-site/et/): Tõlgi YouTube’i videod ja kuula neid eesti keeles
-- [Latviešu](https://burakkyy.github.io/dubsee-site/lv/): Tulko YouTube video un klausies tos latviski
-- [Lietuvių](https://burakkyy.github.io/dubsee-site/lt/): Versk YouTube įrašus ir klausyk jų lietuviškai
-- [Русский](https://burakkyy.github.io/dubsee-site/ru/): Переводите видео YouTube и слушайте на русском
-- [Українська](https://burakkyy.github.io/dubsee-site/uk/): Перекладайте відео YouTube і слухайте українською
-- [العربية](https://burakkyy.github.io/dubsee-site/ar/): ترجم فيديوهات يوتيوب واستمع إليها بالعربية
-- [日本語](https://burakkyy.github.io/dubsee-site/ja/): YouTube動画を翻訳して日本語で聴く
-- [한국어](https://burakkyy.github.io/dubsee-site/ko/): 유튜브 영상을 번역하고 한국어로 듣기
-- [हिन्दी](https://burakkyy.github.io/dubsee-site/hi/): YouTube वीडियो का अनुवाद करके हिंदी में सुनें
-- [Bahasa Indonesia](https://burakkyy.github.io/dubsee-site/id/): Terjemahkan video YouTube dan dengarkan dalam bahasa Indonesia
-- [Tiếng Việt](https://burakkyy.github.io/dubsee-site/vi/): Dịch video YouTube và nghe bằng tiếng Việt
-- [Português (Brasil)](https://burakkyy.github.io/dubsee-site/pt-br/): Como assistir a um vídeo do YouTube em português se ele só tem áudio em inglês?
+- [English](https://dubsee.app/): What if YouTube has no audio track in my language?
+- [Türkçe](https://dubsee.app/tr/): YouTube’da Türkçe ses seçeneği yoksa ne yapabilirim?
+- [Deutsch](https://dubsee.app/de/): Wie kann ich ein YouTube-Video ohne deutsche Tonspur auf Deutsch hören?
+- [Français](https://dubsee.app/fr/): Comment écouter une vidéo YouTube sans piste audio en français ?
+- [Español](https://dubsee.app/es/): ¿Cómo puedo escuchar un vídeo de YouTube si no tiene audio en español?
+- [Italiano](https://dubsee.app/it/): Come ascoltare un video di YouTube se manca la traccia audio in italiano?
+- [Português (Portugal)](https://dubsee.app/pt/): Como ouvir um vídeo do YouTube sem faixa de áudio em português?
+- [Nederlands](https://dubsee.app/nl/): Hoe beluister ik een YouTube-video zonder Nederlands audiospoor?
+- [Polski](https://dubsee.app/pl/): Jak obejrzeć film z YouTube po polsku, gdy brakuje polskiej ścieżki dźwiękowej?
+- [Svenska](https://dubsee.app/sv/): Översätt YouTube-videor och lyssna på svenska
+- [Dansk](https://dubsee.app/da/): Oversæt YouTube-videoer og lyt på dansk
+- [Suomi](https://dubsee.app/fi/): Käännä YouTube-videoita ja kuuntele suomeksi
+- [Ελληνικά](https://dubsee.app/el/): Μετάφρασε βίντεο YouTube και άκου τα ελληνικά
+- [Čeština](https://dubsee.app/cs/): Překládej videa z YouTube a poslouchej česky
+- [Slovenčina](https://dubsee.app/sk/): Prekladaj videá z YouTube a počúvaj po slovensky
+- [Slovenščina](https://dubsee.app/sl/): Prevajaj videe YouTube in poslušaj slovensko
+- [Hrvatski](https://dubsee.app/hr/): Prevedi YouTube videozapise i slušaj ih na hrvatskom
+- [Magyar](https://dubsee.app/hu/): Fordítsd a YouTube-videókat és hallgasd magyarul
+- [Română](https://dubsee.app/ro/): Traduce videoclipuri YouTube și ascultă-le în română
+- [Български](https://dubsee.app/bg/): Превеждай YouTube видеа и ги слушай на български
+- [Eesti](https://dubsee.app/et/): Tõlgi YouTube’i videod ja kuula neid eesti keeles
+- [Latviešu](https://dubsee.app/lv/): Tulko YouTube video un klausies tos latviski
+- [Lietuvių](https://dubsee.app/lt/): Versk YouTube įrašus ir klausyk jų lietuviškai
+- [Русский](https://dubsee.app/ru/): Переводите видео YouTube и слушайте на русском
+- [Українська](https://dubsee.app/uk/): Перекладайте відео YouTube і слухайте українською
+- [العربية](https://dubsee.app/ar/): ترجم فيديوهات يوتيوب واستمع إليها بالعربية
+- [日本語](https://dubsee.app/ja/): YouTube動画を翻訳して日本語で聴く
+- [한국어](https://dubsee.app/ko/): 유튜브 영상을 번역하고 한국어로 듣기
+- [हिन्दी](https://dubsee.app/hi/): YouTube वीडियो का अनुवाद करके हिंदी में सुनें
+- [Bahasa Indonesia](https://dubsee.app/id/): Terjemahkan video YouTube dan dengarkan dalam bahasa Indonesia
+- [Tiếng Việt](https://dubsee.app/vi/): Dịch video YouTube và nghe bằng tiếng Việt
+- [Português (Brasil)](https://dubsee.app/pt-br/): Como assistir a um vídeo do YouTube em português se ele só tem áudio em inglês?
 
 ## Guides
 
-- [How to dub a YouTube video on Android](https://burakkyy.github.io/dubsee-site/how-to-translate-youtube-videos-on-android/)
-- [Android’de YouTube videosu Türkçe dublajla nasıl izlenir?](https://burakkyy.github.io/dubsee-site/tr/android-youtube-video-cevirisi/)
-- [How to translate YouTube videos on iPhone](https://burakkyy.github.io/dubsee-site/how-to-translate-youtube-videos-on-iphone/)
-- [iPhone’da YouTube videosu nasıl Türkçeye çevrilir?](https://burakkyy.github.io/dubsee-site/tr/iphone-youtube-video-cevirisi/)
-- [Can I translate a YouTube video without an English audio track?](https://burakkyy.github.io/dubsee-site/youtube-video-translator/)
-- [Türkçe ses seçeneği olmayan YouTube videosunu nasıl dinlerim?](https://burakkyy.github.io/dubsee-site/tr/youtube-videolarini-turkce-dinleme/)
-- [Wie kann ich englische YouTube-Videos auf Deutsch hören?](https://burakkyy.github.io/dubsee-site/de/youtube-videos-auf-deutsch-anhoeren/)
-- [¿Cómo ver un vídeo de YouTube en inglés doblado al español?](https://burakkyy.github.io/dubsee-site/es/escuchar-youtube-en-espanol/)
-- [Come vedere un video di YouTube in inglese doppiato in italiano?](https://burakkyy.github.io/dubsee-site/it/ascoltare-youtube-in-italiano/)
-- [Como assistir a um vídeo em inglês dublado em português no celular?](https://burakkyy.github.io/dubsee-site/pt-br/assistir-youtube-dublado-no-celular/)
-- [Como ouvir em português um vídeo do YouTube em inglês?](https://burakkyy.github.io/dubsee-site/pt/ouvir-youtube-em-portugues/)
-- [Comment regarder une vidéo YouTube en anglais avec un doublage français ?](https://burakkyy.github.io/dubsee-site/fr/ecouter-youtube-en-francais/)
-- [Hoe luister ik in het Nederlands naar een Engelse YouTube-video?](https://burakkyy.github.io/dubsee-site/nl/youtube-in-het-nederlands-luisteren/)
-- [Jak oglądać angielskie filmy na YouTube z polskim lektorem?](https://burakkyy.github.io/dubsee-site/pl/youtube-z-polskim-lektorem/)
-- [How AI dubbing follows the video](https://burakkyy.github.io/dubsee-site/ai-video-dubbing/)
-- [Yapay zekâ dublajı görüntüyü nasıl takip eder?](https://burakkyy.github.io/dubsee-site/tr/yapay-zeka-video-dublaji/)
+- [How to dub a YouTube video on Android](https://dubsee.app/how-to-translate-youtube-videos-on-android/)
+- [Android’de YouTube videosu Türkçe dublajla nasıl izlenir?](https://dubsee.app/tr/android-youtube-video-cevirisi/)
+- [How to translate YouTube videos on iPhone](https://dubsee.app/how-to-translate-youtube-videos-on-iphone/)
+- [iPhone’da YouTube videosu nasıl Türkçeye çevrilir?](https://dubsee.app/tr/iphone-youtube-video-cevirisi/)
+- [Can I translate a YouTube video without an English audio track?](https://dubsee.app/youtube-video-translator/)
+- [Türkçe ses seçeneği olmayan YouTube videosunu nasıl dinlerim?](https://dubsee.app/tr/youtube-videolarini-turkce-dinleme/)
+- [Wie kann ich englische YouTube-Videos auf Deutsch hören?](https://dubsee.app/de/youtube-videos-auf-deutsch-anhoeren/)
+- [¿Cómo ver un vídeo de YouTube en inglés doblado al español?](https://dubsee.app/es/escuchar-youtube-en-espanol/)
+- [Come vedere un video di YouTube in inglese doppiato in italiano?](https://dubsee.app/it/ascoltare-youtube-in-italiano/)
+- [Como assistir a um vídeo em inglês dublado em português no celular?](https://dubsee.app/pt-br/assistir-youtube-dublado-no-celular/)
+- [Como ouvir em português um vídeo do YouTube em inglês?](https://dubsee.app/pt/ouvir-youtube-em-portugues/)
+- [Comment regarder une vidéo YouTube en anglais avec un doublage français ?](https://dubsee.app/fr/ecouter-youtube-en-francais/)
+- [Hoe luister ik in het Nederlands naar een Engelse YouTube-video?](https://dubsee.app/nl/youtube-in-het-nederlands-luisteren/)
+- [Jak oglądać angielskie filmy na YouTube z polskim lektorem?](https://dubsee.app/pl/youtube-z-polskim-lektorem/)
+- [How AI dubbing follows the video](https://dubsee.app/ai-video-dubbing/)
+- [Yapay zekâ dublajı görüntüyü nasıl takip eder?](https://dubsee.app/tr/yapay-zeka-video-dublaji/)
 
 ## What DUBSEE is, in each language
 

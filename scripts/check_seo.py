@@ -26,8 +26,8 @@ SITEMAP_NS = {
     'sm': 'http://www.sitemaps.org/schemas/sitemap/0.9',
     'x': 'http://www.w3.org/1999/xhtml',
 }
-HOST_ROBOTS = 'https://burakkyy.github.io/robots.txt'
-APP_ADS = 'https://burakkyy.github.io/app-ads.txt'
+HOST_ROBOTS = 'https://dubsee.app/robots.txt'
+APP_ADS = 'https://dubsee.app/app-ads.txt'
 GOOGLEBOT = 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
 BROWSER = 'DubSeeSEOCheck/1.0'
 LEGAL = ('privacy.html', 'terms.html', 'support.html')
@@ -294,13 +294,7 @@ def main():
         check_document(failures, address, path.read_text(encoding='utf-8'), kind=kind)
 
     if live:
-        host = 'https://burakkyy.github.io/'
-        status, _, data = fetch(host + 'sitemap.xml')
-        if status != 200 or {e.find('{*}loc').text for e in ET.fromstring(data)} != set(locations) | {host}:
-            fail(failures, 'host sitemap must list all project pages plus the domain root')
-        status, _, data = fetch(host + 'sitemap-home.xml')
-        if status != 200 or [e.find('{*}loc').text for e in ET.fromstring(data)] != [host]:
-            fail(failures, 'host homepage sitemap')
+        host = 'https://dubsee.app/'
         status, _, data = fetch(host)
         if status != 200 or not all(f'href="{store}"'.encode() in data for store in STORES):
             fail(failures, 'host homepage missing store links')
@@ -334,7 +328,7 @@ def main():
             fail(failures, f'host robots.txt status {status}')
         else:
             text = body.decode('utf-8')
-            check_robots_text(failures, text, 'host robots.txt', ['https://burakkyy.github.io/sitemap.xml', BASE + '/sitemap.xml'])
+            check_robots_text(failures, text, 'host robots.txt', [BASE + '/sitemap.xml'])
             wildcard = 'User-agent: *'.encode('utf-8')
             if wildcard not in body:
                 fail(failures, 'host robots.txt wildcard line is not the raw asterisk byte')

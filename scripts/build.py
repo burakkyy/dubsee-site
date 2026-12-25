@@ -117,8 +117,8 @@ def render(code):
     schema = {
       '@context': 'https://schema.org', '@graph': [
         {'@type':'Organization','@id':BASE+'/#organization','name':'DUBSEE','alternateName':'DubSee','url':BASE+'/','logo':BASE+'/assets/app-icon.png','email':CONFIG['support_email'],'description':about['a']},
-        {'@type':'WebSite','@id':'https://burakkyy.github.io/#website','url':'https://burakkyy.github.io/','name':'DUBSEE','alternateName':'DubSee','inLanguage':list(LOCALES),'publisher':{'@id':BASE+'/#organization'}},
-        {'@type':'WebPage','@id':url(code)+'#webpage','url':url(code),'name':title,'description':summary,'inLanguage':HREFLANG[code],'isPartOf':{'@id':'https://burakkyy.github.io/#website'},'about':{'@id':BASE+'/#app'},'mainEntity':{'@id':BASE+'/#app'}},
+        {'@type':'WebSite','@id':'https://dubsee.app/#website','url':'https://dubsee.app/','name':'DUBSEE','alternateName':'DubSee','inLanguage':list(LOCALES),'publisher':{'@id':BASE+'/#organization'}},
+        {'@type':'WebPage','@id':url(code)+'#webpage','url':url(code),'name':title,'description':summary,'inLanguage':HREFLANG[code],'isPartOf':{'@id':'https://dubsee.app/#website'},'about':{'@id':BASE+'/#app'},'mainEntity':{'@id':BASE+'/#app'}},
         {**app_schema(), 'mainEntityOfPage':{'@id':url(code)+'#webpage'}, 'description':about['a'],
          'featureList':[t['realtime'], '31 '+t['languages'], t['unlimited'], t['backgroundbody'], t['boostbody'], t['librarybody']]},
         {'@type':'FAQPage','@id':url(code)+'#faq','inLanguage':HREFLANG[code],'mainEntity':[
@@ -200,7 +200,7 @@ def render(code):
 <section class="section faq-section" id="faq"><div class="wrap faq-layout"><div class="faq-intro"><p class="eyebrow">DUBSEE / 05</p><h2 class="section-heading">{s('faq')}<span class="blue">.</span></h2><a class="text-link" href="mailto:{esc(CONFIG['support_email'])}">{s('support')}{icon('arrow')}</a></div><div class="faq-list">{faq}</div></div></section>
 <section class="closing wrap" id="download"><img src="{prefix}assets/app-icon.png" alt="DUBSEE" width="63" height="63"><h2 class="section-heading">{s('finish')}</h2>{store_links()}</section>
 </main>
-<footer class="site-footer"><div class="wrap"><div class="footer-top">{brand("https://burakkyy.github.io/")}<nav class="footer-links" aria-label="{s('support')}">{legal}</nav></div><div class="footer-bottom"><p>{s('disclaimer')}</p><span class="copyright">© {date.today().year} DUBSEE</span></div></div></footer>
+<footer class="site-footer"><div class="wrap"><div class="footer-top">{brand("https://dubsee.app/")}<nav class="footer-links" aria-label="{s('support')}">{legal}</nav></div><div class="footer-bottom"><p>{s('disclaimer')}</p><span class="copyright">© {date.today().year} DUBSEE</span></div></div></footer>
 
 </body></html>'''
 
