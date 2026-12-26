@@ -7,7 +7,7 @@ from html import escape as html_escape, unescape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
-from build import ROOT, BASE, CONFIG, LOCALES, HREFLANG, STORES, url
+from build import ROOT, BASE, CONFIG, LOCALES, HREFLANG, STORES, STORE_BUTTONS, url
 from search_copy import ABOUT, SEARCH
 from guides import guide_urls, alternates
 from build import APP_LANGUAGES
@@ -33,7 +33,7 @@ def check():
         require(sum(tag=='h1' for tag,_ in p.tags)==1,f'{file}: H1 count')
         if file.name != 'apple-callback.html':
             links = {a.get('href') for tag,a in p.tags if tag == 'a'}
-            require(set(STORES) <= links,f'{file}: missing store link')
+            require(set(STORE_BUTTONS) <= links,f'{file}: missing store link')
         for tag,a in p.tags:
             if tag=='img':require('alt' in a,f'{file}: missing alt')
             values=[a[k] for k in ['href','src'] if k in a]
@@ -68,7 +68,7 @@ def check():
             require(app.get(field)==STORES, f'{code}: {field} must name both stores')
         for section in ('hero', 'closing wrap'):
             block = text.split(f'<section class="{section}"',1)[1].split('</section>',1)[0]
-            require([a.get('href') for tag,a in Page(block).tags if tag=='a' and a.get('class')=='store-button']==STORES, f'{code}: {section} links')
+            require([a.get('href') for tag,a in Page(block).tags if tag=='a' and a.get('class')=='store-button']==STORE_BUTTONS, f'{code}: {section} links')
         require(f'<h2 class="section-heading">{html_escape(SEARCH[code]["heading"])}</h2>' in text,f'{code}: language search heading')
         require(f'<title>{html_escape(SEARCH[code]["title"])}</title>' in text,f'{code}: search title')
         require('Unlimited dubbing' not in text and 'Ad-free listening' not in text, f'{code}: unqualified unlimited or ad-free tag')

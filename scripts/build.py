@@ -25,6 +25,13 @@ PLAY = CONFIG['play_store_url'].strip()
 if not STORE.startswith('https://apps.apple.com/') or not PLAY.startswith('https://play.google.com/store/apps/details?id='):
     raise ValueError('Both store listings are required')
 STORES = [STORE, PLAY]
+# Campaign tags on the visible buttons only, so App Store Connect (Acquisition > Campaigns)
+# and Play Console (UTM source) show installs that came from this site. Schema and llms.txt
+# keep the plain addresses.
+APPLE_CAMPAIGN = 'pt=129487825&ct=dubsee.app'
+STORE_BUTTON = f'{STORE}?{APPLE_CAMPAIGN}&mt=8'
+PLAY_BUTTON = f'{PLAY}&utm_source=dubsee.app&utm_medium=web&utm_campaign=site'
+STORE_BUTTONS = [STORE_BUTTON, PLAY_BUTTON]
 LOCALES = translations()
 assert set(LOCALES) == set(EXTRAS) == set(SEARCH) == set(ABOUT)
 assert set(LOCALES) == set(json.loads((ROOT / "scripts/supported-languages.json").read_text(encoding='utf-8'))["languages"])
@@ -73,7 +80,7 @@ def picture(prefix, name, alt, cls='', eager=False):
 
 def store_links(compact=False):
     links = []
-    for address, symbol, label, device in [(STORE, 'apple', 'App Store', 'iPhone'), (PLAY, 'google', 'Google Play', 'Android')]:
+    for address, symbol, label, device in [(STORE_BUTTON, 'apple', 'App Store', 'iPhone'), (PLAY_BUTTON, 'google', 'Google Play', 'Android')]:
         content = '' if compact else f'<span>{label}<small>{device}</small></span>'
         cls = 'header-store' if compact else 'store-button'
         links.append(f'<a class="{cls}" href="{esc(address)}" rel="external" aria-label="{label} · DubSee · {device}" title="{label} · {device}">{icon(symbol)}{content}</a>')
@@ -164,7 +171,7 @@ def render(code):
     return f'''<!doctype html>
 <html lang="{HREFLANG[code]}" dir="{'rtl' if code=='ar' else 'ltr'}">
 <head>
-<meta charset="utf-8"><meta name="apple-itunes-app" content="app-id=6814276744">
+<meta charset="utf-8"><meta name="apple-itunes-app" content="app-id=6814276744, affiliate-data={esc(APPLE_CAMPAIGN)}">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)}</title><meta name="description" content="{esc(summary)}">
 {('<meta name="google-site-verification" content="'+esc(CONFIG.get('google_site_verification',''),quote=True)+'">') if CONFIG.get('google_site_verification') else ''}

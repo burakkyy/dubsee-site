@@ -18,7 +18,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit, unquote
 from urllib.request import Request, urlopen
 
-from build import BASE, CONFIG, LOCALES, ROOT, STORES, url
+from html import escape
+from build import BASE, CONFIG, LOCALES, ROOT, STORES, STORE_BUTTONS, url
 from guides import guide_urls, alternates as guide_alts
 from build import HREFLANG
 
@@ -196,7 +197,7 @@ def check_document(failures, address, raw, *, kind):
         }
         if alternates != expected:
             fail(failures, f'{address}: legal hreflang should only name the real English and Turkish documents')
-    for store in STORES:
+    for store in STORE_BUTTONS:
         if not any(tag == 'a' and attrs.get('href') == store for tag,attrs in page.tags):
             fail(failures, f'{address}: missing link to {store}')
     if 'location.replace' in raw:
@@ -296,7 +297,7 @@ def main():
     if live:
         host = 'https://dubsee.app/'
         status, _, data = fetch(host)
-        if status != 200 or not all(f'href="{store}"'.encode() in data for store in STORES):
+        if status != 200 or not all(f'href="{escape(store)}"'.encode() in data for store in STORE_BUTTONS):
             fail(failures, 'host homepage missing store links')
         status, headers, body = fetch(BASE + '/sitemap.xml', GOOGLEBOT)
         content_type = headers.get('content-type', '')
