@@ -17,7 +17,7 @@ Share a video
 In YouTube, tap Share and choose DubSee. You can also copy the link and paste it in the app.
 Does DubSee work on every video?
 It works on the great majority of YouTube videos. Rare videos with no captions at all cannot be dubbed. Shorts, live streams and videos that block playback in other apps are not supported.
-Yes, you can use DubSee for free. New users can dub three different videos, and eligible users can then open one new video a day. DubSee Pro adds a choice of 10 voices, unlimited dubbing and background listening. Current limits and prices are shown in the app.
+Yes, you can use DubSee for free. DubSee Pro adds a choice of 10 voices and unlimited dubbing. Plan details and prices are shown in the app.
 Why DubSee?
 Your privacy comes first
 Some dubbing apps work by broadcasting your screen or recording its audio. DubSee doesn’t record your screen or ask for microphone access.
@@ -32,7 +32,7 @@ Videoyu paylaş
 YouTube’da Paylaş’a dokun ve DubSee’yi seç. İstersen bağlantıyı kopyalayıp uygulamaya yapıştır.
 DubSee her videoda çalışır mı?
 YouTube videolarının büyük çoğunluğunda çalışır. Altyazısı hiç olmayan nadir videolarda dublaj yapılamaz. Shorts, canlı yayınlar ve başka uygulamalarda oynatılması engellenen videolar desteklenmez.
-Evet, DubSee’yi ücretsiz kullanabilirsin. Yeni kullanıcılar üç farklı videoyu dublajlayabilir, ardından uygun kullanıcılar günde bir yeni video açabilir. DubSee Pro 10 seslendirici seçeneği, sınırsız dublaj ve arka planda dinleme sunar. Güncel sınırlar ve fiyatlar uygulamada görünür.
+Evet, DubSee’yi ücretsiz kullanabilirsin. DubSee Pro 10 seslendirici seçeneği ve sınırsız dublaj sunar. Plan ayrıntıları ve fiyatlar uygulamada görünür.
 Neden DubSee?
 Gizliliğin ön planda
 Bazı dublaj uygulamaları ekranını yayınlayarak veya sesini kaydederek çalışır. DubSee ekranını kaydetmez, mikrofon izni istemez.
@@ -47,7 +47,7 @@ Video teilen
 Tippe in YouTube auf „Teilen“ und wähle DubSee. Du kannst den Link auch kopieren und in die App einfügen.
 Funktioniert DubSee bei jedem Video?
 Bei der großen Mehrheit der YouTube-Videos, ja. Die seltenen Videos ganz ohne Untertitel lassen sich nicht synchronisieren. Shorts, Livestreams und Videos, die in anderen Apps gesperrt sind, werden nicht unterstützt.
-Ja, du kannst DubSee kostenlos nutzen, mit begrenztem Umfang. DubSee Pro bietet 10 Stimmen zur Auswahl, unbegrenzte Synchronisation und Wiedergabe im Hintergrund. Aktuelle Grenzen und Preise stehen in der App.
+Ja, du kannst DubSee kostenlos nutzen. DubSee Pro bietet 10 Stimmen zur Auswahl und unbegrenzte Synchronisation. Details zu den Plänen und Preise stehen in der App.
 Warum DubSee?
 Deine Privatsphäre geht vor
 Manche Synchron-Apps übertragen deinen Bildschirm oder nehmen seinen Ton auf. DubSee nimmt den Bildschirm nicht auf und braucht kein Mikrofon.
@@ -62,7 +62,7 @@ Partagez la vidéo
 Dans YouTube, appuyez sur Partager et choisissez DubSee. Vous pouvez aussi copier le lien et le coller dans l’application.
 DubSee fonctionne-t-il avec toutes les vidéos ?
 Il fonctionne avec la grande majorité des vidéos YouTube. Les rares vidéos sans aucun sous-titre ne peuvent pas être doublées. Les Shorts, les directs et les vidéos bloquées dans d’autres applications ne sont pas pris en charge.
-Oui, vous pouvez utiliser DubSee gratuitement, dans certaines limites. DubSee Pro propose 10 voix, un doublage illimité et l’écoute en arrière-plan. Les limites et les prix actuels sont indiqués dans l’application.
+Oui, vous pouvez utiliser DubSee gratuitement. DubSee Pro propose 10 voix et un doublage illimité. Le détail des offres et les prix sont indiqués dans l’application.
 Pourquoi DubSee ?
 Votre vie privée d’abord
 Certaines applications de doublage diffusent votre écran ou en enregistrent le son. DubSee n’enregistre pas votre écran et ne demande pas l’accès au micro.
@@ -77,7 +77,7 @@ Comparte el vídeo
 En YouTube, pulsa Compartir y elige DubSee. También puedes copiar el enlace y pegarlo en la app.
 ¿DubSee funciona con todos los vídeos?
 Funciona con la gran mayoría de los vídeos de YouTube. Los pocos vídeos que no tienen ningún subtítulo no se pueden doblar. No admite Shorts, directos ni vídeos bloqueados en otras apps.
-Sí, puedes usar DubSee gratis, con algunos límites. DubSee Pro ofrece 10 voces, doblaje ilimitado y escucha en segundo plano. Los límites y precios actuales aparecen en la app.
+Sí, puedes usar DubSee gratis. DubSee Pro ofrece 10 voces y doblaje ilimitado. Los detalles de los planes y los precios aparecen en la app.
 ¿Por qué DubSee?
 Tu privacidad es lo primero
 Algunas apps de doblaje transmiten tu pantalla o graban su sonido. DubSee no graba la pantalla ni pide acceso al micrófono.
@@ -92,7 +92,7 @@ Condividi il video
 Su YouTube tocca Condividi e scegli DubSee. Puoi anche copiare il link e incollarlo nell’app.
 DubSee funziona con tutti i video?
 Funziona con la grande maggioranza dei video di YouTube. I rari video del tutto privi di sottotitoli non possono essere doppiati. Shorts, dirette e video bloccati in altre app non sono supportati.
-Sì, puoi usare DubSee gratis, con alcuni limiti. DubSee Pro offre 10 voci, doppiaggio illimitato e ascolto in background. Limiti e prezzi aggiornati sono indicati nell’app.
+Sì, puoi usare DubSee gratis. DubSee Pro offre 10 voci e doppiaggio illimitato. I dettagli dei piani e i prezzi sono indicati nell’app.
 Perché DubSee?
 La tua privacy prima di tutto
 Alcune app di doppiaggio trasmettono lo schermo o ne registrano l’audio. DubSee non registra lo schermo e non chiede l’accesso al microfono.
@@ -107,7 +107,7 @@ Partilha o vídeo
 No YouTube, toca em Partilhar e escolhe o DubSee. Também podes copiar a ligação e colá-la na aplicação.
 O DubSee funciona com todos os vídeos?
 Funciona com a grande maioria dos vídeos do YouTube. Os raros vídeos sem quaisquer legendas não podem ser dobrados. Os Shorts, os diretos e os vídeos bloqueados noutras aplicações não são compatíveis.
-Sim, podes usar o DubSee gratuitamente, com alguns limites. O DubSee Pro oferece 10 vozes, dobragem ilimitada e audição em segundo plano. Os limites e preços atuais aparecem na aplicação.
+Sim, podes usar o DubSee gratuitamente. O DubSee Pro oferece 10 vozes e dobragem ilimitada. Os detalhes dos planos e os preços aparecem na aplicação.
 Porquê o DubSee?
 A tua privacidade em primeiro lugar
 Algumas aplicações de dobragem transmitem o teu ecrã ou gravam o seu som. O DubSee não grava o ecrã nem pede acesso ao microfone.
@@ -122,7 +122,7 @@ Compartilhe o vídeo
 No YouTube, toque em Compartilhar e escolha o DubSee. Você também pode copiar o link e colar no app.
 O DubSee funciona com qualquer vídeo?
 Funciona com a grande maioria dos vídeos do YouTube. Os raros vídeos sem nenhuma legenda não podem ser dublados. Shorts, transmissões ao vivo e vídeos bloqueados em outros apps não são compatíveis.
-Sim, você pode usar o DubSee de graça, com alguns limites. O DubSee Pro oferece 10 vozes, dublagem ilimitada e reprodução em segundo plano. Os limites e preços atuais aparecem no app.
+Sim, você pode usar o DubSee de graça. O DubSee Pro oferece 10 vozes e dublagem ilimitada. Os detalhes dos planos e os preços aparecem no app.
 Por que o DubSee?
 Sua privacidade em primeiro lugar
 Alguns apps de dublagem transmitem sua tela ou gravam o som dela. O DubSee não grava a tela nem pede acesso ao microfone.
@@ -137,7 +137,7 @@ Deel de video
 Tik in YouTube op Delen en kies DubSee. Je kunt de link ook kopiëren en in de app plakken.
 Werkt DubSee met elke video?
 DubSee werkt met de grote meerderheid van de YouTube-video’s. De zeldzame video’s zonder enige ondertiteling kunnen niet worden nagesynchroniseerd. Shorts, livestreams en video’s die in andere apps zijn geblokkeerd, worden niet ondersteund.
-Ja, je kunt DubSee gratis gebruiken, met enkele limieten. DubSee Pro biedt 10 stemmen, onbeperkte nasynchronisatie en luisteren op de achtergrond. Actuele limieten en prijzen staan in de app.
+Ja, je kunt DubSee gratis gebruiken. DubSee Pro biedt 10 stemmen en onbeperkte nasynchronisatie. Details van de abonnementen en prijzen staan in de app.
 Waarom DubSee?
 Je privacy staat voorop
 Sommige apps zenden je scherm uit of nemen het geluid ervan op. DubSee neemt je scherm niet op en vraagt geen toegang tot de microfoon.
@@ -152,7 +152,7 @@ Udostępnij film
 W YouTube wybierz Udostępnij, a potem DubSee. Możesz też skopiować link i wkleić go w aplikacji.
 Czy DubSee działa z każdym filmem?
 Działa z ogromną większością filmów na YouTube. Rzadkich filmów bez żadnych napisów nie da się zdubbingować. Shorts, transmisje na żywo i filmy zablokowane w innych aplikacjach nie są obsługiwane.
-Tak, z DubSee można korzystać za darmo, z pewnymi limitami. DubSee Pro daje 10 głosów do wyboru, dubbing bez limitu i słuchanie w tle. Aktualne limity i ceny są podane w aplikacji.
+Tak, z DubSee można korzystać za darmo. DubSee Pro daje 10 głosów do wyboru i dubbing bez limitu. Szczegóły planów i ceny są podane w aplikacji.
 Dlaczego DubSee?
 Twoja prywatność na pierwszym miejscu
 Niektóre aplikacje do dubbingu transmitują ekran albo nagrywają jego dźwięk. DubSee nie nagrywa ekranu i nie prosi o dostęp do mikrofonu.
@@ -167,7 +167,7 @@ Dela videon
 Tryck på Dela i YouTube och välj DubSee. Du kan också kopiera länken och klistra in den i appen.
 Fungerar DubSee med alla videor?
 Det fungerar med de allra flesta YouTube-videor. De sällsynta videor som helt saknar undertexter kan inte dubbas. Shorts, livesändningar och videor som är spärrade i andra appar stöds inte.
-Ja, du kan använda DubSee gratis, med vissa gränser. DubSee Pro ger 10 röster, obegränsad dubbning och lyssning i bakgrunden. Aktuella gränser och priser visas i appen.
+Ja, du kan använda DubSee gratis. DubSee Pro ger 10 röster och obegränsad dubbning. Information om planer och priser visas i appen.
 Varför DubSee?
 Din integritet går först
 Vissa dubbningsappar sänder din skärm eller spelar in dess ljud. DubSee spelar inte in skärmen och ber inte om tillgång till mikrofonen.
@@ -182,7 +182,7 @@ Del videoen
 Tryk på Del i YouTube, og vælg DubSee. Du kan også kopiere linket og indsætte det i appen.
 Virker DubSee med alle videoer?
 Den virker med langt de fleste YouTube-videoer. De sjældne videoer helt uden undertekster kan ikke dubbes. Shorts, livestreams og videoer, der er spærret i andre apps, understøttes ikke.
-Ja, du kan bruge DubSee gratis med visse grænser. DubSee Pro giver 10 stemmer, ubegrænset dubbing og lytning i baggrunden. Aktuelle grænser og priser vises i appen.
+Ja, du kan bruge DubSee gratis. DubSee Pro giver 10 stemmer og ubegrænset dubbing. Oplysninger om planer og priser vises i appen.
 Hvorfor DubSee?
 Dit privatliv kommer først
 Nogle dubbing-apps sender din skærm eller optager dens lyd. DubSee optager ikke skærmen og beder ikke om adgang til mikrofonen.
@@ -197,7 +197,7 @@ Jaa video
 Napauta YouTubessa Jaa ja valitse DubSee. Voit myös kopioida linkin ja liittää sen sovellukseen.
 Toimiiko DubSee kaikilla videoilla?
 Se toimii valtaosalla YouTube-videoista. Harvinaisia videoita, joissa ei ole lainkaan tekstitystä, ei voi dubata. Shortseja, suoria lähetyksiä ja muissa sovelluksissa estettyjä videoita ei tueta.
-Kyllä, DubSeetä voi käyttää ilmaiseksi tietyin rajoituksin. DubSee Prossa on 10 ääntä, rajaton dubbaus ja kuuntelu taustalla. Ajantasaiset rajat ja hinnat näkyvät sovelluksessa.
+Kyllä, DubSeetä voi käyttää ilmaiseksi. DubSee Prossa on 10 ääntä ja rajaton dubbaus. Tilausten tiedot ja hinnat näkyvät sovelluksessa.
 Miksi DubSee?
 Yksityisyytesi on etusijalla
 Osa dubbaussovelluksista lähettää näyttösi kuvaa tai tallentaa sen ääntä. DubSee ei tallenna näyttöä eikä pyydä lupaa käyttää mikrofonia.
@@ -212,7 +212,7 @@ Voit käyttää DubSeetä ilmaiseksi. Jos haluat enemmän ääniä, voit siirty�
 Στο YouTube πάτησε Κοινοποίηση και διάλεξε DubSee. Μπορείς επίσης να αντιγράψεις τον σύνδεσμο και να τον επικολλήσεις στην εφαρμογή.
 Λειτουργεί το DubSee με κάθε βίντεο;
 Λειτουργεί με τη συντριπτική πλειονότητα των βίντεο του YouTube. Τα σπάνια βίντεο που δεν έχουν καθόλου υπότιτλους δεν μπορούν να μεταγλωττιστούν. Τα Shorts, οι ζωντανές μεταδόσεις και τα βίντεο που είναι αποκλεισμένα σε άλλες εφαρμογές δεν υποστηρίζονται.
-Ναι, μπορείς να χρησιμοποιείς το DubSee δωρεάν, με ορισμένα όρια. Το DubSee Pro προσφέρει 10 φωνές, απεριόριστη μεταγλώττιση και ακρόαση στο παρασκήνιο. Τα τρέχοντα όρια και οι τιμές εμφανίζονται στην εφαρμογή.
+Ναι, μπορείς να χρησιμοποιείς το DubSee δωρεάν. Το DubSee Pro προσφέρει 10 φωνές και απεριόριστη μεταγλώττιση. Οι λεπτομέρειες των προγραμμάτων και οι τιμές εμφανίζονται στην εφαρμογή.
 Γιατί DubSee;
 Πρώτα η ιδιωτικότητά σου
 Ορισμένες εφαρμογές μεταγλώττισης μεταδίδουν την οθόνη σου ή ηχογραφούν τον ήχο της. Το DubSee δεν καταγράφει την οθόνη και δεν ζητά πρόσβαση στο μικρόφωνο.
@@ -227,7 +227,7 @@ Sdílej video
 Na YouTube klepni na Sdílet a vyber DubSee. Odkaz můžeš také zkopírovat a vložit do aplikace.
 Funguje DubSee u každého videa?
 Funguje u naprosté většiny videí na YouTube. Vzácná videa, která nemají vůbec žádné titulky, nadabovat nejde. Shorts, živá vysílání a videa blokovaná v jiných aplikacích nejsou podporována.
-Ano, DubSee můžeš používat zdarma, s určitými limity. DubSee Pro nabízí 10 hlasů, neomezený dabing a poslech na pozadí. Aktuální limity a ceny najdeš v aplikaci.
+Ano, DubSee můžeš používat zdarma. DubSee Pro nabízí 10 hlasů a neomezený dabing. Podrobnosti o plánech a ceny najdeš v aplikaci.
 Proč DubSee?
 Tvoje soukromí je na prvním místě
 Některé dabingové aplikace vysílají tvoji obrazovku nebo nahrávají její zvuk. DubSee obrazovku nenahrává a nežádá o přístup k mikrofonu.
@@ -242,7 +242,7 @@ Zdieľaj video
 Na YouTube ťukni na Zdieľať a vyber DubSee. Odkaz môžeš aj skopírovať a vložiť do aplikácie.
 Funguje DubSee pri každom videu?
 Funguje pri veľkej väčšine videí na YouTube. Vzácne videá, ktoré nemajú vôbec žiadne titulky, sa nadabovať nedajú. Shorts, živé vysielania a videá blokované v iných aplikáciách nie sú podporované.
-Áno, DubSee môžeš používať zadarmo, s určitými limitmi. DubSee Pro ponúka 10 hlasov, neobmedzený dabing a počúvanie na pozadí. Aktuálne limity a ceny nájdeš v aplikácii.
+Áno, DubSee môžeš používať zadarmo. DubSee Pro ponúka 10 hlasov a neobmedzený dabing. Podrobnosti o plánoch a ceny nájdeš v aplikácii.
 Prečo DubSee?
 Tvoje súkromie je na prvom mieste
 Niektoré dabingové aplikácie vysielajú tvoju obrazovku alebo nahrávajú jej zvuk. DubSee obrazovku nenahráva a nežiada o prístup k mikrofónu.
@@ -257,7 +257,7 @@ Deli video
 V YouTubu tapni Deli in izberi DubSee. Povezavo lahko tudi kopiraš in prilepiš v aplikacijo.
 Ali DubSee deluje pri vsakem videu?
 Deluje pri veliki večini videov na YouTubu. Redkih videov, ki sploh nimajo podnapisov, ni mogoče sinhronizirati. Shorts, prenosi v živo in videi, blokirani v drugih aplikacijah, niso podprti.
-Da, DubSee lahko uporabljaš brezplačno, z nekaterimi omejitvami. DubSee Pro ponuja 10 glasov, neomejeno sinhronizacijo in poslušanje v ozadju. Trenutne omejitve in cene so prikazane v aplikaciji.
+Da, DubSee lahko uporabljaš brezplačno. DubSee Pro ponuja 10 glasov in neomejeno sinhronizacijo. Podrobnosti o paketih in cene so prikazane v aplikaciji.
 Zakaj DubSee?
 Tvoja zasebnost je na prvem mestu
 Nekatere aplikacije za sinhronizacijo prenašajo tvoj zaslon ali snemajo njegov zvok. DubSee ne snema zaslona in ne zahteva dostopa do mikrofona.
@@ -272,7 +272,7 @@ Podijeli video
 Na YouTubeu dodirni Dijeli i odaberi DubSee. Poveznicu možeš i kopirati pa zalijepiti u aplikaciju.
 Radi li DubSee sa svakim videom?
 Radi s velikom većinom YouTube videa. Rijetki videi koji uopće nemaju titlove ne mogu se sinkronizirati. Shorts, prijenosi uživo i videi blokirani u drugim aplikacijama nisu podržani.
-Da, DubSee možeš koristiti besplatno, uz određena ograničenja. DubSee Pro nudi 10 glasova, neograničenu sinkronizaciju i slušanje u pozadini. Trenutačna ograničenja i cijene prikazani su u aplikaciji.
+Da, DubSee možeš koristiti besplatno. DubSee Pro nudi 10 glasova i neograničenu sinkronizaciju. Pojedinosti o planovima i cijene prikazane su u aplikaciji.
 Zašto DubSee?
 Tvoja privatnost je na prvom mjestu
 Neke aplikacije za sinkronizaciju prenose tvoj zaslon ili snimaju njegov zvuk. DubSee ne snima zaslon i ne traži pristup mikrofonu.
@@ -287,7 +287,7 @@ Oszd meg a videót
 A YouTube-ban koppints a Megosztás gombra, és válaszd a DubSee-t. A linket ki is másolhatod, és beillesztheted az alkalmazásba.
 Minden videóval működik a DubSee?
 A YouTube-videók túlnyomó többségével működik. Azt a ritka videót, amelyhez egyáltalán nincs felirat, nem lehet szinkronizálni. A Shorts, az élő adások és a más alkalmazásokban letiltott videók nem támogatottak.
-Igen, a DubSee ingyen is használható, bizonyos korlátokkal. A DubSee Pro 10 választható hangot, korlátlan szinkront és háttérben hallgatást kínál. Az aktuális korlátok és árak az alkalmazásban láthatók.
+Igen, a DubSee ingyen is használható. A DubSee Pro 10 választható hangot és korlátlan szinkront kínál. A csomagok részletei és az árak az alkalmazásban láthatók.
 Miért a DubSee?
 Az adataid védelme az első
 Egyes szinkronalkalmazások közvetítik a képernyődet, vagy felveszik a hangját. A DubSee nem veszi fel a képernyőt, és nem kér hozzáférést a mikrofonhoz.
@@ -302,7 +302,7 @@ Distribuie videoclipul
 În YouTube, apasă Distribuie și alege DubSee. Poți și să copiezi linkul și să-l lipești în aplicație.
 Funcționează DubSee cu orice videoclip?
 Funcționează cu marea majoritate a videoclipurilor de pe YouTube. Rarele videoclipuri fără nicio subtitrare nu pot fi dublate. Shorts, transmisiunile live și videoclipurile blocate în alte aplicații nu sunt acceptate.
-Da, poți folosi DubSee gratuit, cu anumite limite. DubSee Pro oferă 10 voci, dublaj nelimitat și ascultare în fundal. Limitele și prețurile actuale apar în aplicație.
+Da, poți folosi DubSee gratuit. DubSee Pro oferă 10 voci și dublaj nelimitat. Detaliile planurilor și prețurile apar în aplicație.
 De ce DubSee?
 Confidențialitatea ta pe primul loc
 Unele aplicații de dublaj îți transmit ecranul sau îi înregistrează sunetul. DubSee nu înregistrează ecranul și nu cere acces la microfon.
@@ -317,7 +317,7 @@ DubSee е приложение за превод и дублаж на видеа
 В YouTube докосни „Споделяне“ и избери DubSee. Можеш също да копираш линка и да го поставиш в приложението.
 Работи ли DubSee с всяко видео?
 Работи с огромното мнозинство от видеата в YouTube. Редките видеа, които нямат никакви субтитри, не могат да бъдат дублирани. Shorts, предавания на живо и видеа, блокирани в други приложения, не се поддържат.
-Да, можеш да ползваш DubSee безплатно, с някои ограничения. DubSee Pro предлага 10 гласа, неограничен дублаж и слушане на заден план. Актуалните ограничения и цени са показани в приложението.
+Да, можеш да ползваш DubSee безплатно. DubSee Pro предлага 10 гласа и неограничен дублаж. Подробностите за плановете и цените са показани в приложението.
 Защо DubSee?
 Поверителността ти е на първо място
 Някои приложения за дублаж излъчват екрана ти или записват звука му. DubSee не записва екрана и не иска достъп до микрофона.
@@ -332,7 +332,7 @@ Jaga videot
 Puuduta YouTube’is nuppu Jaga ja vali DubSee. Võid lingi ka kopeerida ja rakendusse kleepida.
 Kas DubSee töötab iga videoga?
 See töötab valdava enamiku YouTube’i videotega. Haruldasi videoid, millel pole üldse subtiitreid, dubleerida ei saa. Shorts, otseülekanded ja teistes rakendustes blokeeritud videod pole toetatud.
-Jah, DubSeed saab kasutada tasuta, teatud piirangutega. DubSee Pro pakub 10 häält, piiramatut dubleerimist ja taustal kuulamist. Kehtivad piirangud ja hinnad on näha rakenduses.
+Jah, DubSeed saab kasutada tasuta. DubSee Pro pakub 10 häält ja piiramatut dubleerimist. Pakettide üksikasjad ja hinnad on näha rakenduses.
 Miks DubSee?
 Sinu privaatsus on esikohal
 Mõned dubleerimisrakendused edastavad sinu ekraani või salvestavad selle heli. DubSee ei salvesta ekraani ega küsi ligipääsu mikrofonile.
@@ -347,7 +347,7 @@ Kopīgo video
 YouTube pieskaries Kopīgot un izvēlies DubSee. Vari arī nokopēt saiti un ielīmēt to lietotnē.
 Vai DubSee darbojas ar katru video?
 Tā darbojas ar lielāko daļu YouTube video. Retos video, kuriem vispār nav subtitru, dublēt nevar. Shorts, tiešraides un video, kas bloķēti citās lietotnēs, netiek atbalstīti.
-Jā, DubSee var lietot bez maksas ar noteiktiem ierobežojumiem. DubSee Pro piedāvā 10 balsis, neierobežotu dublēšanu un klausīšanos fonā. Pašreizējie ierobežojumi un cenas ir redzamas lietotnē.
+Jā, DubSee var lietot bez maksas. DubSee Pro piedāvā 10 balsis un neierobežotu dublēšanu. Informācija par plāniem un cenas ir redzamas lietotnē.
 Kāpēc DubSee?
 Tavs privātums ir pirmajā vietā
 Dažas dublēšanas lietotnes pārraida tavu ekrānu vai ieraksta tā skaņu. DubSee neieraksta ekrānu un neprasa piekļuvi mikrofonam.
@@ -362,7 +362,7 @@ Bendrink vaizdo įrašą
 YouTube programėlėje paliesk „Bendrinti“ ir pasirink DubSee. Taip pat gali nukopijuoti nuorodą ir įklijuoti ją programėlėje.
 Ar DubSee veikia su kiekvienu vaizdo įrašu?
 Ji veikia su didžiąja dauguma YouTube vaizdo įrašų. Retų įrašų, kurie visai neturi subtitrų, įgarsinti negalima. Shorts, tiesioginės transliacijos ir kitose programėlėse blokuojami įrašai nepalaikomi.
-Taip, DubSee galima naudotis nemokamai, su tam tikrais apribojimais. DubSee Pro siūlo 10 balsų, neribotą įgarsinimą ir klausymą fone. Dabartiniai apribojimai ir kainos rodomi programėlėje.
+Taip, DubSee galima naudotis nemokamai. DubSee Pro siūlo 10 balsų ir neribotą įgarsinimą. Išsami informacija apie planus ir kainos rodomos programėlėje.
 Kodėl DubSee?
 Tavo privatumas svarbiausia
 Kai kurios įgarsinimo programėlės transliuoja tavo ekraną arba įrašo jo garsą. DubSee ekrano neįrašo ir neprašo prieigos prie mikrofono.
@@ -377,7 +377,7 @@ DubSee — приложение для перевода и озвучки вид
 В YouTube нажмите «Поделиться» и выберите DubSee. Можно также скопировать ссылку и вставить её в приложение.
 Работает ли DubSee с любым видео?
 Он работает с подавляющим большинством видео на YouTube. Редкие видео, у которых совсем нет субтитров, озвучить нельзя. Shorts, прямые эфиры и видео, заблокированные в других приложениях, не поддерживаются.
-Да, DubSee можно пользоваться бесплатно, с некоторыми ограничениями. DubSee Pro даёт 10 голосов на выбор, безлимитную озвучку и прослушивание в фоне. Текущие ограничения и цены указаны в приложении.
+Да, DubSee можно пользоваться бесплатно. DubSee Pro даёт 10 голосов на выбор и безлимитную озвучку. Подробности о тарифах и цены указаны в приложении.
 Почему DubSee?
 Ваша приватность на первом месте
 Некоторые приложения для озвучки транслируют ваш экран или записывают его звук. DubSee не записывает экран и не просит доступ к микрофону.
@@ -392,7 +392,7 @@ DubSee — застосунок для перекладу й озвучення 
 У YouTube натисніть «Поділитися» й виберіть DubSee. Можна також скопіювати посилання та вставити його в застосунок.
 Чи працює DubSee з будь-яким відео?
 Він працює з переважною більшістю відео на YouTube. Рідкісні відео, які зовсім не мають субтитрів, озвучити не можна. Shorts, прямі ефіри та відео, заблоковані в інших застосунках, не підтримуються.
-Так, DubSee можна користуватися безкоштовно, з певними обмеженнями. DubSee Pro дає 10 голосів на вибір, необмежене озвучення та прослуховування у фоні. Поточні обмеження й ціни вказано в застосунку.
+Так, DubSee можна користуватися безкоштовно. DubSee Pro дає 10 голосів на вибір і необмежене озвучення. Подробиці тарифів і ціни вказано в застосунку.
 Чому DubSee?
 Ваша приватність на першому місці
 Деякі застосунки для озвучення транслюють ваш екран або записують його звук. DubSee не записує екран і не просить доступу до мікрофона.
@@ -407,7 +407,7 @@ DubSee تطبيق لترجمة فيديوهات YouTube ودبلجتها على 
 في YouTube اضغط «مشاركة» واختر DubSee. يمكنك أيضًا نسخ الرابط ولصقه في التطبيق.
 هل يعمل DubSee مع كل فيديو؟
 يعمل مع الغالبية العظمى من فيديوهات YouTube. الفيديوهات النادرة التي لا تحتوي على أي ترجمة نصية لا يمكن دبلجتها. لا يدعم Shorts والبث المباشر والفيديوهات المحظورة في التطبيقات الأخرى.
-نعم، يمكنك استخدام DubSee مجانًا ضمن حدود معيّنة. يقدّم DubSee Pro عشرة أصوات ودبلجة غير محدودة واستماعًا في الخلفية. الحدود والأسعار الحالية معروضة في التطبيق.
+نعم، يمكنك استخدام DubSee مجانًا. يقدّم DubSee Pro عشرة أصوات ودبلجة غير محدودة. تفاصيل الخطط والأسعار معروضة في التطبيق.
 لماذا DubSee؟
 خصوصيتك أولًا
 بعض تطبيقات الدبلجة تبث شاشتك أو تسجّل صوتها. DubSee لا يسجّل الشاشة ولا يطلب الوصول إلى الميكروفون.
@@ -422,7 +422,7 @@ YouTubeで「共有」をタップしてDubSeeを選ぶか、リンクをアプ�
 YouTubeで「共有」をタップしてDubSeeを選びます。リンクをコピーしてアプリに貼り付けることもできます。
 DubSeeはどの動画でも使えますか？
 YouTubeの大多数の動画で使えます。字幕がまったくないまれな動画は吹き替えできません。Shorts、ライブ配信、他のアプリでの再生が制限されている動画には対応していません。
-はい、DubSeeは一定の範囲内で無料で使えます。DubSee Proでは、10種類の声、無制限の吹き替え、バックグラウンド再生を利用できます。最新の制限と料金はアプリに表示されます。
+はい、DubSeeは無料で使えます。DubSee Proでは、10種類の声と無制限の吹き替えを利用できます。プランの詳細と料金はアプリに表示されます。
 DubSeeが選ばれる理由
 プライバシーを第一に
 吹き替えアプリの中には、画面を配信したり、その音声を録音したりするものがあります。DubSeeは画面を録画せず、マイクへのアクセスも求めません。
@@ -437,7 +437,7 @@ YouTube에서 공유를 누르고 DubSee를 선택하거나 링크를 앱에 붙
 YouTube에서 공유를 누르고 DubSee를 선택하세요. 링크를 복사해 앱에 붙여 넣어도 됩니다.
 DubSee는 모든 동영상에서 작동하나요?
 대다수의 YouTube 동영상에서 작동합니다. 자막이 전혀 없는 드문 동영상은 더빙할 수 없습니다. Shorts, 실시간 방송, 다른 앱에서 재생이 차단된 동영상은 지원하지 않습니다.
-네, DubSee는 일정 한도 안에서 무료로 사용할 수 있습니다. DubSee Pro는 10가지 음성, 무제한 더빙, 백그라운드 듣기를 제공합니다. 현재 한도와 가격은 앱에 표시됩니다.
+네, DubSee는 무료로 사용할 수 있습니다. DubSee Pro는 10가지 음성과 무제한 더빙을 제공합니다. 요금제 정보와 가격은 앱에 표시됩니다.
 왜 DubSee인가요?
 개인정보 보호가 먼저입니다
 일부 더빙 앱은 화면을 송출하거나 화면의 소리를 녹음합니다. DubSee는 화면을 녹화하지 않으며 마이크 권한을 요청하지 않습니다.
@@ -452,7 +452,7 @@ YouTube में ‘शेयर करें’ पर टैप करके 
 YouTube में ‘शेयर करें’ पर टैप करके DubSee चुनें। आप लिंक कॉपी करके ऐप में पेस्ट भी कर सकते हैं।
 क्या DubSee हर वीडियो पर काम करता है?
 यह YouTube के ज़्यादातर वीडियो पर काम करता है। जिन गिने-चुने वीडियो में कोई सबटाइटल नहीं होता, उन्हें डब नहीं किया जा सकता। Shorts, लाइव स्ट्रीम और दूसरे ऐप में रोके गए वीडियो समर्थित नहीं हैं।
-हाँ, आप DubSee को कुछ सीमाओं के साथ मुफ़्त में इस्तेमाल कर सकते हैं। DubSee Pro में 10 आवाज़ें, असीमित डबिंग और बैकग्राउंड में सुनने की सुविधा है। मौजूदा सीमाएँ और कीमतें ऐप में दिखती हैं।
+हाँ, आप DubSee को मुफ़्त में इस्तेमाल कर सकते हैं। DubSee Pro में 10 आवाज़ें और असीमित डबिंग मिलती है। प्लान की जानकारी और कीमतें ऐप में दिखती हैं।
 DubSee क्यों?
 आपकी निजता सबसे पहले
 कुछ डबिंग ऐप आपकी स्क्रीन प्रसारित करते हैं या उसकी आवाज़ रिकॉर्ड करते हैं। DubSee स्क्रीन रिकॉर्ड नहीं करता और माइक्रोफ़ोन की अनुमति नहीं माँगता।
@@ -467,7 +467,7 @@ Bagikan video
 Di YouTube, ketuk Bagikan lalu pilih DubSee. Kamu juga bisa menyalin tautan dan menempelkannya di aplikasi.
 Apakah DubSee berfungsi untuk semua video?
 DubSee berfungsi untuk sebagian besar video YouTube. Video langka yang sama sekali tidak punya takarir tidak bisa disulihsuarakan. Shorts, siaran langsung, dan video yang diblokir di aplikasi lain tidak didukung.
-Ya, kamu bisa memakai DubSee gratis dengan batas tertentu. DubSee Pro menyediakan 10 suara, sulih suara tanpa batas, dan pemutaran di latar belakang. Batas dan harga terbaru ditampilkan di aplikasi.
+Ya, kamu bisa memakai DubSee gratis. DubSee Pro menyediakan 10 suara dan sulih suara tanpa batas. Detail paket dan harga ditampilkan di aplikasi.
 Mengapa DubSee?
 Privasimu yang utama
 Sebagian aplikasi sulih suara menyiarkan layarmu atau merekam suaranya. DubSee tidak merekam layar dan tidak meminta akses mikrofon.
@@ -482,7 +482,7 @@ Chia sẻ video
 Trong YouTube, nhấn Chia sẻ rồi chọn DubSee. Bạn cũng có thể sao chép liên kết và dán vào ứng dụng.
 DubSee có dùng được với mọi video không?
 DubSee dùng được với đại đa số video trên YouTube. Những video hiếm hoi hoàn toàn không có phụ đề thì không thể lồng tiếng. Shorts, phát trực tiếp và video bị chặn trong ứng dụng khác không được hỗ trợ.
-Có, bạn có thể dùng DubSee miễn phí trong giới hạn nhất định. DubSee Pro có 10 giọng đọc, lồng tiếng không giới hạn và nghe trong nền. Giới hạn và giá hiện tại được hiển thị trong ứng dụng.
+Có, bạn có thể dùng DubSee miễn phí. DubSee Pro có 10 giọng đọc và lồng tiếng không giới hạn. Chi tiết các gói và giá được hiển thị trong ứng dụng.
 Vì sao chọn DubSee?
 Quyền riêng tư của bạn là trên hết
 Một số ứng dụng lồng tiếng phát màn hình của bạn hoặc ghi lại âm thanh của nó. DubSee không quay màn hình và không xin quyền dùng micrô.

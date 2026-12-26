@@ -69,7 +69,7 @@ PAIRS = [
 <h2>Compare the original with the translation</h2>
 <p>For a language lesson, enable both subtitle tracks in player settings. Listen to the original speaker with the dub turned down, then replay a sentence with the dubbed voice louder. For a cooking demonstration, turn the original audio down so you can follow the instructions while watching the technique.</p>
 <h2>Return to a video</h2>
-<p>Save a lesson to a playlist in your library and resume it later. DubSee Pro also lets you listen in the background with the screen locked. If you cannot hear the dub, check the selected voice and try another video.</p>""",
+<p>Save a lesson to a playlist in your library and resume it later. If you cannot hear the dub, check the selected voice and try another video.</p>""",
             'faq': [
                 ('What if DubSee is missing from the iPhone share sheet?', 'Copy the YouTube link, open DubSee and paste the link directly into the app.'),
                 ('Does the video need an English audio track?', 'No. DubSee translates the video and speaks it in the language you select.'),
@@ -89,7 +89,7 @@ PAIRS = [
 <h2>İngilizce altyazıyla Türkçe çeviriyi karşılaştır</h2>
 <p>Dil çalışıyorsan oynatıcı ayarlarında her iki altyazıyı aç. Dublajı kısarak önce orijinal konuşmayı dinle. Aynı cümleye geri dönüp Türkçe sesi yükselt. Bir yemek tarifi izliyorsan orijinal sesi kısarak dikkatin dağılmadan aşçının el hareketlerini takip edebilirsin.</p>
 <h2>Videoya sonra devam et</h2>
-<p>Dersi kütüphanende bir listeye kaydet ve sonra kaldığın yerden aç. DubSee Pro ile ekran kilitliyken de dinleyebilirsin. Dublaj duyulmuyorsa seçili sesi kontrol et ve başka bir video dene.</p>""",
+<p>Dersi kütüphanende bir listeye kaydet ve sonra kaldığın yerden aç. Dublaj duyulmuyorsa seçili sesi kontrol et ve başka bir video dene.</p>""",
             'faq': [
                 ('DubSee iPhone paylaşım menüsünde görünmüyorsa ne yapabilirim?', 'YouTube bağlantısını kopyala, DubSee’yi aç ve bağlantıyı doğrudan uygulamaya yapıştır.'),
                 ('Videoda Türkçe ses bulunması şart mı?', 'Hayır. DubSee videoyu çevirir ve seçtiğin dilde seslendirir.'),
@@ -152,7 +152,7 @@ PAIRS = [
 <h2>What happens on the phone?</h2>
 <p>DubSee generates the spoken voice on the device. It does not need a microphone recording, screen sharing or a downloaded video file. Watching the video and retrieving the captions still require an internet connection.</p>
 <h2>What does Pro include?</h2>
-<p>You can use DubSee for free. DubSee Pro offers unlimited dubbing for supported videos, ten voice options and background listening. Your app shows local prices and plan details before purchase.</p>""",
+<p>You can use DubSee for free. DubSee Pro offers unlimited dubbing for supported videos and ten voice options. Your app shows local prices and plan details before purchase.</p>""",
             'faq': [
                 ('Does DubSee clone the speaker’s voice?', 'You choose a synthetic voice for the translated captions. It does not reproduce the original speaker’s voice.'),
                 ('Can I export a dubbed video file?', 'DubSee plays the dub while you watch. A saved playlist holds links to videos for later playback. It does not export a translated MP4.'),
@@ -171,7 +171,7 @@ PAIRS = [
 <h2>Telefonumda hangi işlemler yapılır?</h2>
 <p>DubSee yapay zekâ sesini cihazında üretir. Mikrofon kaydı yapman, ekranını paylaşman veya videoyu indirmen gerekmez. Videoyu oynatmak ve altyazılara erişmek için internet bağlantısı gerekir.</p>
 <h2>Pro hangi özellikleri sunar?</h2>
-<p>DubSee’yi ücretsiz kullanabilirsin. DubSee Pro desteklenen videolarda sınırsız dublaj, 10 ses seçeneği ve arka planda dinleme sunar. Güncel fiyatları ve plan ayrıntılarını satın almadan önce uygulamada görebilirsin.</p>""",
+<p>DubSee’yi ücretsiz kullanabilirsin. DubSee Pro desteklenen videolarda sınırsız dublaj ve 10 ses seçeneği sunar. Güncel fiyatları ve plan ayrıntılarını satın almadan önce uygulamada görebilirsin.</p>""",
             'faq': [
                 ('DubSee konuşmacının sesini klonlar mı?', 'Çevrilen altyazı, uygulamada seçtiğin yapay zekâ sesiyle okunur. Konuşmacının sesi kopyalanmaz.'),
                 ('Türkçe dublajlı video dosyası indirebilir miyim?', 'DubSee dublajı izlerken oynatır. Kütüphaneye kaydettiğin bağlantıları daha sonra tekrar açabilirsin. Dublajlı MP4 dosyası oluşturulmaz.'),

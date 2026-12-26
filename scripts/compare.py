@@ -20,16 +20,16 @@ ROWS = {
   ('Phones', 'Android 7.0+ and iPhone (iOS 16.4+)', 'Android 10+ and iPhone (iOS 18+) for dubbing other apps', 'iPhone only, iOS 27+', 'iPhone, iOS 13+', 'Android'),
   ('How it hears the video', 'Follows the video’s own timestamps. No screen recording, no microphone', 'Listens to the sound another app is playing', 'Uses the sound of a broadcast you start on the phone', 'Reads the video’s text and syncs a voice', 'Reads the video’s text and speaks it sentence by sentence'),
   ('Where the voice sits', 'Timed to the picture', 'About 3.3 seconds after the speaker (median, Pro Live)', 'Video waits a few seconds for the dub; live streams about 15 seconds behind', 'Timed to the picture', 'Timed to the picture'),
-  ('Free use', 'Yes, with limits', 'Yes, standard mode', 'Free trial period, then minutes', 'No, one-time price', 'Yes'),
-  ('Paid plan', 'Pro: 10 voices, unlimited dubbing, background listening', 'Pro: US$9.99 a month with 600 minutes', 'Minutes are used up while dubbing', '€22.99 once (German store)', 'Optional membership'),
+  ('Free use', 'Yes', 'Yes, standard mode', 'Free trial period, then minutes', 'No, one-time price', 'Yes'),
+  ('Paid plan', 'Pro: 10 voices, unlimited dubbing', 'Pro: US$9.99 a month with 600 minutes', 'Minutes are used up while dubbing', '€22.99 once (German store)', 'Optional membership'),
   ('Live streams', 'No', 'Yes', 'Yes', 'Not stated', 'Not stated'),
  ],
  'tr': [
   ('Telefon', 'Android 7.0+ ve iPhone (iOS 16.4+)', 'Diğer uygulamaları dublajlamak için Android 10+ ve iPhone (iOS 18+)', 'Yalnızca iPhone, iOS 27+', 'iPhone, iOS 13+', 'Android'),
   ('Videoyu nasıl takip eder?', 'Videonun kendi zaman damgalarını izler. Ekran kaydı ve mikrofon yok', 'Başka uygulamada çalan sesi dinler', 'Telefonda başlattığın yayının sesini kullanır', 'Videonun metnini okur ve sesi eşler', 'Videonun metnini okur, cümle cümle seslendirir'),
   ('Ses ne zaman gelir?', 'Görüntüyle eş zamanlı', 'Konuşmacıdan yaklaşık 3,3 saniye sonra (ortanca, Pro Live)', 'Video dublaj için birkaç saniye bekler, canlı yayında yaklaşık 15 saniye geriden gelir', 'Görüntüyle eş zamanlı', 'Görüntüyle eş zamanlı'),
-  ('Ücretsiz kullanım', 'Var, sınırlı', 'Var, standart mod', 'Deneme süresi, sonra dakika', 'Yok, tek seferlik ücret', 'Var'),
-  ('Ücretli plan', 'Pro: 10 seslendirici, sınırsız dublaj, arka planda dinleme', 'Pro: ayda 9,99 dolar, 600 dakika', 'Dublaj yaptıkça dakika harcanır', 'Tek sefer 22,99 € (Almanya mağazası)', 'İsteğe bağlı üyelik'),
+  ('Ücretsiz kullanım', 'Var', 'Var, standart mod', 'Deneme süresi, sonra dakika', 'Yok, tek seferlik ücret', 'Var'),
+  ('Ücretli plan', 'Pro: 10 seslendirici, sınırsız dublaj', 'Pro: ayda 9,99 dolar, 600 dakika', 'Dublaj yaptıkça dakika harcanır', 'Tek sefer 22,99 € (Almanya mağazası)', 'İsteğe bağlı üyelik'),
   ('Canlı yayın', 'Yok', 'Var', 'Var', 'Belirtilmemiş', 'Belirtilmemiş'),
  ],
 }
@@ -43,7 +43,7 @@ TEXT = {
   'description': 'DubSee, DubMog, myDubber, FyDub and ListenDub side by side: supported phones, privacy, voice timing, free use and price.',
   'short_h': 'The short answer',
   'short': [
-   '<strong>Choose DubSee</strong> if you watch recorded YouTube videos and want the voice in step with the picture, without sharing your screen. It works on Android and iPhone, including older phones, and you can start for free.',
+   '<strong>Choose DubSee</strong> if you want to watch YouTube videos in your language with the voice in step with the picture, without sharing your screen. It works on Android and iPhone, including older phones, and you can start for free.',
    '<strong>Choose DubMog or myDubber</strong> if you need live streams. Both say they support them, and DubSee doesn’t.',
    '<strong>Look at FyDub or ListenDub</strong> if you use only one kind of phone and want a one-time price on iPhone or an optional membership on Android.',
   ],
@@ -68,7 +68,7 @@ TEXT = {
   'description': 'DubSee, DubMog, myDubber, FyDub ve ListenDub yan yana: desteklenen telefonlar, gizlilik, sesin zamanlaması, ücretsiz kullanım ve fiyat.',
   'short_h': 'Kısa cevap',
   'short': [
-   'Kaydedilmiş YouTube videoları izliyor ve ekranını paylaşmadan, görüntüyle eş zamanlı bir ses istiyorsan <strong>DubSee’yi seç</strong>. Eski telefonlar dahil Android ve iPhone’da çalışır, ücretsiz başlayabilirsin.',
+   'YouTube videolarını ekranını paylaşmadan, görüntüyle eş zamanlı bir sesle kendi dilinde izlemek istiyorsan <strong>DubSee’yi seç</strong>. Eski telefonlar dahil Android ve iPhone’da çalışır, ücretsiz başlayabilirsin.',
    'Canlı yayın izleyeceksen <strong>DubMog veya myDubber’a bak</strong>. İkisi de canlı yayını desteklediğini belirtiyor, DubSee desteklemiyor.',
    'Tek tür telefon kullanıyor ve iPhone’da tek seferlik ücret ya da Android’de isteğe bağlı üyelik arıyorsan <strong>FyDub veya ListenDub’a bak</strong>.',
   ],
