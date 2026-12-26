@@ -1,15 +1,15 @@
 # DUBSEE
 
-> DubSee is a YouTube video translator and AI dubbing app for Android and iPhone. It translates available captions and uses their timestamps to play spoken translations in 31 languages.
+> DubSee is a YouTube video translator and AI dubbing app for Android and iPhone. It follows the video’s own timestamps and speaks the translation in 31 languages, without recording your screen or using the microphone.
 
 - [Google Play for Android](https://play.google.com/store/apps/details?id=app.dublaj.mobile)
 - [App Store for iPhone](https://apps.apple.com/app/id6814276744)
 - [Official website](https://dubsee.app/)
 - [Support](https://dubsee.app/support.html) · dubsee.app@gmail.com
 
-DubSee works with regular YouTube videos that have accessible captions and allow embedded playback. Shorts and live streams are unsupported. Some videos have playback or regional restrictions.
+It works on the great majority of YouTube videos. Rare videos with no captions at all cannot be dubbed. Shorts, live streams and videos that block playback in other apps are not supported.
 
-New users can dub three different videos for free. After that, eligible users can open one new video a day with rewarded ads. You can replay videos while they remain in your history. DubSee Pro includes unlimited ad-free dubbing, 10 voices and background listening. Check the app for current offers and local prices.
+It fits every budget. You can use DubSee for free. If you’d like a wider choice of voices, you can upgrade to DubSee Pro.
 
 DUBSEE is an independent app, not affiliated with, endorsed by, or sponsored by YouTube or Google. YouTube is a trademark of Google LLC.
 
@@ -21,7 +21,11 @@ Get DubSee on Google Play for phones running Android 7.0 or later, or on the App
 
 ### Do I need to share my screen or use the microphone?
 
-No. DubSee uses video captions for dubbing. You can listen without sharing your screen, recording your microphone or downloading the video. You need an internet connection.
+No. You can listen without sharing your screen, recording your microphone or downloading the video. You need an internet connection.
+
+### Will the dub lag behind the video?
+
+DubSee follows the video’s own timestamps, so each sentence is timed to its place in the video. Apps that listen to the audio and translate it live usually run a few seconds behind.
 
 ### How does Podcast mode work on Android?
 
@@ -68,8 +72,18 @@ Yes. Enable both caption tracks in the player settings. You can compare the two 
 
 ## Guides
 
+- [Which YouTube dubbing app should you choose?](https://dubsee.app/compare/)
+- [Hangi YouTube dublaj uygulamasını seçmelisin?](https://dubsee.app/tr/karsilastirma/)
 - [How to dub a YouTube video on Android](https://dubsee.app/how-to-translate-youtube-videos-on-android/)
 - [Android’de YouTube videosu Türkçe dublajla nasıl izlenir?](https://dubsee.app/tr/android-youtube-video-cevirisi/)
+- [Jak poslouchat YouTube česky na Androidu?](https://dubsee.app/cs/youtube-cesky-na-androidu/)
+- [Cum asculți YouTube în română pe Android?](https://dubsee.app/ro/youtube-in-romana-pe-android/)
+- [Hogyan hallgathatsz YouTube-videókat magyarul Androidon?](https://dubsee.app/hu/youtube-magyarul-androidon/)
+- [Πώς να ακούς βίντεο YouTube στα ελληνικά σε Android;](https://dubsee.app/el/youtube-sta-ellinika-se-android/)
+- [Mit welcher Android-App höre ich YouTube-Videos auf Deutsch?](https://dubsee.app/de/youtube-auf-deutsch-android-app/)
+- [¿Qué app de Android sirve para doblar vídeos de YouTube al español?](https://dubsee.app/es/app-android-youtube-en-espanol/)
+- [Quale app Android doppia i video di YouTube in italiano?](https://dubsee.app/it/app-android-youtube-in-italiano/)
+- [Qual app de Android dubla vídeos do YouTube em português?](https://dubsee.app/pt-br/app-android-dublar-youtube-em-portugues/)
 - [How to translate YouTube videos on iPhone](https://dubsee.app/how-to-translate-youtube-videos-on-iphone/)
 - [iPhone’da YouTube videosu nasıl Türkçeye çevrilir?](https://dubsee.app/tr/iphone-youtube-video-cevirisi/)
 - [Can I translate a YouTube video without an English audio track?](https://dubsee.app/youtube-video-translator/)
@@ -91,190 +105,190 @@ Yes. Enable both caption tracks in the player settings. You can compare the two 
 
 What is DubSee?
 
-DubSee is a YouTube video translator and AI dubbing app for Android and iPhone. It translates available captions and uses their timestamps to play spoken translations in 31 languages.
+DubSee is a YouTube video translator and AI dubbing app for Android and iPhone. It follows the video’s own timestamps and speaks the translation in 31 languages, without recording your screen or using the microphone.
 
 ### Türkçe
 
 DubSee nedir?
 
-DubSee, Android ve iPhone için bir YouTube video çeviri ve yapay zekâ dublaj uygulamasıdır. Videonun erişilebilir altyazılarını çevirir ve zaman kodlarına göre 31 dilde seslendirir.
+DubSee, Android ve iPhone için bir YouTube video çeviri ve yapay zekâ dublaj uygulamasıdır. Videonun kendi zaman damgalarını izler ve çeviriyi 31 dilde seslendirir. Ekranını kaydetmez, mikrofon izni istemez.
 
 ### Deutsch
 
 Was ist DUBSEE?
 
-Hören Sie YouTube-Videos in Ihrer Sprache mit DubSee. DubSee übersetzt verfügbare Videountertitel und liest die Übersetzung laut vor, während das Video abgespielt wird. Genießen Sie Tutorials, Vorträge, Interviews und mehr in 31 Sprachen.
+DubSee ist eine App zum Übersetzen und Synchronisieren von YouTube-Videos für Android und iPhone. Sie folgt den Zeitmarken des Videos und spricht die Übersetzung in 31 Sprachen, ohne Bildschirmaufnahme und ohne Mikrofon.
 
 ### Français
 
 Qu’est-ce que DUBSEE ?
 
-Écoutez des vidéos YouTube dans votre langue avec DubSee. DubSee traduit les sous-titres vidéo disponibles et lit la traduction à haute voix pendant la lecture de la vidéo. Profitez de tutoriels, de conférences, d'entretiens et bien plus encore en 31 langues.
+DubSee est une application de traduction et de doublage de vidéos YouTube pour Android et iPhone. Elle suit les repères temporels de la vidéo et lit la traduction en 31 langues, sans enregistrer l’écran ni utiliser le micro.
 
 ### Español
 
 ¿Qué es DUBSEE?
 
-Escucha vídeos de YouTube en tu idioma con DubSee. DubSee traduce los subtítulos de vídeo disponibles y lee la traducción en voz alta mientras se reproduce el vídeo. Disfruta de tutoriales, conferencias, entrevistas y más en 31 idiomas.
+DubSee es una app para traducir y doblar vídeos de YouTube en Android y iPhone. Sigue las marcas de tiempo del propio vídeo y lee la traducción en 31 idiomas, sin grabar la pantalla ni usar el micrófono.
 
 ### Italiano
 
 Che cos’è DUBSEE?
 
-Ascolta i video di YouTube nella tua lingua con DubSee. DubSee traduce i sottotitoli video disponibili e legge la traduzione ad alta voce durante la riproduzione del video. Goditi tutorial, conferenze, interviste e altro ancora in 31 lingue.
+DubSee è un’app per tradurre e doppiare i video di YouTube su Android e iPhone. Segue i riferimenti temporali del video e legge la traduzione in 31 lingue, senza registrare lo schermo né usare il microfono.
 
 ### Português (Portugal)
 
 O que é a aplicação DubSee?
 
-O DubSee é uma aplicação de tradução e dobragem para Android e iPhone. Traduz as legendas disponíveis nos vídeos do YouTube e lê a tradução em 31 línguas, respeitando os tempos das legendas.
+O DubSee é uma aplicação de tradução e dobragem de vídeos do YouTube para Android e iPhone. Segue as marcas de tempo do próprio vídeo e lê a tradução em 31 línguas, sem gravar o ecrã nem usar o microfone.
 
 ### Nederlands
 
 Wat is DUBSEE?
 
-Luister naar YouTube-video's in uw taal met DubSee. DubSee vertaalt de beschikbare video-ondertitels en leest de vertaling hardop voor terwijl de video wordt afgespeeld. Geniet van tutorials, lezingen, interviews en meer in 31 talen.
+DubSee is een app om YouTube-video’s te vertalen en na te synchroniseren op Android en iPhone. De app volgt de tijdcodes van de video en spreekt de vertaling uit in 31 talen, zonder schermopname of microfoon.
 
 ### Polski
 
 Czym jest DUBSEE?
 
-Słuchaj filmów z YouTube'a w swoim języku dzięki DubSee. DubSee tłumaczy dostępne napisy wideo i czyta tłumaczenie na głos podczas odtwarzania wideo. Korzystaj z samouczków, wykładów, wywiadów i nie tylko w 31 językach.
+DubSee to aplikacja do tłumaczenia i dubbingu filmów z YouTube na Androida i iPhone’a. Podąża za znacznikami czasu filmu i czyta tłumaczenie w 31 językach, bez nagrywania ekranu i bez mikrofonu.
 
 ### Svenska
 
 Vad är DUBSEE?
 
-Lyssna på YouTube-videor på ditt språk med DubSee. DubSee översätter tillgängliga videoundertexter och läser upp översättningen medan videon spelas upp. Njut av handledningar, föreläsningar, intervjuer och mer på 31 språk.
+DubSee är en app som översätter och dubbar YouTube-videor på Android och iPhone. Den följer videons egna tidsmarkeringar och läser upp översättningen på 31 språk, utan att spela in skärmen eller använda mikrofonen.
 
 ### Dansk
 
 Hvad er DUBSEE?
 
-Lyt til YouTube-videoer på dit sprog med DubSee. DubSee oversætter tilgængelige videoundertekster og læser oversættelsen højt, mens videoen afspilles. Nyd selvstudier, foredrag, interviews og mere på 31 sprog.
+DubSee er en app, der oversætter og dubber YouTube-videoer på Android og iPhone. Den følger videoens egne tidskoder og læser oversættelsen op på 31 sprog, uden at optage skærmen eller bruge mikrofonen.
 
 ### Suomi
 
 Mikä DUBSEE on?
 
-Kuuntele YouTube-videoita omalla kielelläsi DubSeen avulla. DubSee kääntää saatavilla olevat videotekstitykset ja lukee käännöksen ääneen videon toiston aikana. Nauti opetusohjelmista, luennoista, haastatteluista ja muusta 31 kielellä.
+DubSee on sovellus YouTube-videoiden kääntämiseen ja dubbaamiseen Androidilla ja iPhonella. Se seuraa videon omia aikaleimoja ja lukee käännöksen 31 kielellä tallentamatta näyttöä tai käyttämättä mikrofonia.
 
 ### Ελληνικά
 
 Τι είναι το DUBSEE;
 
-Ακούστε βίντεο YouTube στη γλώσσα σας με το DubSee. Το DubSee μεταφράζει τους διαθέσιμους υπότιτλους βίντεο και διαβάζει τη μετάφραση δυνατά κατά την αναπαραγωγή του βίντεο. Απολαύστε μαθήματα, διαλέξεις, συνεντεύξεις και άλλα σε 31 γλώσσες.
+Το DubSee είναι εφαρμογή μετάφρασης και μεταγλώττισης βίντεο YouTube για Android και iPhone. Ακολουθεί τις χρονικές ενδείξεις του βίντεο και διαβάζει τη μετάφραση σε 31 γλώσσες, χωρίς εγγραφή οθόνης και χωρίς μικρόφωνο.
 
 ### Čeština
 
 Co je DUBSEE?
 
-Poslouchejte videa YouTube ve svém jazyce s DubSee. DubSee překládá dostupné video titulky a čte překlad nahlas během přehrávání videa. Užijte si tutoriály, přednášky, rozhovory a další ve 31 jazycích.
+DubSee je aplikace pro překlad a dabing videí z YouTube na Androidu a iPhonu. Řídí se časovými značkami samotného videa a čte překlad v 31 jazycích, bez nahrávání obrazovky a bez mikrofonu.
 
 ### Slovenčina
 
 Čo je DUBSEE?
 
-Počúvajte videá YouTube vo svojom jazyku s DubSee. DubSee prekladá dostupné video titulky a číta preklad nahlas počas prehrávania videa. Užite si tutoriály, prednášky, rozhovory a ďalšie v 31 jazykoch.
+DubSee je aplikácia na preklad a dabing videí z YouTube pre Android a iPhone. Riadi sa časovými značkami samotného videa a číta preklad v 31 jazykoch, bez nahrávania obrazovky a bez mikrofónu.
 
 ### Slovenščina
 
 Kaj je DUBSEE?
 
-Z DubSee poslušajte videoposnetke YouTube v svojem jeziku. DubSee prevede razpoložljive video podnapise in prebere prevod na glas med predvajanjem videa. Uživajte v vajah, predavanjih, intervjujih in še več v 31 jezikih.
+DubSee je aplikacija za prevajanje in sinhronizacijo videov YouTube za Android in iPhone. Sledi časovnim oznakam videa in prebere prevod v 31 jezikih, brez snemanja zaslona in brez mikrofona.
 
 ### Hrvatski
 
 Što je DUBSEE?
 
-Slušajte YouTube videozapise na svom jeziku uz DubSee. DubSee prevodi dostupne video titlove i čita prijevod naglas dok se video reproducira. Uživajte u podukama, predavanjima, intervjuima i još mnogo toga na 31 jeziku.
+DubSee je aplikacija za prijevod i sinkronizaciju YouTube videa za Android i iPhone. Prati vremenske oznake samog videa i čita prijevod na 31 jeziku, bez snimanja zaslona i bez mikrofona.
 
 ### Magyar
 
 Mi a DUBSEE?
 
-Hallgassa meg YouTube-videóit a saját nyelvén a DubSee segítségével. A DubSee lefordítja a rendelkezésre álló videófeliratokat, és a videó lejátszása közben hangosan felolvassa a fordítást. Élvezze az oktatóanyagokat, előadásokat, interjúkat és sok mást 31 nyelven.
+A DubSee YouTube-videókat fordító és szinkronizáló alkalmazás Androidra és iPhone-ra. A videó saját időbélyegeit követi, és 31 nyelven olvassa fel a fordítást, képernyőfelvétel és mikrofon nélkül.
 
 ### Română
 
 Ce este DUBSEE?
 
-Ascultați videoclipuri YouTube în limba dvs. cu DubSee. DubSee traduce subtitrările video disponibile și citește traducerea cu voce tare în timp ce videoclipul este redat. Bucurați-vă de tutoriale, prelegeri, interviuri și multe altele în 31 de limbi.
+DubSee este o aplicație de traducere și dublaj pentru videoclipuri YouTube pe Android și iPhone. Urmează marcajele de timp ale videoclipului și citește traducerea în 31 de limbi, fără înregistrarea ecranului și fără microfon.
 
 ### Български
 
 Какво е DUBSEE?
 
-Слушайте видеоклипове в YouTube на вашия език с DubSee. DubSee превежда наличните видео субтитри и чете превода на глас, докато видеото се възпроизвежда. Насладете се на уроци, лекции, интервюта и други на 31 езика.
+DubSee е приложение за превод и дублаж на видеа от YouTube за Android и iPhone. Следва времевите маркери на самото видео и чете превода на 31 езика, без запис на екрана и без микрофон.
 
 ### Eesti
 
 Mis on DUBSEE?
 
-Kuulake YouTube'i videoid oma keeles DubSee abil. DubSee tõlgib saadaolevad video subtiitrid ja loeb tõlke video esitamise ajal valjusti. Nautige õpetusi, loenguid, intervjuusid ja muud 31 keeles.
+DubSee on rakendus YouTube’i videote tõlkimiseks ja dubleerimiseks Androidis ja iPhone’is. See järgib video enda ajatempleid ja loeb tõlke ette 31 keeles, ekraani salvestamata ja mikrofoni kasutamata.
 
 ### Latviešu
 
 Kas ir DUBSEE?
 
-Klausieties YouTube videoklipus savā valodā, izmantojot DubSee. DubSee tulko pieejamos video subtitrus un skaļi nolasa tulkojumu, kamēr videoklips tiek atskaņots. Izbaudiet apmācības, lekcijas, intervijas un daudz ko citu 31 valodā.
+DubSee ir lietotne YouTube video tulkošanai un dublēšanai Android tālrunī un iPhone. Tā seko paša video laika zīmogiem un lasa tulkojumu 31 valodā, neierakstot ekrānu un neizmantojot mikrofonu.
 
 ### Lietuvių
 
 Kas yra DUBSEE?
 
-Klausykitės „YouTube“ vaizdo įrašų savo kalba naudodami „DubSee“. „DubSee“ išverčia galimus vaizdo įrašo subtitrus ir garsiai perskaito vertimą, kol vaizdo įrašas leidžiamas. Mėgaukitės mokymo programomis, paskaitomis, interviu ir dar daugiau 31 kalba.
+DubSee – tai YouTube vaizdo įrašų vertimo ir įgarsinimo programėlė „Android“ ir „iPhone“ telefonams. Ji seka paties įrašo laiko žymas ir skaito vertimą 31 kalba, neįrašydama ekrano ir nenaudodama mikrofono.
 
 ### Русский
 
 Что такое DUBSEE?
 
-Слушайте видео YouTube на своем языке с помощью DubSee. DubSee переводит доступные видеосубтитры и читает перевод вслух во время воспроизведения видео. Наслаждайтесь обучающими материалами, лекциями, интервью и многим другим на 31 языке.
+DubSee — приложение для перевода и озвучки видео YouTube на Android и iPhone. Оно следует временным меткам самого видео и читает перевод на 31 языке, не записывая экран и не используя микрофон.
 
 ### Українська
 
 Що таке DUBSEE?
 
-Слухайте відео YouTube своєю мовою за допомогою DubSee. DubSee перекладає доступні відео субтитри та читає переклад вголос під час відтворення відео. Насолоджуйтесь навчальними посібниками, лекціями, інтерв’ю тощо 31 мовою.
+DubSee — застосунок для перекладу й озвучення відео YouTube на Android та iPhone. Він іде за часовими мітками самого відео й читає переклад 31 мовою, не записуючи екран і не використовуючи мікрофон.
 
 ### العربية
 
 ما هو DUBSEE؟
 
-استمع إلى مقاطع فيديو YouTube بلغتك باستخدام DubSee. يقوم DubSee بترجمة ترجمات الفيديو المتوفرة ويقرأ الترجمة بصوت عالٍ أثناء تشغيل الفيديو. استمتع بالبرامج التعليمية والمحاضرات والمقابلات والمزيد بـ 31 لغة.
+DubSee تطبيق لترجمة فيديوهات YouTube ودبلجتها على Android وiPhone. يتبع الطوابع الزمنية للفيديو نفسه ويقرأ الترجمة بـ 31 لغة، من دون تسجيل الشاشة أو استخدام الميكروفون.
 
 ### 日本語
 
 DUBSEEとは？
 
-DubSee を使用して、あなたの言語で YouTube ビデオを聞いてください。 DubSee は利用可能なビデオの字幕を翻訳し、ビデオの再生中に翻訳を読み上げます。 31 か国語でチュートリアル、講義、インタビューなどをお楽しみください。
+DubSeeは、AndroidとiPhone向けのYouTube動画翻訳・AI吹き替えアプリです。動画自体のタイムスタンプに沿って、31言語で翻訳を読み上げます。画面を録画せず、マイクも使いません。
 
 ### 한국어
 
 DUBSEE란?
 
-DubSee를 사용하여 귀하의 언어로 YouTube 비디오를 들어보세요. DubSee는 사용 가능한 비디오 자막을 번역하고 비디오가 재생되는 동안 번역을 소리내어 읽습니다. 31개 언어로 튜토리얼, 강의, 인터뷰 등을 즐겨보세요.
+DubSee는 Android와 iPhone용 YouTube 동영상 번역 및 AI 더빙 앱입니다. 동영상 자체의 타임스탬프를 따라 31개 언어로 번역을 읽어 주며, 화면을 녹화하거나 마이크를 사용하지 않습니다.
 
 ### हिन्दी
 
 DUBSEE क्या है?
 
-DubSee के साथ अपनी भाषा में YouTube वीडियो सुनें। DubSee उपलब्ध वीडियो उपशीर्षकों का अनुवाद करता है और वीडियो चलने के दौरान अनुवाद को ज़ोर से पढ़ता है। 31 भाषाओं में ट्यूटोरियल, व्याख्यान, साक्षात्कार और बहुत कुछ का आनंद लें।
+DubSee, Android और iPhone के लिए YouTube वीडियो अनुवाद और AI डबिंग ऐप है। यह वीडियो के अपने टाइमस्टैम्प के साथ चलता है और 31 भाषाओं में अनुवाद सुनाता है। यह न स्क्रीन रिकॉर्ड करता है, न माइक्रोफ़ोन इस्तेमाल करता है।
 
 ### Bahasa Indonesia
 
 Apa itu DUBSEE?
 
-Dengarkan video YouTube dalam bahasa Anda dengan DubSee. DubSee menerjemahkan subtitle video yang tersedia dan membacakan terjemahannya dengan lantang saat video diputar. Nikmati tutorial, ceramah, wawancara, dan lainnya dalam 31 bahasa.
+DubSee adalah aplikasi penerjemah dan sulih suara video YouTube untuk Android dan iPhone. DubSee mengikuti penanda waktu video dan membacakan terjemahan dalam 31 bahasa, tanpa merekam layar atau memakai mikrofon.
 
 ### Tiếng Việt
 
 DUBSEE là gì?
 
-Nghe video YouTube bằng ngôn ngữ của bạn với DubSee. DubSee dịch phụ đề video có sẵn và đọc to bản dịch trong khi video phát. Thưởng thức các hướng dẫn, bài giảng, phỏng vấn và hơn thế nữa bằng 31 ngôn ngữ.
+DubSee là ứng dụng dịch và lồng tiếng video YouTube cho Android và iPhone. Ứng dụng bám theo mốc thời gian của chính video và đọc bản dịch bằng 31 ngôn ngữ, không quay màn hình và không dùng micrô.
 
 ### Português (Brasil)
 
 Para que serve o app DubSee?
 
-O DubSee é um aplicativo de tradução e dublagem de vídeos do YouTube para Android e iPhone. Ele usa os tempos das legendas para ler a tradução em um dos 31 idiomas disponíveis.
+O DubSee é um aplicativo de tradução e dublagem de vídeos do YouTube para Android e iPhone. Ele segue as marcações de tempo do próprio vídeo e lê a tradução em 31 idiomas, sem gravar a tela nem usar o microfone.

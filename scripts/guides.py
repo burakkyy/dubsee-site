@@ -3,7 +3,11 @@ import json
 from html import escape
 from pathlib import Path
 from taglines import TAGLINES
-from listening import LABELS, entries
+import android_guides
+import compare
+from listening import LABELS as LISTENING_LABELS, entries
+
+LABELS = LISTENING_LABELS | android_guides.LABELS
 
 PAIRS = [
     {
@@ -12,20 +16,20 @@ PAIRS = [
             'title': 'How to Translate YouTube Videos on Android | DubSee',
             'h1': 'How to dub a YouTube video on Android',
             'teaser': 'Share a link, adjust the audio and try Podcast mode.',
-            'description': 'On Android, share a captioned YouTube video with DubSee, choose a language and press play. You can listen without screen sharing or microphone recording.',
+            'description': 'On Android, share a YouTube video with DubSee, choose a language and press play. You can listen without screen sharing or microphone recording.',
             'body': """
 <h2>From YouTube to spoken translation</h2>
 <ol><li>Install DubSee from Google Play on a phone running Android 7.0 or later.</li>
-<li>In YouTube, open a regular video and check that captions are available. Tap <strong>Share</strong> and select <strong>DubSee</strong>. If the app is missing from the list, tap <strong>Copy link</strong> and paste it into DubSee.</li>
-<li>Choose the language you want to hear and a voice. Open the player and press play. DubSee generates the voice on your phone using the translated captions.</li></ol>
+<li>In YouTube, open a regular video. Tap <strong>Share</strong> and select <strong>DubSee</strong>. If the app is missing from the list, tap <strong>Copy link</strong> and paste it into DubSee.</li>
+<li>Choose the language you want to hear and a voice. Open the player and press play. DubSee generates the voice on your phone and times it to the picture.</li></ol>
 <h2>Choose the right playback settings</h2>
 <p>For a repair tutorial, keep the video at its usual speed. Turn down the original audio in player settings until you can hear the instructions clearly. Turn on both subtitle tracks to check a technical term against the original.</p>
 <p>For a long interview, try <strong>Podcast mode</strong>. The player can slow down or speed up the video to match the time it takes to say the translation. Turn the mode off when you want to return to normal playback.</p>
 <h2>If the video plays without a voice</h2>
-<p>Make sure dubbed audio is enabled. Check your media volume and the selected language, then try a different captioned video. If that works, the first video may restrict access to captions or playback outside YouTube.</p>""",
+<p>Make sure dubbed audio is enabled. Check your media volume and the selected language, then try a different video. If that works, the first video may restrict playback outside YouTube.</p>""",
             'faq': [
-                ('Does DubSee record the sound coming from my phone?', 'No. For dubbing, DubSee follows the caption track. You do not need to start a screen recording or enable the microphone.'),
-                ('Can I dub a video for free each day?', 'After the introductory videos, eligible free users can open one new video per day by watching rewarded ads. Replays are available while the video remains in your history.'),
+                ('Does DubSee record the sound coming from my phone?', 'No. DubSee follows the video’s own timestamps. You do not need to start a screen recording or enable the microphone.'),
+                ('Can I dub a video for free each day?', 'After three different free videos, eligible users can open one new video per day. Current limits are shown in the app. Replays are available while the video remains in your history.'),
             ],
         },
         'tr': {
@@ -33,20 +37,20 @@ PAIRS = [
             'title': 'Android’de YouTube Türkçe Dublaj Nasıl Yapılır? | DubSee',
             'h1': 'Android’de YouTube videosu Türkçe dublajla nasıl izlenir?',
             'teaser': 'Bağlantı paylaşmayı, ses ayarlarını ve Podcast modunu öğren.',
-            'description': 'Android’de altyazılı bir YouTube videosunu DubSee ile paylaş, Türkçeyi seç ve oynat. Ekran paylaşmadan veya mikrofon kaydı yapmadan dinleyebilirsin.',
+            'description': 'Android’de bir YouTube videosunu DubSee ile paylaş, Türkçeyi seç ve oynat. Ekran paylaşmadan veya mikrofon kaydı yapmadan dinleyebilirsin.',
             'body': """
 <h2>YouTube’dan DubSee’ye geçiş</h2>
 <ol><li>Android 7.0 veya üzeri bir telefona Google Play’den DubSee’yi indir.</li>
-<li>YouTube’da standart bir video aç ve altyazısının bulunduğunu kontrol et. <strong>Paylaş</strong> menüsünden <strong>DubSee</strong>’yi seç. Listede göremiyorsan <strong>Bağlantıyı kopyala</strong> seçeneğine dokun ve bağlantıyı DubSee’ye yapıştır.</li>
-<li>Dublaj dili olarak Türkçeyi seç, dinlemek istediğin sesi ayarla ve oynatıcıyı aç. DubSee çevrilen altyazıyı telefonunda seslendirir.</li></ol>
+<li>YouTube’da standart bir video aç. <strong>Paylaş</strong> menüsünden <strong>DubSee</strong>’yi seç. Listede göremiyorsan <strong>Bağlantıyı kopyala</strong> seçeneğine dokun ve bağlantıyı DubSee’ye yapıştır.</li>
+<li>Dublaj dili olarak Türkçeyi seç, dinlemek istediğin sesi ayarla ve oynatıcıyı aç. DubSee çeviriyi telefonunda, görüntüyle eş zamanlı seslendirir.</li></ol>
 <h2>Ders ile röportaj için farklı ayarlar</h2>
 <p>Bir tamir videosunda el hareketlerini takip ediyorsan videoyu normal hızında bırak. Oynatıcı ayarlarında orijinal sesi kısarak Türkçe anlatımı öne çıkar. Teknik bir terimi kontrol etmek için video altyazısıyla Türkçe altyazıyı birlikte açabilirsin.</p>
 <p>Uzun bir röportajda <strong>Podcast modu</strong>nu dene. Bu mod, çeviriyi okumak için gereken süreye göre videoyu hızlandırır veya yavaşlatır. Normal oynatmaya dönmek için modu kapatabilirsin.</p>
 <h2>Video açılıyor ama dublaj duyulmuyorsa</h2>
-<p>Dublaj sesinin açık olduğundan emin ol. Telefonun medya sesini ve seçtiğin dili kontrol et. Altyazısı olan başka bir videoda ses geliyorsa ilk videonun altyazısına erişim veya uygulama içinde oynatma kısıtlanmış olabilir.</p>""",
+<p>Dublaj sesinin açık olduğundan emin ol. Telefonun medya sesini ve seçtiğin dili kontrol et. Başka bir videoda ses geliyorsa ilk videonun YouTube dışında oynatılması kısıtlanmış olabilir.</p>""",
             'faq': [
-                ('DubSee telefonumun sesini kaydeder mi?', 'Hayır. DubSee dublaj için altyazıları kullanır. Ekran kaydı başlatman veya mikrofonu açman gerekmez.'),
-                ('Her gün ücretsiz dublaj yapabilir miyim?', 'İlk ücretsiz videolardan sonra uygun kullanıcılar ödüllü reklam izleyerek günde bir yeni video açabilir. Bir video geçmişinde kaldığı sürece onu tekrar izleyebilirsin.'),
+                ('DubSee telefonumun sesini kaydeder mi?', 'Hayır. DubSee videonun kendi zaman damgalarını izler. Ekran kaydı başlatman veya mikrofonu açman gerekmez.'),
+                ('Her gün ücretsiz dublaj yapabilir miyim?', 'Üç farklı ücretsiz videodan sonra uygun kullanıcılar günde bir yeni video açabilir. Güncel sınırlar uygulamada görünür. Bir video geçmişinde kaldığı sürece onu tekrar izleyebilirsin.'),
             ],
         },
     },
@@ -60,15 +64,15 @@ PAIRS = [
             'body': """
 <h2>Share from the YouTube app</h2>
 <ol><li>Get DubSee from the App Store on an iPhone running iOS 16.4 or later.</li>
-<li>Open a captioned video in YouTube. Tap <strong>Share</strong>. If you see a short list of apps, tap <strong>More</strong> to open the iOS share sheet and look for DubSee.</li>
+<li>Open a video in YouTube. Tap <strong>Share</strong>. If you see a short list of apps, tap <strong>More</strong> to open the iOS share sheet and look for DubSee.</li>
 <li>Alternatively, tap <strong>Copy link</strong>, open DubSee and paste the link. Select your dubbing language and voice, then start playback.</li></ol>
 <h2>Compare the original with the translation</h2>
 <p>For a language lesson, enable both subtitle tracks in player settings. Listen to the original speaker with the dub turned down, then replay a sentence with the dubbed voice louder. For a cooking demonstration, turn the original audio down so you can follow the instructions while watching the technique.</p>
 <h2>Return to a video</h2>
-<p>Save a lesson to a playlist in your library and resume it later. DubSee Pro also lets you listen in the background with the screen locked. If you cannot hear the dub, check the selected voice and try another video with accessible captions.</p>""",
+<p>Save a lesson to a playlist in your library and resume it later. DubSee Pro also lets you listen in the background with the screen locked. If you cannot hear the dub, check the selected voice and try another video.</p>""",
             'faq': [
                 ('What if DubSee is missing from the iPhone share sheet?', 'Copy the YouTube link, open DubSee and paste the link directly into the app.'),
-                ('Do I need a translated subtitle track on YouTube?', 'The source captions are enough for a supported video. DubSee translates them into the language you select.'),
+                ('Does the video need an English audio track?', 'No. DubSee translates the video and speaks it in the language you select.'),
             ],
         },
         'tr': {
@@ -80,15 +84,15 @@ PAIRS = [
             'body': """
 <h2>YouTube uygulamasından paylaş</h2>
 <ol><li>iOS 16.4 veya üzeri bir iPhone’a App Store’dan DubSee’yi indir.</li>
-<li>YouTube’da altyazısı olan bir video açıp <strong>Paylaş</strong>’a dokun. Kısa bir uygulama listesi görüyorsan <strong>Diğer</strong> seçeneğiyle iOS paylaşım menüsünü aç ve DubSee’yi seç.</li>
+<li>YouTube’da bir video açıp <strong>Paylaş</strong>’a dokun. Kısa bir uygulama listesi görüyorsan <strong>Diğer</strong> seçeneğiyle iOS paylaşım menüsünü aç ve DubSee’yi seç.</li>
 <li>İstersen <strong>Bağlantıyı kopyala</strong> seçeneğini kullanıp bağlantıyı doğrudan DubSee’ye yapıştır. Dublaj dili olarak Türkçeyi ve dinlemek istediğin sesi seç, ardından oynat.</li></ol>
 <h2>İngilizce altyazıyla Türkçe çeviriyi karşılaştır</h2>
 <p>Dil çalışıyorsan oynatıcı ayarlarında her iki altyazıyı aç. Dublajı kısarak önce orijinal konuşmayı dinle. Aynı cümleye geri dönüp Türkçe sesi yükselt. Bir yemek tarifi izliyorsan orijinal sesi kısarak dikkatin dağılmadan aşçının el hareketlerini takip edebilirsin.</p>
 <h2>Videoya sonra devam et</h2>
-<p>Dersi kütüphanende bir listeye kaydet ve sonra kaldığın yerden aç. DubSee Pro ile ekran kilitliyken de dinleyebilirsin. Dublaj duyulmuyorsa seçili sesi kontrol et ve altyazısı bulunan başka bir video dene.</p>""",
+<p>Dersi kütüphanende bir listeye kaydet ve sonra kaldığın yerden aç. DubSee Pro ile ekran kilitliyken de dinleyebilirsin. Dublaj duyulmuyorsa seçili sesi kontrol et ve başka bir video dene.</p>""",
             'faq': [
                 ('DubSee iPhone paylaşım menüsünde görünmüyorsa ne yapabilirim?', 'YouTube bağlantısını kopyala, DubSee’yi aç ve bağlantıyı doğrudan uygulamaya yapıştır.'),
-                ('Videoda Türkçe altyazı bulunması şart mı?', 'Desteklenen bir videoda orijinal dilde erişilebilir altyazı yeterlidir. DubSee bu altyazıyı Türkçeye çevirir.'),
+                ('Videoda Türkçe ses bulunması şart mı?', 'Hayır. DubSee videoyu çevirir ve seçtiğin dilde seslendirir.'),
             ],
         },
     },
@@ -97,49 +101,47 @@ PAIRS = [
             'slug': 'youtube-video-translator',
             'title': 'How to Watch YouTube Without a Dubbed Audio Track | DubSee',
             'h1': 'Can I translate a YouTube video without an English audio track?',
-            'teaser': 'Check captions and see which videos you can translate.',
-            'description': 'If YouTube does not offer audio in your language, check for captions. DubSee can translate accessible captions and read them aloud on Android and iPhone.',
+            'teaser': 'See what to do when YouTube has no audio in your language.',
+            'description': 'If YouTube does not offer audio in your language, share the video with DubSee and listen to the translation on Android and iPhone, in step with the picture.',
             'body': """
-<h2>Check the audio and captions first</h2>
-<p>Open the settings on the YouTube player. If the audio track menu already includes your preferred language, select it there. If it is missing, look for captions in the language of the speaker.</p>
-<p>For example, a Spanish lecture with Spanish captions can work even when there is no English audio track. Share its link with DubSee and choose English. The app uses the Spanish captions to time the English voice.</p>
+<h2>Check the audio menu first</h2>
+<p>Open the settings on the YouTube player. If the audio track menu already includes your preferred language, select it there. If it is missing, share the video with DubSee.</p>
+<p>For example, you can listen to a Spanish lecture in English even when there is no English audio track. Share its link with DubSee and choose English. The voice follows the timestamps of the original video.</p>
 <h2>Which links work?</h2>
-<ul><li><strong>Regular videos with accessible captions</strong> can play with spoken translation, including tutorials, documentaries and recorded interviews.</li>
-<li><strong>Words burned into the picture</strong> are not a caption track. If there are no accessible captions, DubSee cannot generate the dub.</li>
+<ul><li><strong>The great majority of regular videos</strong> can play with spoken translation, including tutorials, documentaries and recorded interviews. Rare videos with no captions at all cannot be dubbed.</li>
 <li><strong>Shorts and live streams</strong> are unsupported. Regional restrictions or disabled embedded playback may also prevent a video from opening.</li></ul>
 <h2>Which languages can I listen in?</h2>
 <p>DubSee supports 31 dubbing languages. The available choices are @@LANGS@@.</p>""",
             'faq': [
-                ('Can I listen to a Japanese tutorial in English?', 'Yes, if the video has accessible captions and allows embedded playback. Pick English as the dubbing language in DubSee.'),
-                ('Why is a name or number translated incorrectly?', 'The translation uses the source captions. Compare the original and translated subtitles to check the wording, especially with automatically generated captions.'),
+                ('Can I listen to a Japanese tutorial in English?', 'Yes, if the video allows playback in other apps. Pick English as the dubbing language in DubSee.'),
+                ('Why is a name or number translated incorrectly?', 'Automatic translation can miss names and numbers. Show the original and translated subtitles together to check the wording.'),
             ],
         },
         'tr': {
             'slug': 'youtube-videolarini-turkce-dinleme',
             'title': 'Türkçe Ses Seçeneği Olmayan YouTube Videolarını Dinle | DubSee',
             'h1': 'Türkçe ses seçeneği olmayan YouTube videosunu nasıl dinlerim?',
-            'teaser': 'Hazır Türkçe ses yoksa hangi videoların çevrilebildiğine bak.',
-            'description': 'YouTube’da Türkçe ses parçası görünmüyorsa altyazıyı kontrol et. DubSee, erişilebilir altyazısı olan videoları Android ve iPhone’da Türkçe seslendirebilir.',
+            'teaser': 'YouTube’da Türkçe ses yoksa ne yapabileceğine bak.',
+            'description': 'YouTube’da Türkçe ses parçası görünmüyorsa videoyu DubSee ile paylaş. Android ve iPhone’da çeviriyi görüntüyle eş zamanlı, Türkçe dinle.',
             'body': """
-<h2>Önce ses parçasını ve altyazıyı kontrol et</h2>
-<p>YouTube oynatıcısının ayarlarını aç. Ses parçası menüsünde Türkçe varsa doğrudan seçebilirsin. Yoksa videoda konuşulan dilde altyazı olup olmadığına bak.</p>
-<p>Örneğin, İngilizce anlatılan bir yazılım dersinde yalnızca İngilizce altyazı olabilir. Bağlantıyı DubSee ile paylaş ve Türkçeyi seç. Uygulama, Türkçe seslendirmeyi İngilizce altyazının zamanlamasına göre oynatır.</p>
+<h2>Önce ses parçası menüsüne bak</h2>
+<p>YouTube oynatıcısının ayarlarını aç. Ses parçası menüsünde Türkçe varsa doğrudan seçebilirsin. Yoksa videoyu DubSee ile paylaş.</p>
+<p>Örneğin, İngilizce anlatılan bir yazılım dersini Türkçe ses parçası olmasa da Türkçe dinleyebilirsin. Bağlantıyı DubSee ile paylaş ve Türkçeyi seç. Ses, orijinal videonun zaman damgalarını izler.</p>
 <h2>Hangi bağlantılar çalışır?</h2>
-<ul><li><strong>Erişilebilir altyazısı olan standart videolarda</strong> dersleri, belgeselleri ve kaydedilmiş röportajları Türkçe dinleyebilirsin.</li>
-<li><strong>Görüntünün içine yazılmış metinler</strong> tek başına yeterli olmaz. DubSee’nin okuyabileceği bir altyazı parçası gerekir.</li>
+<ul><li><strong>Standart videoların büyük çoğunluğunda</strong> dersleri, belgeselleri ve kaydedilmiş röportajları Türkçe dinleyebilirsin. Altyazısı hiç olmayan nadir videolarda dublaj yapılamaz.</li>
 <li><strong>Shorts ve canlı yayınlar</strong> desteklenmez. Bölge kısıtlaması veya uygulama içinde oynatma izninin kapalı olması da videonun açılmasını engelleyebilir.</li></ul>
 <h2>Türkçe dışında hangi dilleri seçebilirim?</h2>
 <p>DubSee’nin desteklediği 31 dublaj dili kendi adlarıyla aşağıda listeleniyor.</p><p>@@LANGS@@</p>""",
             'faq': [
-                ('Almanca bir belgeseli Türkçe dinleyebilir miyim?', 'Evet. Belgeselin erişilebilir altyazısı varsa ve uygulama içinde oynatılabiliyorsa DubSee’de dublaj dilini Türkçe seçebilirsin.'),
-                ('Çeviride bir isim veya sayı neden yanlış okunuyor?', 'Çeviri kaynak altyazıya dayanır. Özellikle otomatik oluşturulan altyazılarda bir hata varsa orijinal metni ve çeviriyi birlikte açıp karşılaştırabilirsin.'),
+                ('Almanca bir belgeseli Türkçe dinleyebilir miyim?', 'Evet. Belgesel başka uygulamalarda oynatılabiliyorsa DubSee’de dublaj dilini Türkçe seçebilirsin.'),
+                ('Çeviride bir isim veya sayı neden yanlış okunuyor?', 'Otomatik çeviri isimlerde ve sayılarda yanılabilir. Orijinal metni ve çeviriyi birlikte açıp karşılaştırabilirsin.'),
             ],
         },
     },
     {
         'en': {
             'slug': 'ai-video-dubbing',
-            'title': 'How AI Dubbing Follows YouTube Captions | DubSee',
+            'title': 'How AI Dubbing Stays in Sync With YouTube | DubSee',
             'h1': 'How AI dubbing follows the video',
             'teaser': 'See how subtitle timing and on-device speech work together.',
             'description': 'DubSee translates timed captions and reads them with an AI voice while you watch. Learn how this works without sharing your screen or recording audio.',
@@ -150,7 +152,7 @@ PAIRS = [
 <h2>What happens on the phone?</h2>
 <p>DubSee generates the spoken voice on the device. It does not need a microphone recording, screen sharing or a downloaded video file. Watching the video and retrieving the captions still require an internet connection.</p>
 <h2>What does Pro include?</h2>
-<p>DubSee Pro offers unlimited ad-free dubbing for supported videos, ten voice options and background listening. Your app shows local prices and plan details before purchase. The same caption and playback requirements apply to free and Pro users.</p>""",
+<p>You can use DubSee for free. DubSee Pro offers unlimited dubbing for supported videos, ten voice options and background listening. Your app shows local prices and plan details before purchase.</p>""",
             'faq': [
                 ('Does DubSee clone the speaker’s voice?', 'You choose a synthetic voice for the translated captions. It does not reproduce the original speaker’s voice.'),
                 ('Can I export a dubbed video file?', 'DubSee plays the dub while you watch. A saved playlist holds links to videos for later playback. It does not export a translated MP4.'),
@@ -169,7 +171,7 @@ PAIRS = [
 <h2>Telefonumda hangi işlemler yapılır?</h2>
 <p>DubSee yapay zekâ sesini cihazında üretir. Mikrofon kaydı yapman, ekranını paylaşman veya videoyu indirmen gerekmez. Videoyu oynatmak ve altyazılara erişmek için internet bağlantısı gerekir.</p>
 <h2>Pro hangi özellikleri sunar?</h2>
-<p>DubSee Pro desteklenen videolarda sınırsız ve reklamsız dublaj, 10 ses seçeneği ve arka planda dinleme sunar. Güncel fiyatları ve plan ayrıntılarını satın almadan önce uygulamada görebilirsin. Altyazı ve oynatma gereksinimleri ücretsiz kullanımda ve Pro’da aynıdır.</p>""",
+<p>DubSee’yi ücretsiz kullanabilirsin. DubSee Pro desteklenen videolarda sınırsız dublaj, 10 ses seçeneği ve arka planda dinleme sunar. Güncel fiyatları ve plan ayrıntılarını satın almadan önce uygulamada görebilirsin.</p>""",
             'faq': [
                 ('DubSee konuşmacının sesini klonlar mı?', 'Çevrilen altyazı, uygulamada seçtiğin yapay zekâ sesiyle okunur. Konuşmacının sesi kopyalanmaz.'),
                 ('Türkçe dublajlı video dosyası indirebilir miyim?', 'DubSee dublajı izlerken oynatır. Kütüphaneye kaydettiğin bağlantıları daha sonra tekrar açabilirsin. Dublajlı MP4 dosyası oluşturulmaz.'),
@@ -181,6 +183,9 @@ PAIRS = [
 
 listening = next(group for group in PAIRS if group['en']['slug']=='youtube-video-translator')
 listening.update(entries())
+android = next(group for group in PAIRS if group['en']['slug']=='how-to-translate-youtube-videos-on-android')
+android.update(android_guides.entries())
+PAIRS.insert(0, compare.pair())
 
 
 def home_guide_section(code):
@@ -284,7 +289,7 @@ def _page(lang, pair, locales, base, application, email, icons, year, lang_list)
         _, _, questions, more, _, locale = LABELS[lang]
         row = locales[lang]
         nav_how, nav_features, nav_faq, privacy, terms, support = (escape(row[k]) for k in ('how','features','faq','privacy','terms','support'))
-        related = f'<a href="../#how">{nav_how}</a><a href="../#features">{nav_features}</a><a href="../#faq">{nav_faq}</a>'
+        related += f'<a href="../#how">{nav_how}</a><a href="../#features">{nav_features}</a><a href="../#faq">{nav_faq}</a>'
     disclaimer = escape(locales[lang]['disclaimer'])
     schema_json = json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c')
     return f'''<!doctype html>

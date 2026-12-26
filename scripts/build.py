@@ -14,6 +14,7 @@ from taglines import TAGLINES
 from search_copy import ABOUT, SEARCH, EXTRA_FAQ
 from positioning import FACTS
 from legal_pages import render_legal
+from strengths import apply as apply_strengths
 from guides import PAIRS, home_guide_section, write_guides
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,6 +31,7 @@ assert set(LOCALES) == set(json.loads((ROOT / "scripts/supported-languages.json"
 
 APP_LANGUAGES = list(LOCALES)
 localize(LOCALES, EXTRAS, FACTS, SEARCH, ABOUT, EXTRA_FAQ)
+apply_strengths(FACTS, SEARCH, ABOUT, EXTRA_FAQ)
 HREFLANG = {c: ('pt-BR' if c=='pt-br' else c) for c in LOCALES}
 
 PATHS = {
@@ -120,7 +122,7 @@ def render(code):
         {'@type':'WebSite','@id':'https://dubsee.app/#website','url':'https://dubsee.app/','name':'DUBSEE','alternateName':'DubSee','inLanguage':list(LOCALES),'publisher':{'@id':BASE+'/#organization'}},
         {'@type':'WebPage','@id':url(code)+'#webpage','url':url(code),'name':title,'description':summary,'inLanguage':HREFLANG[code],'isPartOf':{'@id':'https://dubsee.app/#website'},'about':{'@id':BASE+'/#app'},'mainEntity':{'@id':BASE+'/#app'}},
         {**app_schema(), 'mainEntityOfPage':{'@id':url(code)+'#webpage'}, 'description':about['a'],
-         'featureList':[t['realtime'], '31 '+t['languages'], t['unlimited'], t['backgroundbody'], t['boostbody'], t['librarybody']]},
+         'featureList':[t['privacy_b'], t['sync_t'], t['realtime'], '31 '+t['languages'], t['unlimited'], t['backgroundbody'], t['boostbody'], t['librarybody']]},
         {'@type':'FAQPage','@id':url(code)+'#faq','inLanguage':HREFLANG[code],'mainEntity':[
             {'@type':'Question','name':item['q'],'acceptedAnswer':{'@type':'Answer','text':item['a']}} for item in questions
         ]}
@@ -142,16 +144,21 @@ def render(code):
     }.get(code, ('How it works', t['how']))
     intro = search['answer'] if code in LABELS or code in ('en', 'tr') else about['a']
     guides_html = '' if code in LABELS else home_guide_section(code)
+    compare_link = ''
+    compare = next((p[code] for p in PAIRS if p.get('en', {}).get('slug') == 'compare' and code in p), None)
+    if compare:
+        compare_link = f'<p class="section-sub"><a class="text-link" href="{compare["slug"]}/">{esc(compare["teaser"])}{icon("arrow")}</a></p>'
+    why_cards = ''.join(f'<article class="why-card">{icon(symbol)}<h3>{s(key + "_t")}</h3><p>{s(key + "_b")}</p></article>'
+                        for key, symbol in [('privacy', 'shield'), ('sync', 'wave'), ('budget', 'check')])
     legal = ''.join(f'<a href="{file}.html">{s(k)} </a>' for k,file in [('privacy','privacy'),('terms','terms'),('support','support')])
     device_links = ""
     if code == "tr":
-        t["lead"] = 'DubSee, Android ve iPhone’da YouTube videolarını Türkçe dinlemeni sağlar. Erişilebilir altyazıları Türkçeye çevirir ve videoyla eş zamanlı seslendirir.'
         device_links = '<p class="section-sub"><a class="text-link" href="android-youtube-video-cevirisi/">Android rehberi</a> · <a class="text-link" href="iphone-youtube-video-cevirisi/">iPhone rehberi</a></p>'
         legal += '<a rel="external" href="https://apps.apple.com/tr/app/id6814276744?l=tr">App Store Türkiye</a><a rel="external" href="https://play.google.com/store/apps/details?id=app.dublaj.mobile&amp;hl=tr">Google Play Türkçe</a>'
     if code in LABELS:
         legal += store_nav(code, STORE, PLAY)
-        article = next(p[code] for p in PAIRS if code in p)
-        device_links = f'<p class="section-sub"><a class="text-link" href="{article["slug"]}/">{esc(article["h1"])}</a></p>'
+        articles = [p[code] for p in PAIRS if code in p]
+        device_links = ''.join(f'<p class="section-sub"><a class="text-link" href="{article["slug"]}/">{esc(article["h1"])}</a></p>' for article in articles)
     schema_json = json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')
     og = f'<meta property="og:locale" content="{LABELS[code][5]}">' if code in LABELS else ''
     return f'''<!doctype html>
@@ -192,9 +199,10 @@ def render(code):
 </div></div>
 <div class="metrics"><div class="metric"><strong>31</strong><span>{s('languages')}</span></div><div class="metric"><strong>10</strong><span>{s('voices')} · Pro</span></div><div class="metric">{icon('wave')}<span>{s('realtime')}</span></div></div></div></section>
 <section class="section listen wrap" id="listen" lang="{code}"><h2 class="section-heading">{esc(search['heading'])}</h2><p class="section-sub" id="what">{esc(intro)}</p>{device_links}</section>
+<section class="section why wrap" id="why"><h2 class="section-heading">{s('why')}</h2><div class="why-grid">{why_cards}</div>{compare_link}</section>
 <section class="section wrap" id="how"><div class="how-heading"><div><p class="eyebrow">DUBSEE / 01</p><h2 class="section-heading">{s('how')}</h2></div><span class="brand-stamp"><img src="{prefix}assets/app-icon.png" alt="" width="32" height="32"></span></div><ol class="steps">{steps}</ol></section>
 <section class="section life"><div class="wrap"><div class="life-heading"><div><p class="eyebrow">DUBSEE / 02</p><h2 class="section-heading">{s('life')}</h2></div></div><div class="stories" id="story-track" data-carousel tabindex="0" role="region" aria-label="{s('life')}"><article class="story study">{picture(prefix,'study',t['studybody'])}<div class="story-copy"><p class="eyebrow">01 / {s('study')}</p><h3>{s('study')}</h3><p>{s('studybody')}</p></div></article><article class="story craft">{picture(prefix,'craft',t['craftbody'])}<div class="story-copy"><p class="eyebrow">02 / {s('craft')}</p><h3>{s('craft')}</h3><p>{s('craftbody')}</p></div></article></div>{controls("story-track",2,t["life"])}</div></section>
-<section class="section features wrap" id="features"><p class="eyebrow">DUBSEE / 03</p><h2 class="section-heading">{s('features')}<span class="blue">.</span></h2><div class="feature-tags"><span>{icon('wave')}{s('unlimited')}</span><span>{icon('shield')}{s('adfree')}</span><span>{icon('globe')}31 {s('languages')}</span><span>{icon('headphones')}Android &amp; iPhone</span></div><div class="feature-grid" id="feature-track" data-carousel tabindex="0" role="region" aria-label="{s('features')}"><article class="feature-card blue-card">{icon('headphones')}<h3>{s('background')}</h3><p>{s('backgroundbody')}</p><div class="mini-player" aria-hidden="true"><img src="{prefix}assets/app-icon.png" alt="" width="35" height="35">{wave()}{icon('play')}</div></article><article class="feature-card">{icon('volume')}<h3>{s('boost')}</h3><p>{s('boostbody')}</p><div class="boost-ui" aria-hidden="true"><div class="boost-label">{icon('volume')}<span>{icon("wave")}</span></div><div class="slider-art"></div></div></article><article class="feature-card">{icon('book')}<h3>{s('library')}</h3><p>{s('librarybody')}</p><div class="library-art" aria-hidden="true"><span>{icon('play')}</span><span>{icon('book')}</span><span>{icon('link')}</span></div></article></div>{controls("feature-track",3,t["features"])}<p class="feature-note">{s('freebody')}</p></section>
+<section class="section features wrap" id="features"><p class="eyebrow">DUBSEE / 03</p><h2 class="section-heading">{s('features')}<span class="blue">.</span></h2><div class="feature-tags"><span>{icon('wave')}{s('unlimited')}</span><span>{icon('shield')}{s('adfree')}</span><span>{icon('globe')}31 {s('languages')}</span><span>{icon('headphones')}Android &amp; iPhone</span></div><div class="feature-grid" id="feature-track" data-carousel tabindex="0" role="region" aria-label="{s('features')}"><article class="feature-card blue-card">{icon('headphones')}<h3>{s('background')}</h3><p>{s('backgroundbody')}</p><div class="mini-player" aria-hidden="true"><img src="{prefix}assets/app-icon.png" alt="" width="35" height="35">{wave()}{icon('play')}</div></article><article class="feature-card">{icon('volume')}<h3>{s('boost')}</h3><p>{s('boostbody')}</p><div class="boost-ui" aria-hidden="true"><div class="boost-label">{icon('volume')}<span>{icon("wave")}</span></div><div class="slider-art"></div></div></article><article class="feature-card">{icon('book')}<h3>{s('library')}</h3><p>{s('librarybody')}</p><div class="library-art" aria-hidden="true"><span>{icon('play')}</span><span>{icon('book')}</span><span>{icon('link')}</span></div></article></div>{controls("feature-track",3,t["features"])}<p class="feature-note">{s('budget_b')}</p></section>
 <section class="gallery-section wrap" aria-labelledby="gallery-heading"><div class="gallery-head"><div><p class="eyebrow">DUBSEE / 04</p><h2 class="section-heading" id="gallery-heading">{s('gallery')}</h2></div><div class="gallery-controls"><button class="round-button" type="button" data-gallery-shift="-1" aria-label="{s('gallery')} −1">{icon('left')}</button><button class="round-button" type="button" data-gallery-shift="1" aria-label="{s('gallery')} +1">{icon('right')}</button></div></div><div class="gallery-track" tabindex="0" role="region" aria-label="{s('gallery')}">{gallery}</div></section>
 {guides_html}
 <section class="section faq-section" id="faq"><div class="wrap faq-layout"><div class="faq-intro"><p class="eyebrow">DUBSEE / 05</p><h2 class="section-heading">{s('faq')}<span class="blue">.</span></h2><a class="text-link" href="mailto:{esc(CONFIG['support_email'])}">{s('support')}{icon('arrow')}</a></div><div class="faq-list">{faq}</div></div></section>
@@ -296,7 +304,7 @@ def llms_text():
 
 {FACTS['en']['compatiblebody']}
 
-{FACTS['en']['freebody']}
+{FACTS['en']['budget_t']}. {FACTS['en']['budget_b']}
 
 {LOCALES['en']['disclaimer']}
 
