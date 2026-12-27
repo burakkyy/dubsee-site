@@ -246,7 +246,7 @@ def check_sitemap_tree(failures, root):
 def check_robots_text(failures, text, label, sitemap_urls=None):
     required = (
         'User-agent: OAI-SearchBot\nAllow: /',
-        'User-agent: GPTBot\nDisallow: /',
+        'User-agent: GPTBot\nAllow: /',
         'User-agent: Googlebot\nAllow: /',
         'User-agent: Bingbot\nAllow: /',
         'User-agent: *\nAllow: /',

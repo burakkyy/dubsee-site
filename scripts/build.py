@@ -284,7 +284,7 @@ def build():
     (ROOT/'sitemap.txt').write_bytes(('\n'.join(locs) + '\n').encode('utf-8'))
     (ROOT/'robots.txt').write_text(
         'User-agent: OAI-SearchBot\nAllow: /\n\n'
-        'User-agent: GPTBot\nDisallow: /\n\n'
+        'User-agent: GPTBot\nAllow: /\n\n'
         'User-agent: Googlebot\nAllow: /\n\n'
         'User-agent: Bingbot\nAllow: /\n\n'
         'User-agent: *\nAllow: /\n\n'

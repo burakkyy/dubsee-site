@@ -95,7 +95,7 @@ def check():
     robots=(ROOT/'robots.txt').read_text(encoding='utf-8')
     require('Allow: /' in robots,'robots')
     require('User-agent: OAI-SearchBot\nAllow: /' in robots,'OAI-SearchBot allowed')
-    require('User-agent: GPTBot\nDisallow: /' in robots,'GPTBot not used for training crawl')
+    require('User-agent: GPTBot\nAllow: /' in robots,'GPTBot allowed')
     require('User-agent: Googlebot\nAllow: /' in robots,'Googlebot allowed')
     require('User-agent: Bingbot\nAllow: /' in robots,'Bingbot allowed')
     require('User-agent: *\nAllow: /' in robots and 'User-agent: \\*' not in robots,'wildcard user-agent is a real asterisk')
