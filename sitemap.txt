@@ -39,6 +39,11 @@ https://dubsee.app/tr/support.html
 https://dubsee.app/delete-account.html
 https://dubsee.app/compare/
 https://dubsee.app/tr/karsilastirma/
+https://dubsee.app/es/comparar-apps-doblaje-youtube/
+https://dubsee.app/pt-br/comparar-apps-dublagem-youtube/
+https://dubsee.app/de/youtube-synchronisieren-apps-vergleich/
+https://dubsee.app/it/confronto-app-doppiaggio-youtube/
+https://dubsee.app/cs/porovnani-aplikaci-dabing-youtube/
 https://dubsee.app/how-to-translate-youtube-videos-on-android/
 https://dubsee.app/tr/android-youtube-video-cevirisi/
 https://dubsee.app/cs/youtube-cesky-na-androidu/
@@ -49,6 +54,15 @@ https://dubsee.app/de/youtube-auf-deutsch-android-app/
 https://dubsee.app/es/app-android-youtube-en-espanol/
 https://dubsee.app/it/app-android-youtube-in-italiano/
 https://dubsee.app/pt-br/app-android-dublar-youtube-em-portugues/
+https://dubsee.app/fr/application-android-youtube-en-francais/
+https://dubsee.app/nl/android-app-youtube-in-het-nederlands/
+https://dubsee.app/pl/aplikacja-android-youtube-po-polsku/
+https://dubsee.app/sk/youtube-po-slovensky-na-androide/
+https://dubsee.app/hr/youtube-na-hrvatskom-na-androidu/
+https://dubsee.app/bg/youtube-na-balgarski-na-android/
+https://dubsee.app/sv/youtube-pa-svenska-android-app/
+https://dubsee.app/da/youtube-paa-dansk-android-app/
+https://dubsee.app/fi/youtube-suomeksi-androidilla/
 https://dubsee.app/how-to-translate-youtube-videos-on-iphone/
 https://dubsee.app/tr/iphone-youtube-video-cevirisi/
 https://dubsee.app/youtube-video-translator/

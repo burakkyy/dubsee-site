@@ -7,6 +7,12 @@ LABELS = {
  'cs': ('YouTube v češtině', 'Domů', 'Časté dotazy', 'Další informace', '', 'cs_CZ'),
  'ro': ('YouTube în română', 'Acasă', 'Întrebări frecvente', 'Mai multe despre DubSee', '', 'ro_RO'),
  'hu': ('YouTube magyarul', 'Kezdőlap', 'Gyakori kérdések', 'További tudnivalók', '', 'hu_HU'),
+ 'sk': ('YouTube v slovenčine', 'Domov', 'Časté otázky', 'Ďalšie informácie', '', 'sk_SK'),
+ 'hr': ('YouTube na hrvatskom', 'Početna', 'Česta pitanja', 'Više o aplikaciji DubSee', '', 'hr_HR'),
+ 'bg': ('YouTube на български', 'Начало', 'Често задавани въпроси', 'Още за DubSee', '', 'bg_BG'),
+ 'sv': ('YouTube på svenska', 'Startsida', 'Vanliga frågor', 'Mer om DubSee', '', 'sv_SE'),
+ 'da': ('YouTube på dansk', 'Forside', 'Ofte stillede spørgsmål', 'Mere om DubSee', '', 'da_DK'),
+ 'fi': ('YouTube suomeksi', 'Etusivu', 'Usein kysyttyä', 'Lisää DubSeestä', '', 'fi_FI'),
  'el': ('YouTube στα ελληνικά', 'Αρχική', 'Συχνές ερωτήσεις', 'Περισσότερα για το DubSee', '', 'el_GR'),
 }
 
@@ -134,6 +140,141 @@ Se você não ouvir a voz
 Confira se a dublagem está ativada, o volume de mídia do celular e o idioma escolhido. Depois teste outro vídeo. Alguns canais não permitem a reprodução fora do YouTube.
 De qual versão do Android eu preciso?
 Basta o Android 7.0 ou mais recente. O DubSee também está na App Store para iPhone com iOS 16.4 ou mais recente.""",
+ 'fr': """application-android-youtube-en-francais
+Application Android pour écouter YouTube en français | DubSee
+Quelle application Android double les vidéos YouTube en français ?
+Avec DubSee, regardez sur votre téléphone Android une vidéo YouTube en anglais avec une voix française. Partagez le lien, choisissez le français et lancez la lecture.
+Trois étapes pour l’écouter en français
+Installez DubSee depuis Google Play sur un téléphone équipé d’Android 7.0 ou version ultérieure.
+Ouvrez la vidéo dans YouTube, appuyez sur Partager et choisissez DubSee. Si l’application n’apparaît pas dans la liste, copiez le lien et collez-le dans DubSee.
+Choisissez le français et la voix qui vous plaît, puis lancez la lecture.
+Des réglages adaptés à ce que vous regardez
+Pour un tutoriel de réparation, gardez la vidéo à vitesse normale et baissez le son d’origine. Vous entendez clairement l’explication en français tout en suivant les gestes à l’écran.
+Pour un long entretien, essayez le mode Podcast. Le lecteur adapte la vitesse de la vidéo au temps nécessaire pour dire la traduction. Vous pouvez le désactiver à tout moment.
+Si vous n’entendez pas la voix
+Vérifiez que le doublage est activé, puis le volume multimédia du téléphone et la langue choisie. Essayez ensuite une autre vidéo. Certaines chaînes n’autorisent pas la lecture en dehors de YouTube.
+Quelle version d’Android faut-il ?
+Android 7.0 ou une version ultérieure suffit. DubSee est aussi sur l’App Store pour les iPhone sous iOS 16.4 ou version ultérieure.""",
+ 'nl': """android-app-youtube-in-het-nederlands
+Android-app om YouTube in het Nederlands te horen | DubSee
+Met welke Android-app hoor je YouTube-video’s in het Nederlands?
+Met DubSee kijk je op je Android-telefoon naar een Engelse YouTube-video met een Nederlandse stem. Deel de link, kies Nederlands en druk op afspelen.
+In drie stappen naar een Nederlandse stem
+Installeer DubSee via Google Play op een telefoon met Android 7.0 of nieuwer.
+Open de video in YouTube, tik op Delen en kies DubSee. Staat de app niet in de lijst, kopieer dan de link en plak die in DubSee.
+Kies Nederlands en een stem die je prettig vindt en start de video.
+Instellingen die passen bij wat je kijkt
+Laat een reparatievideo op normale snelheid lopen en zet het originele geluid zachter. Je hoort de uitleg duidelijk in het Nederlands en houdt je ogen op de handen in beeld.
+Probeer bij een lang interview de Podcast-modus. De speler past de snelheid van de video aan de tijd aan die nodig is om de vertaling uit te spreken. Je kunt de modus altijd uitzetten.
+Als je geen stem hoort
+Controleer of de nasynchronisatie aanstaat, hoe hard het mediavolume van je telefoon staat en welke taal is gekozen. Probeer daarna een andere video. Sommige kanalen staan afspelen buiten YouTube niet toe.
+Welke Android-versie heb ik nodig?
+Android 7.0 of nieuwer is genoeg. DubSee staat ook in de App Store voor iPhones met iOS 16.4 of nieuwer.""",
+ 'pl': """aplikacja-android-youtube-po-polsku
+Aplikacja na Androida: YouTube po polsku z lektorem | DubSee
+Jaka aplikacja na Androida czyta filmy z YouTube po polsku?
+Z DubSee obejrzysz na telefonie z Androidem angielski film z YouTube z polskim głosem. Udostępnij link, wybierz polski i włącz odtwarzanie.
+Trzy kroki do polskiego głosu
+Zainstaluj DubSee z Google Play na telefonie z Androidem 7.0 lub nowszym.
+Otwórz film w YouTube, wybierz Udostępnij, a potem DubSee. Jeśli nie widzisz aplikacji na liście, skopiuj link i wklej go w DubSee.
+Wybierz język polski i głos, który ci odpowiada, a potem włącz film.
+Ustawienia do tego, co oglądasz
+Przy poradniku o naprawie zostaw normalną prędkość filmu i ścisz oryginalny dźwięk. Wyraźnie słyszysz objaśnienia po polsku, a wzrokiem śledzisz ręce na ekranie.
+Przy długim wywiadzie wypróbuj tryb Podcast. Odtwarzacz dopasowuje prędkość filmu do czasu potrzebnego na wypowiedzenie tłumaczenia. Tryb możesz wyłączyć w każdej chwili.
+Gdy nie słychać głosu
+Sprawdź, czy dubbing jest włączony, jaka jest głośność multimediów w telefonie i jaki język został wybrany. Potem spróbuj z innym filmem. Niektóre kanały nie pozwalają na odtwarzanie poza YouTube.
+Jaka wersja Androida jest potrzebna?
+Wystarczy Android 7.0 lub nowszy. DubSee jest też w App Store na iPhone’a z systemem iOS 16.4 lub nowszym.""",
+ 'sk': """youtube-po-slovensky-na-androide
+YouTube po slovensky na Androide: dabing videí | DubSee
+Ako počúvať YouTube po slovensky na Androide?
+S aplikáciou DubSee si na telefóne s Androidom pustíš anglické video z YouTube so slovenským hlasom. Stačí zdieľať odkaz, vybrať slovenčinu a spustiť prehrávanie.
+Tri kroky k slovenskému hlasu
+Nainštaluj si DubSee z Google Play na telefón s Androidom 7.0 alebo novším.
+Otvor video na YouTube, ťukni na Zdieľať a vyber DubSee. Ak aplikáciu v zozname nevidíš, skopíruj odkaz a vlož ho do DubSee.
+Zvoľ slovenčinu a hlas, ktorý sa ti páči, a spusti prehrávanie.
+Nastavenia podľa toho, čo pozeráš
+Pri návode na opravu nechaj video bežať normálnou rýchlosťou a stíš pôvodný zvuk. Slovenský výklad budeš počuť jasne a očami môžeš sledovať ruky v zábere.
+Pri dlhom rozhovore vyskúšaj režim Podcast. Prehrávač prispôsobí rýchlosť videa tomu, ako dlho trvá vysloviť preklad. Režim môžeš kedykoľvek vypnúť.
+Keď hlas nepočuješ
+Skontroluj, či je dabing zapnutý, akú hlasitosť majú médiá v telefóne a aký jazyk je vybraný. Potom skús iné video. Niektoré kanály nepovoľujú prehrávanie mimo YouTube.
+Akú verziu Androidu potrebujem?
+Stačí Android 7.0 alebo novší. DubSee nájdeš aj v App Store pre iPhone so systémom iOS 16.4 alebo novším.""",
+ 'hr': """youtube-na-hrvatskom-na-androidu
+YouTube na hrvatskom na Androidu: sinkronizacija | DubSee
+Kako slušati YouTube na hrvatskom na Androidu?
+Uz DubSee na Android telefonu gledaš engleski video s YouTubea uz hrvatski glas. Podijeli poveznicu, odaberi hrvatski i pokreni reprodukciju.
+Tri koraka do hrvatskog glasa
+Instaliraj DubSee s Google Playa na telefon s Androidom 7.0 ili novijim.
+Otvori video na YouTubeu, dodirni Dijeli i odaberi DubSee. Ako aplikaciju ne vidiš na popisu, kopiraj poveznicu i zalijepi je u DubSee.
+Odaberi hrvatski i glas koji ti se sviđa pa pokreni reprodukciju.
+Postavke prema onome što gledaš
+Kad gledaš upute za popravak, ostavi video na normalnoj brzini i stišaj izvorni zvuk. Jasno čuješ objašnjenje na hrvatskom, a pogledom pratiš ruke na snimci.
+Za dug intervju isprobaj način Podcast. Reproduktor prilagođava brzinu videa vremenu potrebnom da se prijevod izgovori. Način možeš isključiti kad god želiš.
+Ako ne čuješ glas
+Provjeri je li sinkronizacija uključena, kolika je glasnoća medija na telefonu i koji je jezik odabran. Zatim isprobaj drugi video. Neki kanali ne dopuštaju reprodukciju izvan YouTubea.
+Koju verziju Androida trebam?
+Dovoljan je Android 7.0 ili noviji. DubSee postoji i u trgovini App Store za iPhone s iOS-om 16.4 ili novijim.""",
+ 'bg': """youtube-na-balgarski-na-android
+YouTube на български на Android: дублаж на видеа | DubSee
+Как да слушаш YouTube на български на Android?
+С DubSee гледаш на телефона си с Android английско видео от YouTube с български глас. Споделяш линка, избираш български и пускаш видеото.
+Три стъпки до българския глас
+Инсталирай DubSee от Google Play на телефон с Android 7.0 или по-нова версия.
+Отвори видеото в YouTube, докосни „Споделяне“ и избери DubSee. Ако не виждаш приложението в списъка, копирай линка и го постави в DubSee.
+Избери български и глас, който ти харесва, и пусни видеото.
+Настройки според това, което гледаш
+При видео за ремонт остави нормалната скорост и намали оригиналния звук. Чуваш ясно обяснението на български, а с очи следиш ръцете на екрана.
+При дълго интервю опитай режима Podcast. Плейърът съобразява скоростта на видеото с времето, нужно за изговаряне на превода. Можеш да изключиш режима по всяко време.
+Ако не чуваш гласа
+Провери дали дублажът е включен, колко е силен звукът за мултимедия на телефона и кой език е избран. После опитай с друго видео. Някои канали не позволяват възпроизвеждане извън YouTube.
+Коя версия на Android ми трябва?
+Достатъчна е Android 7.0 или по-нова. DubSee има и в App Store за iPhone с iOS 16.4 или по-нова версия.""",
+ 'sv': """youtube-pa-svenska-android-app
+YouTube på svenska: app för Android | DubSee
+Vilken Android-app dubbar YouTube-videor till svenska?
+Med DubSee ser du en engelsk YouTube-video med svensk röst på din Androidtelefon. Dela länken, välj svenska och tryck på spela.
+Tre steg till en svensk röst
+Installera DubSee från Google Play på en telefon med Android 7.0 eller senare.
+Öppna videon i YouTube, tryck på Dela och välj DubSee. Om appen inte syns i listan kopierar du länken och klistrar in den i DubSee.
+Välj svenska och en röst du gillar och starta uppspelningen.
+Inställningar som passar det du tittar på
+När du följer en reparationsguide kan du låta videon gå i normal hastighet och sänka originalljudet. Då hör du förklaringen tydligt på svenska och kan hålla blicken på händerna i bild.
+Prova Podcast-läget för en lång intervju. Spelaren anpassar videons hastighet efter hur lång tid det tar att säga översättningen. Du kan stänga av läget när du vill.
+Om du inte hör rösten
+Kontrollera att dubbningen är på, telefonens medievolym och vilket språk som är valt. Prova sedan en annan video. En del kanaler tillåter inte uppspelning utanför YouTube.
+Vilken Android-version behöver jag?
+Android 7.0 eller senare räcker. DubSee finns också i App Store för iPhone med iOS 16.4 eller senare.""",
+ 'da': """youtube-paa-dansk-android-app
+YouTube på dansk: app til Android | DubSee
+Hvilken Android-app dubber YouTube-videoer til dansk?
+Med DubSee ser du en engelsk YouTube-video med dansk stemme på din Android-telefon. Del linket, vælg dansk, og tryk på afspil.
+Tre trin til en dansk stemme
+Installer DubSee fra Google Play på en telefon med Android 7.0 eller nyere.
+Åbn videoen i YouTube, tryk på Del, og vælg DubSee. Hvis appen ikke er på listen, kan du kopiere linket og indsætte det i DubSee.
+Vælg dansk og en stemme, du kan lide, og start afspilningen.
+Indstillinger, der passer til det, du ser
+Når du følger en reparationsvideo, kan du lade den køre i normal hastighed og skrue ned for den originale lyd. Så hører du forklaringen tydeligt på dansk og kan holde øje med hænderne på skærmen.
+Prøv Podcast-tilstand til et langt interview. Afspilleren tilpasser videoens hastighed til den tid, det tager at sige oversættelsen. Du kan altid slå tilstanden fra.
+Hvis du ikke kan høre stemmen
+Tjek, om dubbingen er slået til, telefonens medielydstyrke, og hvilket sprog der er valgt. Prøv derefter en anden video. Nogle kanaler tillader ikke afspilning uden for YouTube.
+Hvilken Android-version skal jeg have?
+Android 7.0 eller nyere er nok. DubSee findes også i App Store til iPhone med iOS 16.4 eller nyere.""",
+ 'fi': """youtube-suomeksi-androidilla
+YouTube suomeksi Androidilla: videoiden dubbaus | DubSee
+Miten kuuntelet YouTubea suomeksi Androidilla?
+DubSeellä katsot englanninkielisen YouTube-videon Android-puhelimella suomenkielisen äänen kanssa. Jaa linkki, valitse suomi ja paina toistoa.
+Kolme vaihetta suomenkieliseen ääneen
+Asenna DubSee Google Playsta puhelimeen, jossa on Android 7.0 tai uudempi.
+Avaa video YouTubessa, napauta Jaa ja valitse DubSee. Jos sovellus ei näy luettelossa, kopioi linkki ja liitä se DubSeehen.
+Valitse suomi ja mieleisesi ääni ja käynnistä toisto.
+Asetukset sen mukaan, mitä katsot
+Kun katsot korjausohjetta, pidä videon nopeus normaalina ja hiljennä alkuperäistä ääntä. Kuulet selityksen selvästi suomeksi ja voit seurata katseellasi käsien liikkeitä.
+Kokeile pitkään haastatteluun Podcast-tilaa. Soitin sovittaa videon nopeuden siihen, kauanko käännöksen lausuminen kestää. Voit poistaa tilan käytöstä milloin tahansa.
+Jos ääntä ei kuulu
+Tarkista, että dubbaus on päällä, sekä puhelimen median äänenvoimakkuus ja valittu kieli. Kokeile sitten toista videota. Kaikki kanavat eivät salli toistoa YouTuben ulkopuolella.
+Mikä Android-versio tarvitaan?
+Android 7.0 tai uudempi riittää. DubSee on saatavilla myös App Storesta iPhonelle, jossa on iOS 16.4 tai uudempi.""",
 }
 
 
