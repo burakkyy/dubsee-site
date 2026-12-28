@@ -10,7 +10,7 @@ from locales import translations
 from markets import localize, store_nav
 from listening import LABELS
 from extras import EXTRAS
-from taglines import TAGLINES
+from taglines import IN_STEP, TAGLINES
 from search_copy import ABOUT, SEARCH, EXTRA_FAQ
 from positioning import FACTS
 from legal_pages import render_legal
@@ -129,7 +129,7 @@ def render(code):
         {'@type':'WebSite','@id':'https://dubsee.app/#website','url':'https://dubsee.app/','name':'DUBSEE','alternateName':'DubSee','inLanguage':list(LOCALES),'publisher':{'@id':BASE+'/#organization'}},
         {'@type':'WebPage','@id':url(code)+'#webpage','url':url(code),'name':title,'description':summary,'inLanguage':HREFLANG[code],'isPartOf':{'@id':'https://dubsee.app/#website'},'about':{'@id':BASE+'/#app'},'mainEntity':{'@id':BASE+'/#app'}},
         {**app_schema(), 'mainEntityOfPage':{'@id':url(code)+'#webpage'}, 'description':about['a'],
-         'featureList':[t['privacy_b'], t['sync_t'], t['realtime'], '31 '+t['languages'], t['unlimited'], t['backgroundbody'], t['boostbody'], t['librarybody']]},
+         'featureList':[t['privacy_b'], t['sync_t'], IN_STEP[code], '31 '+t['languages'], t['unlimited'], t['backgroundbody'], t['boostbody'], t['librarybody']]},
         {'@type':'FAQPage','@id':url(code)+'#faq','inLanguage':HREFLANG[code],'mainEntity':[
             {'@type':'Question','name':item['q'],'acceptedAnswer':{'@type':'Answer','text':item['a']}} for item in questions
         ]}
@@ -162,8 +162,8 @@ def render(code):
     if code == "tr":
         device_links = '<p class="section-sub"><a class="text-link" href="android-youtube-video-cevirisi/">Android rehberi</a> · <a class="text-link" href="iphone-youtube-video-cevirisi/">iPhone rehberi</a></p>'
         legal += '<a rel="external" href="https://apps.apple.com/tr/app/id6814276744?l=tr">App Store Türkiye</a><a rel="external" href="https://play.google.com/store/apps/details?id=app.dublaj.mobile&amp;hl=tr">Google Play Türkçe</a>'
+    legal += store_nav(code, STORE, PLAY)
     if code in LABELS:
-        legal += store_nav(code, STORE, PLAY)
         articles = [p[code] for p in PAIRS if code in p]
         device_links = ''.join(f'<p class="section-sub"><a class="text-link" href="{article["slug"]}/">{esc(article["h1"])}</a></p>' for article in articles)
     schema_json = json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')
@@ -204,7 +204,7 @@ def render(code):
 <div class="device android"><img src="{prefix}assets/{android}.jpg" alt="DubSee · Android · {s('boost')}" width="1440" height="2560" decoding="async"></div>
 <div class="spoken-example" aria-hidden="true"><span class="sound-symbol">{icon("wave")}</span><div><small dir="ltr">{esc(example[0])}</small><strong>{esc(example[1])}</strong></div>{wave()}</div>
 </div></div>
-<div class="metrics"><div class="metric"><strong>31</strong><span>{s('languages')}</span></div><div class="metric"><strong>10</strong><span>{s('voices')} · Pro</span></div><div class="metric">{icon('wave')}<span>{s('realtime')}</span></div></div></div></section>
+<div class="metrics"><div class="metric"><strong>31</strong><span>{s('languages')}</span></div><div class="metric"><strong>10</strong><span>{s('voices')} · Pro</span></div><div class="metric">{icon('wave')}<span>{esc(IN_STEP[code])}</span></div></div></div></section>
 <section class="section listen wrap" id="listen" lang="{code}"><h2 class="section-heading">{esc(search['heading'])}</h2><p class="section-sub" id="what">{esc(intro)}</p>{device_links}</section>
 <section class="section why wrap" id="why"><h2 class="section-heading">{s('why')}</h2><div class="why-grid">{why_cards}</div>{compare_link}</section>
 <section class="section wrap" id="how"><div class="how-heading"><div><p class="eyebrow">DUBSEE / 01</p><h2 class="section-heading">{s('how')}</h2></div><span class="brand-stamp"><img src="{prefix}assets/app-icon.png" alt="" width="32" height="32"></span></div><ol class="steps">{steps}</ol></section>

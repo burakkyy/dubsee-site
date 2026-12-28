@@ -1,6 +1,6 @@
 """Website copy by market. A regional page is not an additional app language."""
 from html import escape
-from taglines import TAGLINES
+from taglines import IN_STEP, TAGLINES
 
 # heading, emphasis, title, introduction, question, answer
 LANDING = {
@@ -79,6 +79,14 @@ STORES_BY_MARKET = {
     'it': ('it','it','Italia'), 'pt-br': ('br','pt-BR','Brasil'),
     'pt': ('pt','pt-PT','Portugal'), 'fr': ('fr','fr','France'),
     'nl': ('nl','nl','Nederland'), 'pl': ('pl','pl','Polska'),
+    # The App Store opens in English in these countries unless the language is named.
+    'cs': ('cz','cs','Česko'), 'sk': ('sk','sk','Slovensko'),
+    'ro': ('ro','ro','România'), 'hu': ('hu','hu','Magyarország'),
+    'el': ('gr','el','Ελλάδα'), 'da': ('dk','da','Danmark'),
+    'fi': ('fi','fi','Suomi'), 'sv': ('se','sv','Sverige'),
+    'hr': ('hr','hr','Hrvatska'), 'uk': ('ua','uk','Україна'),
+    'hi': ('in','hi','भारत'), 'id': ('id','id','Indonesia'),
+    'vi': ('vn','vi','Việt Nam'), 'ar': ('sa','ar','السعودية'),
 }
 
 
@@ -96,11 +104,12 @@ def localize(locales, extras, facts, search, about, questions):
     locales['pt']['native'] = 'Português (Portugal)'
     locales['pt-br'] = locales['pt'] | dict(
         native='Português (Brasil)', features='Recursos', faq='Perguntas frequentes',
-        languages='Idiomas', voices='Vozes', realtime='Dublagem em tempo real',
+        languages='Idiomas', voices='Vozes',
         privacy='Privacidade', terms='Termos de uso', support='Suporte',
         disclaimer='O DubSee é um aplicativo independente, sem vínculo, patrocínio ou aprovação do YouTube ou do Google. YouTube é uma marca do Google LLC.')
     extras['pt-br'] = extras['pt'].copy()
-    TAGLINES['pt-br'] = 'Dublagem de vídeos'
+    TAGLINES['pt-br'] = 'Dublagem de vídeo que acompanha a imagem'
+    IN_STEP['pt-br'] = 'Dublagem que acompanha a imagem'
     facts['pt-br'] = facts['pt'] | dict(
         unlimited='Dublagem com IA', adfree='DubSee Pro',
         hero_alt='Vídeo do YouTube com dublagem e legendas traduzidas no DubSee para iPhone',
