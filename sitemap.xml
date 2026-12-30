@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://dubsee.app/de/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/fr/</loc>
@@ -18,11 +18,11 @@
   </url>
   <url>
     <loc>https://dubsee.app/es/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/it/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/pt/</loc>
@@ -38,27 +38,27 @@
   </url>
   <url>
     <loc>https://dubsee.app/sv/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/da/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/fi/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/el/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/cs/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/sk/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/sl/</loc>
@@ -66,19 +66,19 @@
   </url>
   <url>
     <loc>https://dubsee.app/hr/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/hu/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/ro/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/bg/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/et/</loc>
@@ -126,7 +126,7 @@
   </url>
   <url>
     <loc>https://dubsee.app/pt-br/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/privacy.html</loc>
@@ -158,31 +158,87 @@
   </url>
   <url>
     <loc>https://dubsee.app/compare/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/tr/karsilastirma/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/es/comparar-apps-doblaje-youtube/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/pt-br/comparar-apps-dublagem-youtube/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/de/youtube-synchronisieren-apps-vergleich/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/it/confronto-app-doppiaggio-youtube/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/cs/porovnani-aplikaci-dabing-youtube/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/sk/porovnanie-aplikacii-dabing-youtube/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/hu/youtube-szinkron-alkalmazasok-osszehasonlitasa/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/ro/comparatie-aplicatii-dublaj-youtube/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/el/sygkrisi-efarmogon-metaglottisis-youtube/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/bg/sravnenie-prilozheniya-dublazh-youtube/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/hr/usporedba-aplikacija-sinkronizacija-youtube/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/sv/jamfor-appar-dubba-youtube/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/da/sammenlign-apps-dubbing-youtube/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/fi/youtube-dubbaussovellukset-vertailu/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/es/traducir-video-youtube-a-voz/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/pt-br/traduzir-video-youtube-com-voz/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/de/youtube-video-uebersetzen-mit-stimme/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/it/tradurre-video-youtube-con-voce/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://dubsee.app/cs/preklad-videa-youtube-s-hlasem/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/how-to-translate-youtube-videos-on-android/</loc>
@@ -194,35 +250,35 @@
   </url>
   <url>
     <loc>https://dubsee.app/cs/youtube-cesky-na-androidu/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/ro/youtube-in-romana-pe-android/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/hu/youtube-magyarul-androidon/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/el/youtube-sta-ellinika-se-android/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/de/youtube-auf-deutsch-android-app/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/es/app-android-youtube-en-espanol/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/it/app-android-youtube-in-italiano/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/pt-br/app-android-dublar-youtube-em-portugues/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/fr/application-android-youtube-en-francais/</loc>
@@ -238,27 +294,27 @@
   </url>
   <url>
     <loc>https://dubsee.app/sk/youtube-po-slovensky-na-androide/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/hr/youtube-na-hrvatskom-na-androidu/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/bg/youtube-na-balgarski-na-android/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/sv/youtube-pa-svenska-android-app/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/da/youtube-paa-dansk-android-app/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/fi/youtube-suomeksi-androidilla/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/how-to-translate-youtube-videos-on-iphone/</loc>
@@ -278,19 +334,19 @@
   </url>
   <url>
     <loc>https://dubsee.app/de/youtube-videos-auf-deutsch-anhoeren/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/es/escuchar-youtube-en-espanol/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/it/ascoltare-youtube-in-italiano/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/pt-br/assistir-youtube-dublado-no-celular/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://dubsee.app/pt/ouvir-youtube-em-portugues/</loc>

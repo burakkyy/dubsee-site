@@ -5,10 +5,11 @@ table, re-read the sources and change CHECKED.
 """
 from html import escape
 from strengths import STRENGTHS
+import compare_more
 
 CHECKED = {'en': '26 December 2026', 'tr': '26 Aralık 2026', 'es': '26 de diciembre de 2026',
            'pt-br': '26 de dezembro de 2026', 'de': '26. Dezember 2026', 'it': '26 dicembre 2026',
-           'cs': '26. prosince 2026'}
+           'cs': '26. prosinci 2026'}
 SOURCES = {
     'DubMog': 'https://get.dubmog.com/pt/traduzir-video-para-portugues.html',
     'myDubber': 'https://apps.apple.com/de/app/id6835244251',
@@ -254,6 +255,10 @@ TEXT = {
  },
 }
 
+CHECKED |= compare_more.CHECKED
+ROWS |= compare_more.ROWS
+TEXT |= compare_more.TEXT
+
 
 def _table(lang):
     text = TEXT[lang]
@@ -277,9 +282,13 @@ def pair():
         why = STRENGTHS[lang]
         cards = ''.join(f'<h3>{escape(why[k + "_t"])}</h3><p>{escape(why[k + "_b"])}</p>'
                         for k in ('privacy', 'sync', 'budget'))
+        youtube = ''
+        if 'yt' in text:
+            youtube = f'<h2>{text["yt_h"]}</h2><p>{text["yt"].format(youtube=compare_more.YOUTUBE_SOURCE)}</p>'
         body = (
             f'<h2>{text["short_h"]}</h2><ul>' + ''.join(f'<li>{item}</li>' for item in text['short']) + '</ul>'
             f'<h2>{text["table_h"]}</h2>{_table(lang)}'
+            f'{youtube}'
             f'<h2>{text["why_note"]}</h2>{cards}'
             f'<h2>{text["not_h"]}</h2><p>{text["not"]}</p>'
             f'<h2>{text["src_h"]}</h2><p>{text["src"].format(date=CHECKED[lang])}</p>'

@@ -5,6 +5,7 @@ from pathlib import Path
 from taglines import TAGLINES
 import android_guides
 import compare
+import voice_translation
 from listening import LABELS as LISTENING_LABELS, entries
 
 LABELS = LISTENING_LABELS | android_guides.LABELS
@@ -186,6 +187,7 @@ listening.update(entries())
 android = next(group for group in PAIRS if group['en']['slug']=='how-to-translate-youtube-videos-on-android')
 android.update(android_guides.entries())
 PAIRS.insert(0, compare.pair())
+PAIRS.insert(1, voice_translation.pair())
 
 
 def home_guide_section(code):
@@ -217,7 +219,7 @@ def address(base, code, row):
 
 
 def alternates(group):
-    return {('pt-BR' if code == 'pt-br' else code): href for code, href in group.items()} | {'x-default': group['en']}
+    return {('pt-BR' if code == 'pt-br' else code): href for code, href in group.items()} | ({'x-default': group['en']} if 'en' in group else {})
 
 
 def _href(lang, target, pair):
@@ -225,7 +227,7 @@ def _href(lang, target, pair):
     if target == lang:
         return './'
     if target == 'en':
-        return root + pair['en']['slug'] + '/'
+        return root + (pair['en']['slug'] + '/' if 'en' in pair else '')
     if target in pair:
         return root + target + '/' + pair[target]['slug'] + '/'
     return root + target + '/'
