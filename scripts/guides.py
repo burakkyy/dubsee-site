@@ -3,6 +3,7 @@ import json
 from html import escape
 from pathlib import Path
 from taglines import TAGLINES
+import android_app
 import android_guides
 import compare
 import voice_translation
@@ -188,6 +189,7 @@ android = next(group for group in PAIRS if group['en']['slug']=='how-to-translat
 android.update(android_guides.entries())
 PAIRS.insert(0, compare.pair())
 PAIRS.insert(1, voice_translation.pair())
+PAIRS.insert(0, android_app.pair())
 
 
 def home_guide_section(code):

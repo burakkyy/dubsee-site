@@ -25,6 +25,15 @@ window.dubseeSuggest = function (page, languages, saved, dismissed, search, supp
   const compactMotion = typeof matchMedia === 'function' && matchMedia('(max-width: 980px)').matches;
   window.__dubseeUI = {destroy() { cleanups.splice(0).forEach(fn => fn()); }};
 
+  // The link stays plain for crawlers; the tap carries the tags that Play Console counts.
+  const playListing = 'https://play.google.com/store/apps/details?id=app.dublaj.mobile';
+  document.querySelectorAll('.store-button, .header-store').forEach(link => {
+    if (link.getAttribute('href') !== playListing) return;
+    const tag = () => { link.href = playListing + '&utm_source=dubsee.app&utm_medium=web&utm_campaign=site'; };
+    on(link, 'click', tag);
+    on(link, 'auxclick', tag);
+  });
+
   document.querySelectorAll('.language-option').forEach(link => {
     on(link, 'click', () => { try { localStorage.setItem('dubsee-language', link.dataset.code); localStorage.removeItem('dubsee-suggest-dismissed'); } catch (_) {} });
   });

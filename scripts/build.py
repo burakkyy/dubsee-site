@@ -25,12 +25,13 @@ PLAY = CONFIG['play_store_url'].strip()
 if not STORE.startswith('https://apps.apple.com/') or not PLAY.startswith('https://play.google.com/store/apps/details?id='):
     raise ValueError('Both store listings are required')
 STORES = [STORE, PLAY]
-# Campaign tags on the visible buttons only, so App Store Connect (Acquisition > Campaigns)
-# and Play Console (UTM source) show installs that came from this site. Schema and llms.txt
-# keep the plain addresses.
+# The App Store button carries a campaign tag, so App Store Connect (Acquisition > Campaigns)
+# shows installs that came from this site. The Google Play address stays plain in the HTML,
+# so that search engines see the listing's own address; assets/site.js adds the Play Console
+# tags when a visitor taps the button. Schema and llms.txt keep the plain addresses.
 APPLE_CAMPAIGN = 'pt=129487825&ct=dubsee.app'
 STORE_BUTTON = f'{STORE}?{APPLE_CAMPAIGN}&mt=8'
-PLAY_BUTTON = f'{PLAY}&utm_source=dubsee.app&utm_medium=web&utm_campaign=site'
+PLAY_BUTTON = PLAY
 STORE_BUTTONS = [STORE_BUTTON, PLAY_BUTTON]
 LOCALES = translations()
 assert set(LOCALES) == set(EXTRAS) == set(SEARCH) == set(ABOUT)

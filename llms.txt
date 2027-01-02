@@ -72,6 +72,13 @@ Yes. Enable both caption tracks in the player settings. You can compare the two 
 
 ## Guides
 
+- [DubSee for Android: the app that dubs YouTube videos](https://dubsee.app/android/)
+- [DubSee Android: YouTube videolarına dublaj yapan uygulama](https://dubsee.app/tr/android/)
+- [DubSee para Android: la app que dobla vídeos de YouTube](https://dubsee.app/es/android/)
+- [DubSee para Android: o app que dubla vídeos do YouTube](https://dubsee.app/pt-br/android/)
+- [DubSee für Android: die App, die YouTube-Videos synchronisiert](https://dubsee.app/de/android/)
+- [DubSee per Android: l’app che doppia i video di YouTube](https://dubsee.app/it/android/)
+- [DubSee pro Android: aplikace, která dabuje videa z YouTube](https://dubsee.app/cs/android/)
 - [Which YouTube dubbing app should you choose?](https://dubsee.app/compare/)
 - [Hangi YouTube dublaj uygulamasını seçmelisin?](https://dubsee.app/tr/karsilastirma/)
 - [¿Qué app elegir para doblar vídeos de YouTube al español?](https://dubsee.app/es/comparar-apps-doblaje-youtube/)

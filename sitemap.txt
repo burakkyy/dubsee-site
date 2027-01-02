@@ -37,6 +37,13 @@ https://dubsee.app/tr/privacy.html
 https://dubsee.app/tr/terms.html
 https://dubsee.app/tr/support.html
 https://dubsee.app/delete-account.html
+https://dubsee.app/android/
+https://dubsee.app/tr/android/
+https://dubsee.app/es/android/
+https://dubsee.app/pt-br/android/
+https://dubsee.app/de/android/
+https://dubsee.app/it/android/
+https://dubsee.app/cs/android/
 https://dubsee.app/compare/
 https://dubsee.app/tr/karsilastirma/
 https://dubsee.app/es/comparar-apps-doblaje-youtube/
